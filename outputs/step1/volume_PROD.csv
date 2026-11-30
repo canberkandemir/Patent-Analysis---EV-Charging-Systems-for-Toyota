@@ -1,0 +1,324 @@
+scope,level,series,year,n
+EV charging,application,all,1990,11
+EV charging,application,all,1991,44
+EV charging,application,all,1992,82
+EV charging,application,all,1993,159
+EV charging,application,all,1994,181
+EV charging,application,all,1995,177
+EV charging,application,all,1996,140
+EV charging,application,all,1997,146
+EV charging,application,all,1998,109
+EV charging,application,all,1999,80
+EV charging,application,all,2000,103
+EV charging,application,all,2001,64
+EV charging,application,all,2002,81
+EV charging,application,all,2003,106
+EV charging,application,all,2004,96
+EV charging,application,all,2005,82
+EV charging,application,all,2006,129
+EV charging,application,all,2007,266
+EV charging,application,all,2008,484
+EV charging,application,all,2009,908
+EV charging,application,all,2010,1798
+EV charging,application,all,2011,2224
+EV charging,application,all,2012,2519
+EV charging,application,all,2013,1937
+EV charging,application,all,2014,2084
+EV charging,application,all,2015,2395
+EV charging,application,all,2016,3670
+EV charging,application,all,2017,5494
+EV charging,application,all,2018,6514
+EV charging,application,all,2019,6031
+EV charging,application,all,2020,6652
+EV charging,application,all,2021,7994
+EV charging,application,all,2022,8899
+EV charging,application,all,2023,9725
+EV charging,application,all,2024,9572
+EV charging,application,all,2025,7012
+EV charging,application,via PCT,1991,4
+EV charging,application,via PCT,1992,2
+EV charging,application,via PCT,1993,4
+EV charging,application,via PCT,1994,2
+EV charging,application,via PCT,1995,7
+EV charging,application,via PCT,1996,7
+EV charging,application,via PCT,1997,4
+EV charging,application,via PCT,1998,5
+EV charging,application,via PCT,1999,1
+EV charging,application,via PCT,2000,6
+EV charging,application,via PCT,2001,4
+EV charging,application,via PCT,2002,3
+EV charging,application,via PCT,2003,6
+EV charging,application,via PCT,2004,4
+EV charging,application,via PCT,2005,1
+EV charging,application,via PCT,2006,13
+EV charging,application,via PCT,2007,24
+EV charging,application,via PCT,2008,46
+EV charging,application,via PCT,2009,80
+EV charging,application,via PCT,2010,189
+EV charging,application,via PCT,2011,292
+EV charging,application,via PCT,2012,322
+EV charging,application,via PCT,2013,203
+EV charging,application,via PCT,2014,209
+EV charging,application,via PCT,2015,167
+EV charging,application,via PCT,2016,204
+EV charging,application,via PCT,2017,281
+EV charging,application,via PCT,2018,349
+EV charging,application,via PCT,2019,397
+EV charging,application,via PCT,2020,467
+EV charging,application,via PCT,2021,516
+EV charging,application,via PCT,2022,683
+EV charging,application,via PCT,2023,757
+EV charging,application,via PCT,2024,740
+EV charging,application,via PCT,2025,473
+EV charging,family,all,1990,14
+EV charging,family,all,1991,31
+EV charging,family,all,1992,59
+EV charging,family,all,1993,97
+EV charging,family,all,1994,69
+EV charging,family,all,1995,72
+EV charging,family,all,1996,78
+EV charging,family,all,1997,66
+EV charging,family,all,1998,53
+EV charging,family,all,1999,52
+EV charging,family,all,2000,43
+EV charging,family,all,2001,37
+EV charging,family,all,2002,41
+EV charging,family,all,2003,38
+EV charging,family,all,2004,45
+EV charging,family,all,2005,57
+EV charging,family,all,2006,78
+EV charging,family,all,2007,139
+EV charging,family,all,2008,258
+EV charging,family,all,2009,587
+EV charging,family,all,2010,887
+EV charging,family,all,2011,1153
+EV charging,family,all,2012,966
+EV charging,family,all,2013,957
+EV charging,family,all,2014,1045
+EV charging,family,all,2015,1368
+EV charging,family,all,2016,2552
+EV charging,family,all,2017,4208
+EV charging,family,all,2018,4618
+EV charging,family,all,2019,4165
+EV charging,family,all,2020,4777
+EV charging,family,all,2021,5609
+EV charging,family,all,2022,6055
+EV charging,family,all,2023,6854
+EV charging,family,all,2024,7027
+EV charging,family,all,2025,5181
+EV charging,family,international,1990,4
+EV charging,family,international,1991,9
+EV charging,family,international,1992,17
+EV charging,family,international,1993,32
+EV charging,family,international,1994,28
+EV charging,family,international,1995,21
+EV charging,family,international,1996,26
+EV charging,family,international,1997,19
+EV charging,family,international,1998,10
+EV charging,family,international,1999,17
+EV charging,family,international,2000,10
+EV charging,family,international,2001,10
+EV charging,family,international,2002,16
+EV charging,family,international,2003,11
+EV charging,family,international,2004,14
+EV charging,family,international,2005,16
+EV charging,family,international,2006,29
+EV charging,family,international,2007,53
+EV charging,family,international,2008,104
+EV charging,family,international,2009,230
+EV charging,family,international,2010,335
+EV charging,family,international,2011,484
+EV charging,family,international,2012,304
+EV charging,family,international,2013,337
+EV charging,family,international,2014,314
+EV charging,family,international,2015,314
+EV charging,family,international,2016,427
+EV charging,family,international,2017,598
+EV charging,family,international,2018,610
+EV charging,family,international,2019,645
+EV charging,family,international,2020,797
+EV charging,family,international,2021,1041
+EV charging,family,international,2022,1152
+EV charging,family,international,2023,1119
+EV charging,family,international,2024,891
+EV charging,family,international,2025,73
+EV charging,family,via PCT,1990,3
+EV charging,family,via PCT,1991,4
+EV charging,family,via PCT,1992,2
+EV charging,family,via PCT,1993,2
+EV charging,family,via PCT,1994,8
+EV charging,family,via PCT,1995,6
+EV charging,family,via PCT,1996,5
+EV charging,family,via PCT,1997,5
+EV charging,family,via PCT,1998,1
+EV charging,family,via PCT,1999,8
+EV charging,family,via PCT,2000,4
+EV charging,family,via PCT,2001,2
+EV charging,family,via PCT,2002,5
+EV charging,family,via PCT,2003,3
+EV charging,family,via PCT,2004,4
+EV charging,family,via PCT,2005,12
+EV charging,family,via PCT,2006,17
+EV charging,family,via PCT,2007,38
+EV charging,family,via PCT,2008,69
+EV charging,family,via PCT,2009,171
+EV charging,family,via PCT,2010,239
+EV charging,family,via PCT,2011,331
+EV charging,family,via PCT,2012,209
+EV charging,family,via PCT,2013,208
+EV charging,family,via PCT,2014,172
+EV charging,family,via PCT,2015,180
+EV charging,family,via PCT,2016,248
+EV charging,family,via PCT,2017,359
+EV charging,family,via PCT,2018,371
+EV charging,family,via PCT,2019,419
+EV charging,family,via PCT,2020,497
+EV charging,family,via PCT,2021,648
+EV charging,family,via PCT,2022,728
+EV charging,family,via PCT,2023,708
+EV charging,family,via PCT,2024,613
+EV charging,family,via PCT,2025,51
+all patents,application,all,1990,959587
+all patents,application,all,1991,921445
+all patents,application,all,1992,923187
+all patents,application,all,1993,928386
+all patents,application,all,1994,967470
+all patents,application,all,1995,1069123
+all patents,application,all,1996,1135607
+all patents,application,all,1997,1233077
+all patents,application,all,1998,1281565
+all patents,application,all,1999,1339043
+all patents,application,all,2000,1492600
+all patents,application,all,2001,1613784
+all patents,application,all,2002,1577748
+all patents,application,all,2003,1694604
+all patents,application,all,2004,1696155
+all patents,application,all,2005,1818943
+all patents,application,all,2006,1847160
+all patents,application,all,2007,1853450
+all patents,application,all,2008,1863806
+all patents,application,all,2009,1787672
+all patents,application,all,2010,1884961
+all patents,application,all,2011,2051405
+all patents,application,all,2012,2234014
+all patents,application,all,2013,2403878
+all patents,application,all,2014,2507191
+all patents,application,all,2015,2655575
+all patents,application,all,2016,2877214
+all patents,application,all,2017,3110680
+all patents,application,all,2018,3274268
+all patents,application,all,2019,3159191
+all patents,application,all,2020,3332371
+all patents,application,all,2021,3327039
+all patents,application,all,2022,3332890
+all patents,application,all,2023,3330586
+all patents,application,all,2024,3311327
+all patents,application,all,2025,2503746
+all patents,application,via PCT,1990,19078
+all patents,application,via PCT,1991,22150
+all patents,application,via PCT,1992,24575
+all patents,application,via PCT,1993,28200
+all patents,application,via PCT,1994,33163
+all patents,application,via PCT,1995,38902
+all patents,application,via PCT,1996,46945
+all patents,application,via PCT,1997,55774
+all patents,application,via PCT,1998,65506
+all patents,application,via PCT,1999,74701
+all patents,application,via PCT,2000,91204
+all patents,application,via PCT,2001,105973
+all patents,application,via PCT,2002,108324
+all patents,application,via PCT,2003,112962
+all patents,application,via PCT,2004,120304
+all patents,application,via PCT,2005,134275
+all patents,application,via PCT,2006,147010
+all patents,application,via PCT,2007,157186
+all patents,application,via PCT,2008,160149
+all patents,application,via PCT,2009,152294
+all patents,application,via PCT,2010,160840
+all patents,application,via PCT,2011,178622
+all patents,application,via PCT,2012,190886
+all patents,application,via PCT,2013,200205
+all patents,application,via PCT,2014,209133
+all patents,application,via PCT,2015,211574
+all patents,application,via PCT,2016,225475
+all patents,application,via PCT,2017,236402
+all patents,application,via PCT,2018,244792
+all patents,application,via PCT,2019,258069
+all patents,application,via PCT,2020,267546
+all patents,application,via PCT,2021,269565
+all patents,application,via PCT,2022,269834
+all patents,application,via PCT,2023,262807
+all patents,application,via PCT,2024,264726
+all patents,application,via PCT,2025,218980
+all patents,family,all,1990,604746
+all patents,family,all,1991,574899
+all patents,family,all,1992,568905
+all patents,family,all,1993,564090
+all patents,family,all,1994,571763
+all patents,family,all,1995,628166
+all patents,family,all,1996,660531
+all patents,family,all,1997,687685
+all patents,family,all,1998,696525
+all patents,family,all,1999,725112
+all patents,family,all,2000,800986
+all patents,family,all,2001,813611
+all patents,family,all,2002,818518
+all patents,family,all,2003,846066
+all patents,family,all,2004,878660
+all patents,family,all,2005,918016
+all patents,family,all,2006,926964
+all patents,family,all,2007,933582
+all patents,family,all,2008,955271
+all patents,family,all,2009,941216
+all patents,family,all,2010,1003051
+all patents,family,all,2011,1099506
+all patents,family,all,2012,1233436
+all patents,family,all,2013,1376393
+all patents,family,all,2014,1437428
+all patents,family,all,2015,1589127
+all patents,family,all,2016,1789762
+all patents,family,all,2017,1998610
+all patents,family,all,2018,2131073
+all patents,family,all,2019,1978969
+all patents,family,all,2020,2157950
+all patents,family,all,2021,2164641
+all patents,family,all,2022,2196024
+all patents,family,all,2023,2303545
+all patents,family,all,2024,2453425
+all patents,family,all,2025,1816439
+all patents,family,via PCT,1990,22416
+all patents,family,via PCT,1991,24730
+all patents,family,via PCT,1992,28440
+all patents,family,via PCT,1993,33061
+all patents,family,via PCT,1994,37855
+all patents,family,via PCT,1995,45909
+all patents,family,via PCT,1996,55367
+all patents,family,via PCT,1997,64204
+all patents,family,via PCT,1998,73408
+all patents,family,via PCT,1999,88635
+all patents,family,via PCT,2000,104642
+all patents,family,via PCT,2001,105400
+all patents,family,via PCT,2002,109650
+all patents,family,via PCT,2003,117755
+all patents,family,via PCT,2004,130373
+all patents,family,via PCT,2005,142007
+all patents,family,via PCT,2006,150879
+all patents,family,via PCT,2007,156021
+all patents,family,via PCT,2008,147473
+all patents,family,via PCT,2009,153359
+all patents,family,via PCT,2010,167952
+all patents,family,via PCT,2011,183866
+all patents,family,via PCT,2012,192670
+all patents,family,via PCT,2013,202908
+all patents,family,via PCT,2014,204014
+all patents,family,via PCT,2015,214812
+all patents,family,via PCT,2016,228620
+all patents,family,via PCT,2017,240947
+all patents,family,via PCT,2018,249140
+all patents,family,via PCT,2019,256468
+all patents,family,via PCT,2020,268803
+all patents,family,via PCT,2021,267984
+all patents,family,via PCT,2022,262368
+all patents,family,via PCT,2023,260339
+all patents,family,via PCT,2024,262707
+all patents,family,via PCT,2025,28406

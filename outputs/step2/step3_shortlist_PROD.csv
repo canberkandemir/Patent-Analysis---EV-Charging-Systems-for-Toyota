@@ -1,0 +1,21 @@
+applicant id,name,legal entities,standard names,type,first patent ever,country (address),country (filing office),country source,country,identity check,families,families 2016-2023,"families, all years",first year in the sector,last year in the sector,status,families 2014-2018,families 2019-2023,recent growth (%),role
+TOYOTA MOTOR,TOYOTA MOTOR CORPORATION,4,13,firm,1959,JP,JP,root address,JP,verified alias,657,395,754,1990,2025,incumbent,125,304,143.2,client
+STATE GRID,SGCC(STATE GRID CORPORATION OF CHINA),672,769,firm,2002,CN,CN,member address,CN,verified alias and parent,2416,2175,3674,2010,2025,incumbent,595,1715,188.23529411764704,recent leader
+HYUNDAI MOTOR,HYUNDAI MOTOR CO,2,4,firm,1973,KR,KR,root address,KR,automatic,618,450,696,1994,2025,incumbent,234,284,21.36752136752136,recent leader
+KIA,KIA CORP,1,8,firm,1984,KR,KR,root address,KR,verified alias,484,420,562,1996,2025,incumbent,158,284,79.74683544303798,recent leader
+MERCEDES BENZ,DAIMLER AG,3,8,firm,1893,DE,DE,root address,DE,verified alias,465,385,567,1992,2025,incumbent,135,274,102.96296296296296,recent leader
+AULTON NEW ENERGY,AULTON NEW ENERGY AUTOMOTIVE TECHNOLOGY COMPANY,2,9,recent patenting firm,2016,CN,CN,root address,CN,verified alias,246,246,251,2017,2024,entrant,25,221,784.0,recent leader
+BAYERISCHE MOTOREN WERKE,BAYERISCHE MOTOREN WERKE AG,1,4,firm,1917,DE,DE,root address,DE,verified alias,352,279,403,1993,2025,incumbent,110,197,79.0909090909091,recent leader
+FORD GLOBAL TECH,FORD GLOBAL TECH LLC,2,7,firm,1899,US,US,root address,US,automatic,459,317,509,1997,2025,incumbent,188,195,3.7234042553191404,recent leader
+GEELY,GEELY,1,3,firm,2005,CN,CN,root address,CN,automatic,205,192,270,2011,2025,incumbent,10,182,1720.0,recent leader
+VOLKSWAGEN,VOLKSWAGEN AG,1,3,firm,1941,DE,DE,root address,DE,automatic,250,206,282,2009,2025,incumbent,55,166,201.8181818181818,recent leader
+GUANGDONG POWER GRID,GUANGDONG POWER GRID CORPORATION,1,3,firm,2003,CN,CN,root address,CN,automatic,171,164,270,2012,2025,incumbent,14,151,978.5714285714287,recent leader
+HUAWEI TECH,HUAWEI DIGITAL POWER TECH CO LTD,6,12,firm,1995,CN,CN,root address,CN,automatic,160,160,209,2016,2025,entrant,11,149,1254.5454545454545,entrant
+MAHLE INT,MAHLE INT GMBH,1,2,firm,1998,DE,DE,root address,DE,automatic,108,108,121,2017,2025,entrant,13,95,630.7692307692307,entrant
+CHINA FAW,CHINA FAW GROUP CORPORATION,2,2,firm,2003,CN,CN,root address,CN,automatic,95,95,176,2018,2025,entrant,6,89,1383.3333333333335,entrant
+CONTEMPORARY AMPEREX TECH,CONTEMPORARY AMPEREX TECH CO LTD,5,10,firm,2013,CN,US,root address,CN,automatic,85,85,102,2017,2024,entrant,2,83,4050.0,entrant
+TOYOTA IND,TOYOTA INDUSTRIES CORPORATION,1,3,firm,1971,JP,JP,root address,JP,verified alias,76,16,78,1992,2024,incumbent,10,9,-9.999999999999998,client brand
+TOYOTA HOME,TOYOTA HOME,1,1,firm,2005,,JP,filing office,JP,automatic,8,6,8,2010,2023,incumbent,2,4,100.0,client brand
+FAW TOYOTA MOTOR,"FAW TOYOTA MOTOR CO., LTD.",1,1,recent patenting firm,2022,,CN,filing office,CN,automatic,4,4,12,2022,2025,entrant,0,4,,client brand
+TOYOTA RESEARCH INSTITUTE,TOYOTA RESEARCH INSTITUTE INC,1,1,recent patenting firm,2017,US,US,root address,US,automatic,3,3,4,2018,2025,entrant,1,2,100.0,client brand
+TIANJIN FIRST STEAM TOYOTA AUTOMOBILE,TIANJIN FIRST STEAM TOYOTA AUTOMOBILE LIMITED COMPANY,1,1,recent patenting firm,2021,,CN,filing office,CN,automatic,2,2,2,2021,2022,entrant,0,2,,client brand

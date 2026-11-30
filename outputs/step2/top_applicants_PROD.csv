@@ -1,0 +1,16 @@
+name,applicant id,legal entities,standard names,type,first patent ever,country (address),country (filing office),country source,country,identity check,families,families 2016-2023,"families, all years",first year in the sector,last year in the sector,status
+SGCC(STATE GRID CORPORATION OF CHINA),STATE GRID,672,769,firm,2002,CN,CN,member address,CN,verified alias and parent,2416,2175,3674,2010,2025,incumbent
+TOYOTA MOTOR CORPORATION,TOYOTA MOTOR,4,13,firm,1959,JP,JP,root address,JP,verified alias,657,395,754,1990,2025,incumbent
+HYUNDAI MOTOR CO,HYUNDAI MOTOR,2,4,firm,1973,KR,KR,root address,KR,automatic,618,450,696,1994,2025,incumbent
+KIA CORP,KIA,1,8,firm,1984,KR,KR,root address,KR,verified alias,484,420,562,1996,2025,incumbent
+DAIMLER AG,MERCEDES BENZ,3,8,firm,1893,DE,DE,root address,DE,verified alias,465,385,567,1992,2025,incumbent
+FORD GLOBAL TECH LLC,FORD GLOBAL TECH,2,7,firm,1899,US,US,root address,US,automatic,459,317,509,1997,2025,incumbent
+BAYERISCHE MOTOREN WERKE AG,BAYERISCHE MOTOREN WERKE,1,4,firm,1917,DE,DE,root address,DE,verified alias,352,279,403,1993,2025,incumbent
+HONDA MOTOR CO LTD,HONDA MOTOR,3,4,firm,1961,JP,US,root address,JP,automatic,309,165,319,1991,2024,incumbent
+SIEMENS AG,SIEMENS,10,21,firm,1884,DE,DE,root address,DE,verified parent,301,138,332,1991,2025,incumbent
+ROBERT BOSCH GMBH,ROBERT BOSCH,2,5,firm,1903,DE,DE,root address,DE,automatic,294,208,349,1990,2025,incumbent
+DR ING H C F PORSCHE AG,DR ING H C F PORSCHE,1,4,firm,1934,DE,DE,root address,DE,automatic,293,247,319,2010,2025,incumbent
+BYD COMPANY,BYD,4,6,firm,1999,CN,CN,root address,CN,verified parent,282,225,365,2005,2025,incumbent
+AUDI AG,AUDI,1,2,firm,1937,DE,DE,root address,DE,automatic,264,223,296,2010,2025,incumbent
+VOLKSWAGEN AG,VOLKSWAGEN,1,3,firm,1941,DE,DE,root address,DE,automatic,250,206,282,2009,2025,incumbent
+AULTON NEW ENERGY AUTOMOTIVE TECHNOLOGY COMPANY,AULTON NEW ENERGY,2,9,recent patenting firm,2016,CN,CN,root address,CN,verified alias,246,246,251,2017,2024,entrant
