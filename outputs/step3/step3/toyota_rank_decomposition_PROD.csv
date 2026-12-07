@@ -1,0 +1,6 @@
+scenario,eligible,toyota_rank,spearman_common
+separate_original_20_raw,11,2.0,0.9393939393939393
+group_original_20_raw,10,2.0,0.9393939393939393
+group_original_10_raw,12,2.0,0.9440559440559443
+group_expanded_10_raw,17,1.0,0.9436274509803922
+group_expanded_10_adjusted,17,4.0,1.0

@@ -1,0 +1,154 @@
+{
+  "environment": "PROD",
+  "run_origin": "tip_prod",
+  "patstat_edition": "Autumn 2026",
+  "max_publication_date": "2026-09-09",
+  "sector_file": "excels/EV_CS_Final_Patents_toyota_v3_PROD_1990_2025.csv.gz",
+  "step2_dir": "outputs/step2",
+  "input_manifest": {
+    "source": "locked Step 0 and Step 2 snapshot; SHA-256 of uncompressed CSV bytes",
+    "sector": {
+      "filename": "EV_CS_Final_Patents_toyota_v3_PROD_1990_2025.csv",
+      "sha256": "54474979a4cf97b28c63100cfc125ab03625b85faf3246a256c124d7df14a869"
+    },
+    "step2": {
+      "applicant_countries_PROD.csv": "220bfdab5a63efa97d07776c11b70b796261e6e1288670bd45a735a35dd6d5df",
+      "applicant_crosswalk_PROD.csv": "4722e80f69a19319ef749c039fd9f5706e4a0f040f987c91b757d4ed81ab6c1f",
+      "applicant_families_PROD.csv": "637b878bfbde71d4e73de98f4d2ab26bee4a127664cb0a81311bc124085bb0cd",
+      "applicants_PROD.csv": "f963e3f1f144418035c72c9865d3d01407442a94a3f98066692ee02fe0ff2e3d",
+      "concentration_PROD.csv": "9d2a8a000f9d98d7d46e203d64eaa731cd324867523998d284ad0efdaeb7b730",
+      "concentration_windows_PROD.csv": "00558c01e17537b2ded5c57de54e7cacde01f30dcbeb3015568d24ee2f98bbff",
+      "emerging_code_versions_PROD.csv": "e9ceb620d5919dbfbc1c134e841e64da646541cc3654572468412559f24c79b5",
+      "entities_PROD.csv": "1528aa87ee42cb25958fa11f4135b2da3797cdafc97544c8d230c949633ba4ab",
+      "entity_grid_PROD.csv": "30d05fdb3b4a741144e48736cc84b633de8dd2effd8ff2557c7a863db5e80159",
+      "entry_exit_PROD.csv": "c57fbfc07e25594042ae0f8826b14c3897960eb824130bb71b7001a0cf6f82f5",
+      "families_without_applicant_PROD.csv": "bbbe1b5eac67d2b21beebf902dcb2b772c2cdb50ca094561b21cc59e1f0081a5",
+      "family_reconciliation_PROD.csv": "0c92cead9e47a61e7fcde305c2276d777be74f2152edfcb8dc291e31b0071034",
+      "identity_review_PROD.csv": "f750f08b4f35845370551d674d264243f66c5ddc6cebb3ee714b6f41cf056691",
+      "mixed_type_applicants_PROD.csv": "0d1fd32dd842deb741c9785920b6c85ce38a54953926a23de34e5ff8c2016ce0",
+      "name_methods_PROD.csv": "b59a7ef33a1721cb75576fd2e7d410e22e58ce89df5532e785f3da067beecf4b",
+      "organisation_words_PROD.csv": "5428b4a1030dd7b6bcc8712514edaf1895af81186a6721349f23e75f0aedf88b",
+      "person_families_PROD.csv": "3c77fa3becc79b05fcfa70f50d778bab2dd09b858857ddb30763ff10fdfdf2ac",
+      "psn_han_conflicts_PROD.csv": "d79746de4e9faf2b458230404d705cc301a02e858702fc6d6f6b840657f9a76f",
+      "reclassified_codes_by_year_PROD.csv": "55584492b26d40c6e88fdd763ec9a8a7cf09c1922a27a45387f80a4fc5c6aed7",
+      "step3_shortlist_PROD.csv": "9e56a9aac4233703a6a6be00dbb4c5f2919358925a4d9226564e8aacfa5a993d",
+      "subfield_rankings_PROD.csv": "9bc0eada601988604c172a47196d642b0ef283c8a92b6dd1e856fa3ff57f1077",
+      "subfields_PROD.csv": "8ac565ba8a700c380708f83bf2b39d2c83f055eef8cfcc9fa9eb55abfcc918c5",
+      "subfields_emerging_PROD.csv": "1e65961f8e9e589004f540e3b10ba7efed37b8892dd57fab42095b02e7449279",
+      "top_applicants_PROD.csv": "c4a3c83334bbdf2e08efb6b7a822ee78bfca8af2a48609124e0d8d13ce053973",
+      "type_rule_PROD.csv": "4011b4aad52c292cd6326f17df6a6290531bf8da46b813fd34b1e23007da44fc",
+      "types_by_year_PROD.csv": "72331f96120d0c5879468b34f22c6fe6d36d83ba3fbbb3b76a0f46e28dbe24d4"
+    },
+    "step2_expected_relative_path": "outputs/step2",
+    "expected_publication_anchor": "2026-09-09"
+  },
+  "sector_families": 59336,
+  "window": [
+    2010,
+    2018
+  ],
+  "alternative_windows": [
+    [
+      2010,
+      2017
+    ],
+    [
+      2013,
+      2019
+    ],
+    [
+      2010,
+      2019
+    ]
+  ],
+  "last_full_year": 2025,
+  "grant_lag": 5,
+  "citation_window": 5,
+  "min_cohort": 10,
+  "min_office_year_apps": 20,
+  "min_families": 10,
+  "min_coverage": 0.8,
+  "weights": {
+    "volume": 0.25,
+    "influence": 0.25,
+    "success": 0.25,
+    "globalization": 0.25
+  },
+  "weight_scenarios": {
+    "equal": {
+      "volume": 0.25,
+      "influence": 0.25,
+      "success": 0.25,
+      "globalization": 0.25
+    },
+    "scale_standards": {
+      "volume": 0.35,
+      "influence": 0.25,
+      "success": 0.15,
+      "globalization": 0.25
+    },
+    "technology_impact": {
+      "volume": 0.15,
+      "influence": 0.45,
+      "success": 0.2,
+      "globalization": 0.2
+    },
+    "global_protection": {
+      "volume": 0.15,
+      "influence": 0.25,
+      "success": 0.25,
+      "globalization": 0.35
+    },
+    "without_volume": {
+      "influence": 1,
+      "success": 1,
+      "globalization": 1
+    },
+    "without_influence": {
+      "volume": 1,
+      "success": 1,
+      "globalization": 1
+    },
+    "without_success": {
+      "volume": 1,
+      "influence": 1,
+      "globalization": 1
+    },
+    "without_globalization": {
+      "volume": 1,
+      "influence": 1,
+      "success": 1
+    }
+  },
+  "method": "rrf",
+  "success": "mean over the firm's families of observed / expected grants, by office and filing year",
+  "added_firms": [
+    "HONDA MOTOR",
+    "BYD",
+    "ABB",
+    "SIEMENS",
+    "ROBERT BOSCH"
+  ],
+  "merged_applicants": {
+    "KIA": "HYUNDAI MOTOR"
+  },
+  "unscored_roles": [
+    "client brand"
+  ],
+  "scored_firms": 17,
+  "recent_publication_years": [
+    2024,
+    2025
+  ],
+  "recent_cpc_query_years": [
+    2024,
+    2026
+  ],
+  "bootstrap_valid_replicates": 300,
+  "bootstrap_reps": 300,
+  "bootstrap_seed": 35,
+  "long_window": [
+    2010,
+    2016
+  ]
+}

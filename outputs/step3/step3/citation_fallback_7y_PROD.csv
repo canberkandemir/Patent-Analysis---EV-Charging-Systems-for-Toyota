@@ -1,0 +1,38 @@
+year,reason,families
+2010,CPC-year,544
+2010,incomplete window,3
+2010,missing usable CPC,297
+2010,small CPC-year cohort,43
+2011,CPC-year,774
+2011,incomplete window,1
+2011,missing usable CPC,329
+2011,small CPC-year cohort,49
+2012,CPC-year,556
+2012,incomplete window,3
+2012,missing usable CPC,363
+2012,small CPC-year cohort,44
+2013,CPC-year,531
+2013,incomplete window,10
+2013,missing usable CPC,361
+2013,small CPC-year cohort,55
+2014,CPC-year,611
+2014,incomplete window,10
+2014,missing usable CPC,362
+2014,small CPC-year cohort,62
+2015,CPC-year,673
+2015,incomplete window,11
+2015,missing usable CPC,576
+2015,small CPC-year cohort,108
+2016,CPC-year,2256
+2016,incomplete window,14
+2016,missing usable CPC,95
+2016,small CPC-year cohort,187
+2017,CPC-year,2951
+2017,incomplete window,873
+2017,missing usable CPC,205
+2017,small CPC-year cohort,179
+2018,CPC-year,1479
+2018,incomplete window,2770
+2018,missing usable CPC,212
+2018,small CPC-year cohort,157
+2019,incomplete window,4165

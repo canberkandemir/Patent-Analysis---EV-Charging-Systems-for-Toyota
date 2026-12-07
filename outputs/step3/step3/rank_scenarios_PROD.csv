@@ -1,0 +1,961 @@
+scenario,applicant,rank,cohort_type,cohort_size
+rrf_equal,FORD GLOBAL TECH,1.0,fixed primary,17
+rrf_equal,AULTON NEW ENERGY,2.0,fixed primary,17
+rrf_equal,HYUNDAI MOTOR,3.0,fixed primary,17
+rrf_equal,TOYOTA MOTOR,4.0,fixed primary,17
+rrf_equal,HUAWEI TECH,5.0,fixed primary,17
+rrf_equal,ABB,6.0,fixed primary,17
+rrf_equal,HONDA MOTOR,7.0,fixed primary,17
+rrf_equal,STATE GRID,8.0,fixed primary,17
+rrf_equal,MAHLE INT,9.0,fixed primary,17
+rrf_equal,BYD,10.0,fixed primary,17
+rrf_equal,VOLKSWAGEN,11.0,fixed primary,17
+rrf_equal,SIEMENS,12.0,fixed primary,17
+rrf_equal,BAYERISCHE MOTOREN WERKE,13.0,fixed primary,17
+rrf_equal,GEELY,14.0,fixed primary,17
+rrf_equal,ROBERT BOSCH,15.0,fixed primary,17
+rrf_equal,MERCEDES BENZ,16.0,fixed primary,17
+rrf_equal,GUANGDONG POWER GRID,17.0,fixed primary,17
+mean_equal,FORD GLOBAL TECH,2.0,fixed primary,17
+mean_equal,AULTON NEW ENERGY,5.0,fixed primary,17
+mean_equal,HYUNDAI MOTOR,3.0,fixed primary,17
+mean_equal,TOYOTA MOTOR,6.0,fixed primary,17
+mean_equal,HUAWEI TECH,4.0,fixed primary,17
+mean_equal,ABB,9.0,fixed primary,17
+mean_equal,HONDA MOTOR,7.0,fixed primary,17
+mean_equal,STATE GRID,1.0,fixed primary,17
+mean_equal,MAHLE INT,12.0,fixed primary,17
+mean_equal,BYD,8.0,fixed primary,17
+mean_equal,VOLKSWAGEN,13.0,fixed primary,17
+mean_equal,SIEMENS,10.0,fixed primary,17
+mean_equal,BAYERISCHE MOTOREN WERKE,11.0,fixed primary,17
+mean_equal,GEELY,14.0,fixed primary,17
+mean_equal,ROBERT BOSCH,15.0,fixed primary,17
+mean_equal,MERCEDES BENZ,17.0,fixed primary,17
+mean_equal,GUANGDONG POWER GRID,16.0,fixed primary,17
+rrf_scale_standards,FORD GLOBAL TECH,1.0,fixed primary,17
+rrf_scale_standards,AULTON NEW ENERGY,4.0,fixed primary,17
+rrf_scale_standards,HYUNDAI MOTOR,2.0,fixed primary,17
+rrf_scale_standards,TOYOTA MOTOR,3.0,fixed primary,17
+rrf_scale_standards,HUAWEI TECH,5.0,fixed primary,17
+rrf_scale_standards,ABB,7.0,fixed primary,17
+rrf_scale_standards,HONDA MOTOR,8.0,fixed primary,17
+rrf_scale_standards,STATE GRID,6.0,fixed primary,17
+rrf_scale_standards,MAHLE INT,9.0,fixed primary,17
+rrf_scale_standards,BYD,10.0,fixed primary,17
+rrf_scale_standards,VOLKSWAGEN,13.0,fixed primary,17
+rrf_scale_standards,SIEMENS,11.0,fixed primary,17
+rrf_scale_standards,BAYERISCHE MOTOREN WERKE,12.0,fixed primary,17
+rrf_scale_standards,GEELY,16.0,fixed primary,17
+rrf_scale_standards,ROBERT BOSCH,14.0,fixed primary,17
+rrf_scale_standards,MERCEDES BENZ,15.0,fixed primary,17
+rrf_scale_standards,GUANGDONG POWER GRID,17.0,fixed primary,17
+mean_scale_standards,FORD GLOBAL TECH,2.0,fixed primary,17
+mean_scale_standards,AULTON NEW ENERGY,6.0,fixed primary,17
+mean_scale_standards,HYUNDAI MOTOR,3.0,fixed primary,17
+mean_scale_standards,TOYOTA MOTOR,4.0,fixed primary,17
+mean_scale_standards,HUAWEI TECH,5.0,fixed primary,17
+mean_scale_standards,ABB,10.0,fixed primary,17
+mean_scale_standards,HONDA MOTOR,7.0,fixed primary,17
+mean_scale_standards,STATE GRID,1.0,fixed primary,17
+mean_scale_standards,MAHLE INT,12.0,fixed primary,17
+mean_scale_standards,BYD,8.0,fixed primary,17
+mean_scale_standards,VOLKSWAGEN,13.0,fixed primary,17
+mean_scale_standards,SIEMENS,9.0,fixed primary,17
+mean_scale_standards,BAYERISCHE MOTOREN WERKE,11.0,fixed primary,17
+mean_scale_standards,GEELY,16.0,fixed primary,17
+mean_scale_standards,ROBERT BOSCH,14.0,fixed primary,17
+mean_scale_standards,MERCEDES BENZ,15.0,fixed primary,17
+mean_scale_standards,GUANGDONG POWER GRID,17.0,fixed primary,17
+rrf_technology_impact,FORD GLOBAL TECH,3.0,fixed primary,17
+rrf_technology_impact,AULTON NEW ENERGY,2.0,fixed primary,17
+rrf_technology_impact,HYUNDAI MOTOR,4.0,fixed primary,17
+rrf_technology_impact,TOYOTA MOTOR,5.0,fixed primary,17
+rrf_technology_impact,HUAWEI TECH,1.0,fixed primary,17
+rrf_technology_impact,ABB,8.0,fixed primary,17
+rrf_technology_impact,HONDA MOTOR,7.0,fixed primary,17
+rrf_technology_impact,STATE GRID,10.0,fixed primary,17
+rrf_technology_impact,MAHLE INT,6.0,fixed primary,17
+rrf_technology_impact,BYD,9.0,fixed primary,17
+rrf_technology_impact,VOLKSWAGEN,11.0,fixed primary,17
+rrf_technology_impact,SIEMENS,13.0,fixed primary,17
+rrf_technology_impact,BAYERISCHE MOTOREN WERKE,14.0,fixed primary,17
+rrf_technology_impact,GEELY,12.0,fixed primary,17
+rrf_technology_impact,ROBERT BOSCH,16.0,fixed primary,17
+rrf_technology_impact,MERCEDES BENZ,17.0,fixed primary,17
+rrf_technology_impact,GUANGDONG POWER GRID,15.0,fixed primary,17
+mean_technology_impact,FORD GLOBAL TECH,3.0,fixed primary,17
+mean_technology_impact,AULTON NEW ENERGY,2.0,fixed primary,17
+mean_technology_impact,HYUNDAI MOTOR,5.0,fixed primary,17
+mean_technology_impact,TOYOTA MOTOR,6.0,fixed primary,17
+mean_technology_impact,HUAWEI TECH,1.0,fixed primary,17
+mean_technology_impact,ABB,10.0,fixed primary,17
+mean_technology_impact,HONDA MOTOR,7.0,fixed primary,17
+mean_technology_impact,STATE GRID,4.0,fixed primary,17
+mean_technology_impact,MAHLE INT,8.0,fixed primary,17
+mean_technology_impact,BYD,9.0,fixed primary,17
+mean_technology_impact,VOLKSWAGEN,11.0,fixed primary,17
+mean_technology_impact,SIEMENS,13.0,fixed primary,17
+mean_technology_impact,BAYERISCHE MOTOREN WERKE,12.0,fixed primary,17
+mean_technology_impact,GEELY,14.0,fixed primary,17
+mean_technology_impact,ROBERT BOSCH,15.0,fixed primary,17
+mean_technology_impact,MERCEDES BENZ,17.0,fixed primary,17
+mean_technology_impact,GUANGDONG POWER GRID,16.0,fixed primary,17
+rrf_global_protection,FORD GLOBAL TECH,1.0,fixed primary,17
+rrf_global_protection,AULTON NEW ENERGY,2.0,fixed primary,17
+rrf_global_protection,HYUNDAI MOTOR,5.0,fixed primary,17
+rrf_global_protection,TOYOTA MOTOR,4.0,fixed primary,17
+rrf_global_protection,HUAWEI TECH,3.0,fixed primary,17
+rrf_global_protection,ABB,6.0,fixed primary,17
+rrf_global_protection,HONDA MOTOR,7.0,fixed primary,17
+rrf_global_protection,STATE GRID,11.0,fixed primary,17
+rrf_global_protection,MAHLE INT,8.0,fixed primary,17
+rrf_global_protection,BYD,9.0,fixed primary,17
+rrf_global_protection,VOLKSWAGEN,10.0,fixed primary,17
+rrf_global_protection,SIEMENS,12.0,fixed primary,17
+rrf_global_protection,BAYERISCHE MOTOREN WERKE,13.0,fixed primary,17
+rrf_global_protection,GEELY,14.0,fixed primary,17
+rrf_global_protection,ROBERT BOSCH,15.0,fixed primary,17
+rrf_global_protection,MERCEDES BENZ,17.0,fixed primary,17
+rrf_global_protection,GUANGDONG POWER GRID,16.0,fixed primary,17
+mean_global_protection,FORD GLOBAL TECH,3.0,fixed primary,17
+mean_global_protection,AULTON NEW ENERGY,2.0,fixed primary,17
+mean_global_protection,HYUNDAI MOTOR,5.0,fixed primary,17
+mean_global_protection,TOYOTA MOTOR,6.0,fixed primary,17
+mean_global_protection,HUAWEI TECH,1.0,fixed primary,17
+mean_global_protection,ABB,8.0,fixed primary,17
+mean_global_protection,HONDA MOTOR,7.0,fixed primary,17
+mean_global_protection,STATE GRID,4.0,fixed primary,17
+mean_global_protection,MAHLE INT,10.0,fixed primary,17
+mean_global_protection,BYD,9.0,fixed primary,17
+mean_global_protection,VOLKSWAGEN,11.0,fixed primary,17
+mean_global_protection,SIEMENS,12.0,fixed primary,17
+mean_global_protection,BAYERISCHE MOTOREN WERKE,13.0,fixed primary,17
+mean_global_protection,GEELY,14.0,fixed primary,17
+mean_global_protection,ROBERT BOSCH,15.0,fixed primary,17
+mean_global_protection,MERCEDES BENZ,17.0,fixed primary,17
+mean_global_protection,GUANGDONG POWER GRID,16.0,fixed primary,17
+rrf_without_volume,FORD GLOBAL TECH,3.0,fixed primary,17
+rrf_without_volume,AULTON NEW ENERGY,2.0,fixed primary,17
+rrf_without_volume,HYUNDAI MOTOR,6.0,fixed primary,17
+rrf_without_volume,TOYOTA MOTOR,5.0,fixed primary,17
+rrf_without_volume,HUAWEI TECH,1.0,fixed primary,17
+rrf_without_volume,ABB,4.0,fixed primary,17
+rrf_without_volume,HONDA MOTOR,8.0,fixed primary,17
+rrf_without_volume,STATE GRID,12.0,fixed primary,17
+rrf_without_volume,MAHLE INT,7.0,fixed primary,17
+rrf_without_volume,BYD,9.0,fixed primary,17
+rrf_without_volume,VOLKSWAGEN,10.0,fixed primary,17
+rrf_without_volume,SIEMENS,14.0,fixed primary,17
+rrf_without_volume,BAYERISCHE MOTOREN WERKE,13.0,fixed primary,17
+rrf_without_volume,GEELY,11.0,fixed primary,17
+rrf_without_volume,ROBERT BOSCH,16.0,fixed primary,17
+rrf_without_volume,MERCEDES BENZ,17.0,fixed primary,17
+rrf_without_volume,GUANGDONG POWER GRID,15.0,fixed primary,17
+mean_without_volume,FORD GLOBAL TECH,3.0,fixed primary,17
+mean_without_volume,AULTON NEW ENERGY,2.0,fixed primary,17
+mean_without_volume,HYUNDAI MOTOR,5.0,fixed primary,17
+mean_without_volume,TOYOTA MOTOR,6.0,fixed primary,17
+mean_without_volume,HUAWEI TECH,1.0,fixed primary,17
+mean_without_volume,ABB,4.0,fixed primary,17
+mean_without_volume,HONDA MOTOR,7.0,fixed primary,17
+mean_without_volume,STATE GRID,13.0,fixed primary,17
+mean_without_volume,MAHLE INT,8.0,fixed primary,17
+mean_without_volume,BYD,9.0,fixed primary,17
+mean_without_volume,VOLKSWAGEN,10.0,fixed primary,17
+mean_without_volume,SIEMENS,14.0,fixed primary,17
+mean_without_volume,BAYERISCHE MOTOREN WERKE,12.0,fixed primary,17
+mean_without_volume,GEELY,11.0,fixed primary,17
+mean_without_volume,ROBERT BOSCH,16.0,fixed primary,17
+mean_without_volume,MERCEDES BENZ,17.0,fixed primary,17
+mean_without_volume,GUANGDONG POWER GRID,15.0,fixed primary,17
+rrf_without_influence,FORD GLOBAL TECH,2.0,fixed primary,17
+rrf_without_influence,AULTON NEW ENERGY,4.0,fixed primary,17
+rrf_without_influence,HYUNDAI MOTOR,3.0,fixed primary,17
+rrf_without_influence,TOYOTA MOTOR,1.0,fixed primary,17
+rrf_without_influence,HUAWEI TECH,6.0,fixed primary,17
+rrf_without_influence,ABB,5.0,fixed primary,17
+rrf_without_influence,HONDA MOTOR,8.0,fixed primary,17
+rrf_without_influence,STATE GRID,7.0,fixed primary,17
+rrf_without_influence,MAHLE INT,13.0,fixed primary,17
+rrf_without_influence,BYD,9.0,fixed primary,17
+rrf_without_influence,VOLKSWAGEN,10.0,fixed primary,17
+rrf_without_influence,SIEMENS,11.0,fixed primary,17
+rrf_without_influence,BAYERISCHE MOTOREN WERKE,12.0,fixed primary,17
+rrf_without_influence,GEELY,15.0,fixed primary,17
+rrf_without_influence,ROBERT BOSCH,14.0,fixed primary,17
+rrf_without_influence,MERCEDES BENZ,16.0,fixed primary,17
+rrf_without_influence,GUANGDONG POWER GRID,17.0,fixed primary,17
+mean_without_influence,FORD GLOBAL TECH,3.0,fixed primary,17
+mean_without_influence,AULTON NEW ENERGY,7.0,fixed primary,17
+mean_without_influence,HYUNDAI MOTOR,2.0,fixed primary,17
+mean_without_influence,TOYOTA MOTOR,4.0,fixed primary,17
+mean_without_influence,HUAWEI TECH,11.0,fixed primary,17
+mean_without_influence,ABB,9.0,fixed primary,17
+mean_without_influence,HONDA MOTOR,5.0,fixed primary,17
+mean_without_influence,STATE GRID,1.0,fixed primary,17
+mean_without_influence,MAHLE INT,13.0,fixed primary,17
+mean_without_influence,BYD,6.0,fixed primary,17
+mean_without_influence,VOLKSWAGEN,12.0,fixed primary,17
+mean_without_influence,SIEMENS,8.0,fixed primary,17
+mean_without_influence,BAYERISCHE MOTOREN WERKE,10.0,fixed primary,17
+mean_without_influence,GEELY,15.0,fixed primary,17
+mean_without_influence,ROBERT BOSCH,14.0,fixed primary,17
+mean_without_influence,MERCEDES BENZ,16.0,fixed primary,17
+mean_without_influence,GUANGDONG POWER GRID,17.0,fixed primary,17
+rrf_without_success,FORD GLOBAL TECH,1.0,fixed primary,17
+rrf_without_success,AULTON NEW ENERGY,4.0,fixed primary,17
+rrf_without_success,HYUNDAI MOTOR,2.0,fixed primary,17
+rrf_without_success,TOYOTA MOTOR,3.0,fixed primary,17
+rrf_without_success,HUAWEI TECH,8.0,fixed primary,17
+rrf_without_success,ABB,5.0,fixed primary,17
+rrf_without_success,HONDA MOTOR,7.0,fixed primary,17
+rrf_without_success,STATE GRID,9.0,fixed primary,17
+rrf_without_success,MAHLE INT,6.0,fixed primary,17
+rrf_without_success,BYD,12.0,fixed primary,17
+rrf_without_success,VOLKSWAGEN,15.0,fixed primary,17
+rrf_without_success,SIEMENS,10.0,fixed primary,17
+rrf_without_success,BAYERISCHE MOTOREN WERKE,11.0,fixed primary,17
+rrf_without_success,GEELY,17.0,fixed primary,17
+rrf_without_success,ROBERT BOSCH,13.0,fixed primary,17
+rrf_without_success,MERCEDES BENZ,14.0,fixed primary,17
+rrf_without_success,GUANGDONG POWER GRID,16.0,fixed primary,17
+mean_without_success,FORD GLOBAL TECH,2.0,fixed primary,17
+mean_without_success,AULTON NEW ENERGY,6.0,fixed primary,17
+mean_without_success,HYUNDAI MOTOR,3.0,fixed primary,17
+mean_without_success,TOYOTA MOTOR,4.0,fixed primary,17
+mean_without_success,HUAWEI TECH,5.0,fixed primary,17
+mean_without_success,ABB,9.0,fixed primary,17
+mean_without_success,HONDA MOTOR,7.0,fixed primary,17
+mean_without_success,STATE GRID,1.0,fixed primary,17
+mean_without_success,MAHLE INT,10.0,fixed primary,17
+mean_without_success,BYD,12.0,fixed primary,17
+mean_without_success,VOLKSWAGEN,14.0,fixed primary,17
+mean_without_success,SIEMENS,8.0,fixed primary,17
+mean_without_success,BAYERISCHE MOTOREN WERKE,11.0,fixed primary,17
+mean_without_success,GEELY,17.0,fixed primary,17
+mean_without_success,ROBERT BOSCH,13.0,fixed primary,17
+mean_without_success,MERCEDES BENZ,15.0,fixed primary,17
+mean_without_success,GUANGDONG POWER GRID,16.0,fixed primary,17
+rrf_without_globalization,FORD GLOBAL TECH,4.0,fixed primary,17
+rrf_without_globalization,AULTON NEW ENERGY,3.0,fixed primary,17
+rrf_without_globalization,HYUNDAI MOTOR,1.0,fixed primary,17
+rrf_without_globalization,TOYOTA MOTOR,5.0,fixed primary,17
+rrf_without_globalization,HUAWEI TECH,2.0,fixed primary,17
+rrf_without_globalization,ABB,10.0,fixed primary,17
+rrf_without_globalization,HONDA MOTOR,8.0,fixed primary,17
+rrf_without_globalization,STATE GRID,6.0,fixed primary,17
+rrf_without_globalization,MAHLE INT,12.0,fixed primary,17
+rrf_without_globalization,BYD,7.0,fixed primary,17
+rrf_without_globalization,VOLKSWAGEN,9.0,fixed primary,17
+rrf_without_globalization,SIEMENS,14.0,fixed primary,17
+rrf_without_globalization,BAYERISCHE MOTOREN WERKE,13.0,fixed primary,17
+rrf_without_globalization,GEELY,11.0,fixed primary,17
+rrf_without_globalization,ROBERT BOSCH,16.0,fixed primary,17
+rrf_without_globalization,MERCEDES BENZ,15.0,fixed primary,17
+rrf_without_globalization,GUANGDONG POWER GRID,17.0,fixed primary,17
+mean_without_globalization,FORD GLOBAL TECH,4.0,fixed primary,17
+mean_without_globalization,AULTON NEW ENERGY,5.0,fixed primary,17
+mean_without_globalization,HYUNDAI MOTOR,2.0,fixed primary,17
+mean_without_globalization,TOYOTA MOTOR,6.0,fixed primary,17
+mean_without_globalization,HUAWEI TECH,3.0,fixed primary,17
+mean_without_globalization,ABB,12.0,fixed primary,17
+mean_without_globalization,HONDA MOTOR,8.0,fixed primary,17
+mean_without_globalization,STATE GRID,1.0,fixed primary,17
+mean_without_globalization,MAHLE INT,14.0,fixed primary,17
+mean_without_globalization,BYD,7.0,fixed primary,17
+mean_without_globalization,VOLKSWAGEN,9.0,fixed primary,17
+mean_without_globalization,SIEMENS,11.0,fixed primary,17
+mean_without_globalization,BAYERISCHE MOTOREN WERKE,10.0,fixed primary,17
+mean_without_globalization,GEELY,13.0,fixed primary,17
+mean_without_globalization,ROBERT BOSCH,15.0,fixed primary,17
+mean_without_globalization,MERCEDES BENZ,17.0,fixed primary,17
+mean_without_globalization,GUANGDONG POWER GRID,16.0,fixed primary,17
+fwd5_multi,FORD GLOBAL TECH,1.0,fixed primary,17
+fwd5_multi,AULTON NEW ENERGY,2.0,fixed primary,17
+fwd5_multi,HYUNDAI MOTOR,5.0,fixed primary,17
+fwd5_multi,TOYOTA MOTOR,3.0,fixed primary,17
+fwd5_multi,HUAWEI TECH,4.0,fixed primary,17
+fwd5_multi,ABB,6.0,fixed primary,17
+fwd5_multi,HONDA MOTOR,7.0,fixed primary,17
+fwd5_multi,STATE GRID,8.0,fixed primary,17
+fwd5_multi,MAHLE INT,9.0,fixed primary,17
+fwd5_multi,BYD,10.0,fixed primary,17
+fwd5_multi,VOLKSWAGEN,11.0,fixed primary,17
+fwd5_multi,SIEMENS,12.0,fixed primary,17
+fwd5_multi,BAYERISCHE MOTOREN WERKE,13.0,fixed primary,17
+fwd5_multi,GEELY,14.0,fixed primary,17
+fwd5_multi,ROBERT BOSCH,15.0,fixed primary,17
+fwd5_multi,MERCEDES BENZ,16.0,fixed primary,17
+fwd5_multi,GUANGDONG POWER GRID,17.0,fixed primary,17
+fwd5_year_only,FORD GLOBAL TECH,1.0,fixed primary,17
+fwd5_year_only,AULTON NEW ENERGY,2.0,fixed primary,17
+fwd5_year_only,HYUNDAI MOTOR,3.0,fixed primary,17
+fwd5_year_only,TOYOTA MOTOR,4.0,fixed primary,17
+fwd5_year_only,HUAWEI TECH,5.0,fixed primary,17
+fwd5_year_only,ABB,6.0,fixed primary,17
+fwd5_year_only,HONDA MOTOR,7.0,fixed primary,17
+fwd5_year_only,STATE GRID,8.0,fixed primary,17
+fwd5_year_only,MAHLE INT,9.0,fixed primary,17
+fwd5_year_only,BYD,10.0,fixed primary,17
+fwd5_year_only,VOLKSWAGEN,11.0,fixed primary,17
+fwd5_year_only,SIEMENS,12.0,fixed primary,17
+fwd5_year_only,BAYERISCHE MOTOREN WERKE,13.0,fixed primary,17
+fwd5_year_only,GEELY,14.0,fixed primary,17
+fwd5_year_only,ROBERT BOSCH,15.0,fixed primary,17
+fwd5_year_only,MERCEDES BENZ,16.0,fixed primary,17
+fwd5_year_only,GUANGDONG POWER GRID,17.0,fixed primary,17
+fwd5_cpc_only,FORD GLOBAL TECH,1.0,common subset,11
+fwd5_cpc_only,AULTON NEW ENERGY,4.0,common subset,11
+fwd5_cpc_only,HYUNDAI MOTOR,2.0,common subset,11
+fwd5_cpc_only,HUAWEI TECH,3.0,common subset,11
+fwd5_cpc_only,ABB,5.0,common subset,11
+fwd5_cpc_only,MAHLE INT,6.0,common subset,11
+fwd5_cpc_only,VOLKSWAGEN,7.0,common subset,11
+fwd5_cpc_only,SIEMENS,8.0,common subset,11
+fwd5_cpc_only,BAYERISCHE MOTOREN WERKE,9.0,common subset,11
+fwd5_cpc_only,ROBERT BOSCH,10.0,common subset,11
+fwd5_cpc_only,MERCEDES BENZ,11.0,common subset,11
+fwd3_norm,FORD GLOBAL TECH,1.0,fixed primary,17
+fwd3_norm,AULTON NEW ENERGY,2.0,fixed primary,17
+fwd3_norm,HYUNDAI MOTOR,3.0,fixed primary,17
+fwd3_norm,TOYOTA MOTOR,4.0,fixed primary,17
+fwd3_norm,HUAWEI TECH,5.0,fixed primary,17
+fwd3_norm,ABB,6.0,fixed primary,17
+fwd3_norm,HONDA MOTOR,7.0,fixed primary,17
+fwd3_norm,STATE GRID,8.0,fixed primary,17
+fwd3_norm,MAHLE INT,10.0,fixed primary,17
+fwd3_norm,BYD,9.0,fixed primary,17
+fwd3_norm,VOLKSWAGEN,11.0,fixed primary,17
+fwd3_norm,SIEMENS,12.0,fixed primary,17
+fwd3_norm,BAYERISCHE MOTOREN WERKE,13.0,fixed primary,17
+fwd3_norm,GEELY,14.0,fixed primary,17
+fwd3_norm,ROBERT BOSCH,15.0,fixed primary,17
+fwd3_norm,MERCEDES BENZ,16.0,fixed primary,17
+fwd3_norm,GUANGDONG POWER GRID,17.0,fixed primary,17
+fwd7_norm,HUAWEI TECH,1.0,common subset,6
+fwd7_norm,HONDA MOTOR,2.0,common subset,6
+fwd7_norm,STATE GRID,3.0,common subset,6
+fwd7_norm,SIEMENS,4.0,common subset,6
+fwd7_norm,GEELY,5.0,common subset,6
+fwd7_norm,GUANGDONG POWER GRID,6.0,common subset,6
+success_raw,FORD GLOBAL TECH,2.0,fixed primary,17
+success_raw,AULTON NEW ENERGY,6.0,fixed primary,17
+success_raw,HYUNDAI MOTOR,3.0,fixed primary,17
+success_raw,TOYOTA MOTOR,1.0,fixed primary,17
+success_raw,HUAWEI TECH,4.0,fixed primary,17
+success_raw,ABB,7.0,fixed primary,17
+success_raw,HONDA MOTOR,5.0,fixed primary,17
+success_raw,STATE GRID,9.0,fixed primary,17
+success_raw,MAHLE INT,8.0,fixed primary,17
+success_raw,BYD,10.0,fixed primary,17
+success_raw,VOLKSWAGEN,14.0,fixed primary,17
+success_raw,SIEMENS,11.0,fixed primary,17
+success_raw,BAYERISCHE MOTOREN WERKE,12.0,fixed primary,17
+success_raw,GEELY,13.0,fixed primary,17
+success_raw,ROBERT BOSCH,15.0,fixed primary,17
+success_raw,MERCEDES BENZ,16.0,fixed primary,17
+success_raw,GUANGDONG POWER GRID,17.0,fixed primary,17
+success_app_weighted,FORD GLOBAL TECH,2.0,fixed primary,17
+success_app_weighted,AULTON NEW ENERGY,7.0,fixed primary,17
+success_app_weighted,HYUNDAI MOTOR,3.0,fixed primary,17
+success_app_weighted,TOYOTA MOTOR,1.0,fixed primary,17
+success_app_weighted,HUAWEI TECH,4.0,fixed primary,17
+success_app_weighted,ABB,5.0,fixed primary,17
+success_app_weighted,HONDA MOTOR,6.0,fixed primary,17
+success_app_weighted,STATE GRID,9.0,fixed primary,17
+success_app_weighted,MAHLE INT,8.0,fixed primary,17
+success_app_weighted,BYD,10.0,fixed primary,17
+success_app_weighted,VOLKSWAGEN,13.0,fixed primary,17
+success_app_weighted,SIEMENS,11.0,fixed primary,17
+success_app_weighted,BAYERISCHE MOTOREN WERKE,12.0,fixed primary,17
+success_app_weighted,GEELY,14.0,fixed primary,17
+success_app_weighted,ROBERT BOSCH,15.0,fixed primary,17
+success_app_weighted,MERCEDES BENZ,16.0,fixed primary,17
+success_app_weighted,GUANGDONG POWER GRID,17.0,fixed primary,17
+quadrilateral_share,FORD GLOBAL TECH,7.0,fixed primary,17
+quadrilateral_share,AULTON NEW ENERGY,3.0,fixed primary,17
+quadrilateral_share,HYUNDAI MOTOR,4.0,fixed primary,17
+quadrilateral_share,TOYOTA MOTOR,1.0,fixed primary,17
+quadrilateral_share,HUAWEI TECH,2.0,fixed primary,17
+quadrilateral_share,ABB,8.0,fixed primary,17
+quadrilateral_share,HONDA MOTOR,6.0,fixed primary,17
+quadrilateral_share,STATE GRID,9.0,fixed primary,17
+quadrilateral_share,MAHLE INT,13.0,fixed primary,17
+quadrilateral_share,BYD,5.0,fixed primary,17
+quadrilateral_share,VOLKSWAGEN,10.0,fixed primary,17
+quadrilateral_share,SIEMENS,11.0,fixed primary,17
+quadrilateral_share,BAYERISCHE MOTOREN WERKE,14.0,fixed primary,17
+quadrilateral_share,GEELY,12.0,fixed primary,17
+quadrilateral_share,ROBERT BOSCH,15.0,fixed primary,17
+quadrilateral_share,MERCEDES BENZ,16.0,fixed primary,17
+quadrilateral_share,GUANGDONG POWER GRID,17.0,fixed primary,17
+influence_nonself_upper,ABB,6.0,fixed primary,17
+influence_nonself_upper,AULTON NEW ENERGY,3.0,fixed primary,17
+influence_nonself_upper,BAYERISCHE MOTOREN WERKE,14.0,fixed primary,17
+influence_nonself_upper,BYD,8.0,fixed primary,17
+influence_nonself_upper,FORD GLOBAL TECH,1.0,fixed primary,17
+influence_nonself_upper,GEELY,13.0,fixed primary,17
+influence_nonself_upper,GUANGDONG POWER GRID,17.0,fixed primary,17
+influence_nonself_upper,HONDA MOTOR,7.0,fixed primary,17
+influence_nonself_upper,HUAWEI TECH,5.0,fixed primary,17
+influence_nonself_upper,HYUNDAI MOTOR,2.0,fixed primary,17
+influence_nonself_upper,MAHLE INT,12.0,fixed primary,17
+influence_nonself_upper,MERCEDES BENZ,16.0,fixed primary,17
+influence_nonself_upper,ROBERT BOSCH,15.0,fixed primary,17
+influence_nonself_upper,SIEMENS,11.0,fixed primary,17
+influence_nonself_upper,STATE GRID,9.0,fixed primary,17
+influence_nonself_upper,TOYOTA MOTOR,4.0,fixed primary,17
+influence_nonself_upper,VOLKSWAGEN,10.0,fixed primary,17
+influence_external_lower,ABB,6.0,fixed primary,17
+influence_external_lower,AULTON NEW ENERGY,3.0,fixed primary,17
+influence_external_lower,BAYERISCHE MOTOREN WERKE,14.0,fixed primary,17
+influence_external_lower,BYD,8.0,fixed primary,17
+influence_external_lower,FORD GLOBAL TECH,1.0,fixed primary,17
+influence_external_lower,GEELY,13.0,fixed primary,17
+influence_external_lower,GUANGDONG POWER GRID,16.0,fixed primary,17
+influence_external_lower,HONDA MOTOR,7.0,fixed primary,17
+influence_external_lower,HUAWEI TECH,4.0,fixed primary,17
+influence_external_lower,HYUNDAI MOTOR,2.0,fixed primary,17
+influence_external_lower,MAHLE INT,12.0,fixed primary,17
+influence_external_lower,MERCEDES BENZ,17.0,fixed primary,17
+influence_external_lower,ROBERT BOSCH,15.0,fixed primary,17
+influence_external_lower,SIEMENS,11.0,fixed primary,17
+influence_external_lower,STATE GRID,9.0,fixed primary,17
+influence_external_lower,TOYOTA MOTOR,5.0,fixed primary,17
+influence_external_lower,VOLKSWAGEN,10.0,fixed primary,17
+separate_original_5_raw,TOYOTA MOTOR,2.0,changed cohort/specification,14
+separate_original_5_raw,STATE GRID,8.0,changed cohort/specification,14
+separate_original_5_raw,HYUNDAI MOTOR,4.0,changed cohort/specification,14
+separate_original_5_raw,KIA,3.0,changed cohort/specification,14
+separate_original_5_raw,MERCEDES BENZ,13.0,changed cohort/specification,14
+separate_original_5_raw,AULTON NEW ENERGY,7.0,changed cohort/specification,14
+separate_original_5_raw,BAYERISCHE MOTOREN WERKE,12.0,changed cohort/specification,14
+separate_original_5_raw,FORD GLOBAL TECH,1.0,changed cohort/specification,14
+separate_original_5_raw,GEELY,11.0,changed cohort/specification,14
+separate_original_5_raw,VOLKSWAGEN,10.0,changed cohort/specification,14
+separate_original_5_raw,GUANGDONG POWER GRID,14.0,changed cohort/specification,14
+separate_original_5_raw,HUAWEI TECH,5.0,changed cohort/specification,14
+separate_original_5_raw,MAHLE INT,9.0,changed cohort/specification,14
+separate_original_5_raw,CHINA FAW,6.0,changed cohort/specification,14
+separate_original_5_adjusted,TOYOTA MOTOR,4.0,changed cohort/specification,14
+separate_original_5_adjusted,STATE GRID,8.0,changed cohort/specification,14
+separate_original_5_adjusted,HYUNDAI MOTOR,6.0,changed cohort/specification,14
+separate_original_5_adjusted,KIA,5.0,changed cohort/specification,14
+separate_original_5_adjusted,MERCEDES BENZ,13.0,changed cohort/specification,14
+separate_original_5_adjusted,AULTON NEW ENERGY,2.0,changed cohort/specification,14
+separate_original_5_adjusted,BAYERISCHE MOTOREN WERKE,12.0,changed cohort/specification,14
+separate_original_5_adjusted,FORD GLOBAL TECH,1.0,changed cohort/specification,14
+separate_original_5_adjusted,GEELY,11.0,changed cohort/specification,14
+separate_original_5_adjusted,VOLKSWAGEN,10.0,changed cohort/specification,14
+separate_original_5_adjusted,GUANGDONG POWER GRID,14.0,changed cohort/specification,14
+separate_original_5_adjusted,HUAWEI TECH,3.0,changed cohort/specification,14
+separate_original_5_adjusted,MAHLE INT,9.0,changed cohort/specification,14
+separate_original_5_adjusted,CHINA FAW,7.0,changed cohort/specification,14
+separate_original_10_raw,TOYOTA MOTOR,2.0,changed cohort/specification,13
+separate_original_10_raw,STATE GRID,7.0,changed cohort/specification,13
+separate_original_10_raw,HYUNDAI MOTOR,5.0,changed cohort/specification,13
+separate_original_10_raw,KIA,3.0,changed cohort/specification,13
+separate_original_10_raw,MERCEDES BENZ,12.0,changed cohort/specification,13
+separate_original_10_raw,AULTON NEW ENERGY,6.0,changed cohort/specification,13
+separate_original_10_raw,BAYERISCHE MOTOREN WERKE,11.0,changed cohort/specification,13
+separate_original_10_raw,FORD GLOBAL TECH,1.0,changed cohort/specification,13
+separate_original_10_raw,GEELY,10.0,changed cohort/specification,13
+separate_original_10_raw,VOLKSWAGEN,9.0,changed cohort/specification,13
+separate_original_10_raw,GUANGDONG POWER GRID,13.0,changed cohort/specification,13
+separate_original_10_raw,HUAWEI TECH,4.0,changed cohort/specification,13
+separate_original_10_raw,MAHLE INT,8.0,changed cohort/specification,13
+separate_original_10_adjusted,TOYOTA MOTOR,4.0,changed cohort/specification,13
+separate_original_10_adjusted,STATE GRID,7.0,changed cohort/specification,13
+separate_original_10_adjusted,HYUNDAI MOTOR,6.0,changed cohort/specification,13
+separate_original_10_adjusted,KIA,5.0,changed cohort/specification,13
+separate_original_10_adjusted,MERCEDES BENZ,12.0,changed cohort/specification,13
+separate_original_10_adjusted,AULTON NEW ENERGY,2.0,changed cohort/specification,13
+separate_original_10_adjusted,BAYERISCHE MOTOREN WERKE,11.0,changed cohort/specification,13
+separate_original_10_adjusted,FORD GLOBAL TECH,1.0,changed cohort/specification,13
+separate_original_10_adjusted,GEELY,10.0,changed cohort/specification,13
+separate_original_10_adjusted,VOLKSWAGEN,9.0,changed cohort/specification,13
+separate_original_10_adjusted,GUANGDONG POWER GRID,13.0,changed cohort/specification,13
+separate_original_10_adjusted,HUAWEI TECH,3.0,changed cohort/specification,13
+separate_original_10_adjusted,MAHLE INT,8.0,changed cohort/specification,13
+separate_original_15_raw,TOYOTA MOTOR,2.0,changed cohort/specification,11
+separate_original_15_raw,STATE GRID,6.0,changed cohort/specification,11
+separate_original_15_raw,HYUNDAI MOTOR,3.0,changed cohort/specification,11
+separate_original_15_raw,KIA,4.0,changed cohort/specification,11
+separate_original_15_raw,MERCEDES BENZ,10.0,changed cohort/specification,11
+separate_original_15_raw,AULTON NEW ENERGY,5.0,changed cohort/specification,11
+separate_original_15_raw,BAYERISCHE MOTOREN WERKE,9.0,changed cohort/specification,11
+separate_original_15_raw,FORD GLOBAL TECH,1.0,changed cohort/specification,11
+separate_original_15_raw,GEELY,8.0,changed cohort/specification,11
+separate_original_15_raw,VOLKSWAGEN,7.0,changed cohort/specification,11
+separate_original_15_raw,GUANGDONG POWER GRID,11.0,changed cohort/specification,11
+separate_original_15_adjusted,TOYOTA MOTOR,5.0,changed cohort/specification,11
+separate_original_15_adjusted,STATE GRID,6.0,changed cohort/specification,11
+separate_original_15_adjusted,HYUNDAI MOTOR,3.0,changed cohort/specification,11
+separate_original_15_adjusted,KIA,4.0,changed cohort/specification,11
+separate_original_15_adjusted,MERCEDES BENZ,10.0,changed cohort/specification,11
+separate_original_15_adjusted,AULTON NEW ENERGY,1.0,changed cohort/specification,11
+separate_original_15_adjusted,BAYERISCHE MOTOREN WERKE,9.0,changed cohort/specification,11
+separate_original_15_adjusted,FORD GLOBAL TECH,2.0,changed cohort/specification,11
+separate_original_15_adjusted,GEELY,8.0,changed cohort/specification,11
+separate_original_15_adjusted,VOLKSWAGEN,7.0,changed cohort/specification,11
+separate_original_15_adjusted,GUANGDONG POWER GRID,11.0,changed cohort/specification,11
+separate_original_20_raw,TOYOTA MOTOR,2.0,changed cohort/specification,11
+separate_original_20_raw,STATE GRID,6.0,changed cohort/specification,11
+separate_original_20_raw,HYUNDAI MOTOR,3.0,changed cohort/specification,11
+separate_original_20_raw,KIA,4.0,changed cohort/specification,11
+separate_original_20_raw,MERCEDES BENZ,10.0,changed cohort/specification,11
+separate_original_20_raw,AULTON NEW ENERGY,5.0,changed cohort/specification,11
+separate_original_20_raw,BAYERISCHE MOTOREN WERKE,9.0,changed cohort/specification,11
+separate_original_20_raw,FORD GLOBAL TECH,1.0,changed cohort/specification,11
+separate_original_20_raw,GEELY,8.0,changed cohort/specification,11
+separate_original_20_raw,VOLKSWAGEN,7.0,changed cohort/specification,11
+separate_original_20_raw,GUANGDONG POWER GRID,11.0,changed cohort/specification,11
+separate_original_20_adjusted,TOYOTA MOTOR,5.0,changed cohort/specification,11
+separate_original_20_adjusted,STATE GRID,6.0,changed cohort/specification,11
+separate_original_20_adjusted,HYUNDAI MOTOR,3.0,changed cohort/specification,11
+separate_original_20_adjusted,KIA,4.0,changed cohort/specification,11
+separate_original_20_adjusted,MERCEDES BENZ,10.0,changed cohort/specification,11
+separate_original_20_adjusted,AULTON NEW ENERGY,1.0,changed cohort/specification,11
+separate_original_20_adjusted,BAYERISCHE MOTOREN WERKE,9.0,changed cohort/specification,11
+separate_original_20_adjusted,FORD GLOBAL TECH,2.0,changed cohort/specification,11
+separate_original_20_adjusted,GEELY,8.0,changed cohort/specification,11
+separate_original_20_adjusted,VOLKSWAGEN,7.0,changed cohort/specification,11
+separate_original_20_adjusted,GUANGDONG POWER GRID,11.0,changed cohort/specification,11
+separate_expanded_5_raw,TOYOTA MOTOR,1.0,changed cohort/specification,19
+separate_expanded_5_raw,STATE GRID,11.0,changed cohort/specification,19
+separate_expanded_5_raw,HYUNDAI MOTOR,4.0,changed cohort/specification,19
+separate_expanded_5_raw,KIA,3.0,changed cohort/specification,19
+separate_expanded_5_raw,MERCEDES BENZ,18.0,changed cohort/specification,19
+separate_expanded_5_raw,AULTON NEW ENERGY,8.0,changed cohort/specification,19
+separate_expanded_5_raw,BAYERISCHE MOTOREN WERKE,14.0,changed cohort/specification,19
+separate_expanded_5_raw,FORD GLOBAL TECH,2.0,changed cohort/specification,19
+separate_expanded_5_raw,GEELY,15.0,changed cohort/specification,19
+separate_expanded_5_raw,VOLKSWAGEN,16.0,changed cohort/specification,19
+separate_expanded_5_raw,GUANGDONG POWER GRID,19.0,changed cohort/specification,19
+separate_expanded_5_raw,HUAWEI TECH,5.0,changed cohort/specification,19
+separate_expanded_5_raw,MAHLE INT,10.0,changed cohort/specification,19
+separate_expanded_5_raw,CHINA FAW,7.0,changed cohort/specification,19
+separate_expanded_5_raw,HONDA MOTOR,6.0,changed cohort/specification,19
+separate_expanded_5_raw,SIEMENS,13.0,changed cohort/specification,19
+separate_expanded_5_raw,ROBERT BOSCH,17.0,changed cohort/specification,19
+separate_expanded_5_raw,BYD,12.0,changed cohort/specification,19
+separate_expanded_5_raw,ABB,9.0,changed cohort/specification,19
+separate_expanded_5_adjusted,TOYOTA MOTOR,3.0,changed cohort/specification,19
+separate_expanded_5_adjusted,STATE GRID,10.0,changed cohort/specification,19
+separate_expanded_5_adjusted,HYUNDAI MOTOR,5.0,changed cohort/specification,19
+separate_expanded_5_adjusted,KIA,4.0,changed cohort/specification,19
+separate_expanded_5_adjusted,MERCEDES BENZ,18.0,changed cohort/specification,19
+separate_expanded_5_adjusted,AULTON NEW ENERGY,2.0,changed cohort/specification,19
+separate_expanded_5_adjusted,BAYERISCHE MOTOREN WERKE,15.0,changed cohort/specification,19
+separate_expanded_5_adjusted,FORD GLOBAL TECH,1.0,changed cohort/specification,19
+separate_expanded_5_adjusted,GEELY,16.0,changed cohort/specification,19
+separate_expanded_5_adjusted,VOLKSWAGEN,13.0,changed cohort/specification,19
+separate_expanded_5_adjusted,GUANGDONG POWER GRID,19.0,changed cohort/specification,19
+separate_expanded_5_adjusted,HUAWEI TECH,6.0,changed cohort/specification,19
+separate_expanded_5_adjusted,MAHLE INT,11.0,changed cohort/specification,19
+separate_expanded_5_adjusted,CHINA FAW,7.0,changed cohort/specification,19
+separate_expanded_5_adjusted,HONDA MOTOR,9.0,changed cohort/specification,19
+separate_expanded_5_adjusted,SIEMENS,14.0,changed cohort/specification,19
+separate_expanded_5_adjusted,ROBERT BOSCH,17.0,changed cohort/specification,19
+separate_expanded_5_adjusted,BYD,12.0,changed cohort/specification,19
+separate_expanded_5_adjusted,ABB,8.0,changed cohort/specification,19
+separate_expanded_10_raw,TOYOTA MOTOR,1.0,changed cohort/specification,18
+separate_expanded_10_raw,STATE GRID,10.0,changed cohort/specification,18
+separate_expanded_10_raw,HYUNDAI MOTOR,4.0,changed cohort/specification,18
+separate_expanded_10_raw,KIA,3.0,changed cohort/specification,18
+separate_expanded_10_raw,MERCEDES BENZ,17.0,changed cohort/specification,18
+separate_expanded_10_raw,AULTON NEW ENERGY,7.0,changed cohort/specification,18
+separate_expanded_10_raw,BAYERISCHE MOTOREN WERKE,13.0,changed cohort/specification,18
+separate_expanded_10_raw,FORD GLOBAL TECH,2.0,changed cohort/specification,18
+separate_expanded_10_raw,GEELY,14.0,changed cohort/specification,18
+separate_expanded_10_raw,VOLKSWAGEN,15.0,changed cohort/specification,18
+separate_expanded_10_raw,GUANGDONG POWER GRID,18.0,changed cohort/specification,18
+separate_expanded_10_raw,HUAWEI TECH,5.0,changed cohort/specification,18
+separate_expanded_10_raw,MAHLE INT,9.0,changed cohort/specification,18
+separate_expanded_10_raw,HONDA MOTOR,6.0,changed cohort/specification,18
+separate_expanded_10_raw,SIEMENS,12.0,changed cohort/specification,18
+separate_expanded_10_raw,ROBERT BOSCH,16.0,changed cohort/specification,18
+separate_expanded_10_raw,BYD,11.0,changed cohort/specification,18
+separate_expanded_10_raw,ABB,8.0,changed cohort/specification,18
+separate_expanded_10_adjusted,TOYOTA MOTOR,6.0,changed cohort/specification,18
+separate_expanded_10_adjusted,STATE GRID,9.0,changed cohort/specification,18
+separate_expanded_10_adjusted,HYUNDAI MOTOR,4.0,changed cohort/specification,18
+separate_expanded_10_adjusted,KIA,3.0,changed cohort/specification,18
+separate_expanded_10_adjusted,MERCEDES BENZ,17.0,changed cohort/specification,18
+separate_expanded_10_adjusted,AULTON NEW ENERGY,2.0,changed cohort/specification,18
+separate_expanded_10_adjusted,BAYERISCHE MOTOREN WERKE,14.0,changed cohort/specification,18
+separate_expanded_10_adjusted,FORD GLOBAL TECH,1.0,changed cohort/specification,18
+separate_expanded_10_adjusted,GEELY,15.0,changed cohort/specification,18
+separate_expanded_10_adjusted,VOLKSWAGEN,12.0,changed cohort/specification,18
+separate_expanded_10_adjusted,GUANGDONG POWER GRID,18.0,changed cohort/specification,18
+separate_expanded_10_adjusted,HUAWEI TECH,5.0,changed cohort/specification,18
+separate_expanded_10_adjusted,MAHLE INT,11.0,changed cohort/specification,18
+separate_expanded_10_adjusted,HONDA MOTOR,8.0,changed cohort/specification,18
+separate_expanded_10_adjusted,SIEMENS,13.0,changed cohort/specification,18
+separate_expanded_10_adjusted,ROBERT BOSCH,16.0,changed cohort/specification,18
+separate_expanded_10_adjusted,BYD,10.0,changed cohort/specification,18
+separate_expanded_10_adjusted,ABB,7.0,changed cohort/specification,18
+separate_expanded_15_raw,TOYOTA MOTOR,1.0,changed cohort/specification,16
+separate_expanded_15_raw,STATE GRID,8.0,changed cohort/specification,16
+separate_expanded_15_raw,HYUNDAI MOTOR,3.0,changed cohort/specification,16
+separate_expanded_15_raw,KIA,4.0,changed cohort/specification,16
+separate_expanded_15_raw,MERCEDES BENZ,15.0,changed cohort/specification,16
+separate_expanded_15_raw,AULTON NEW ENERGY,6.0,changed cohort/specification,16
+separate_expanded_15_raw,BAYERISCHE MOTOREN WERKE,11.0,changed cohort/specification,16
+separate_expanded_15_raw,FORD GLOBAL TECH,2.0,changed cohort/specification,16
+separate_expanded_15_raw,GEELY,12.0,changed cohort/specification,16
+separate_expanded_15_raw,VOLKSWAGEN,13.0,changed cohort/specification,16
+separate_expanded_15_raw,GUANGDONG POWER GRID,16.0,changed cohort/specification,16
+separate_expanded_15_raw,HONDA MOTOR,5.0,changed cohort/specification,16
+separate_expanded_15_raw,SIEMENS,10.0,changed cohort/specification,16
+separate_expanded_15_raw,ROBERT BOSCH,14.0,changed cohort/specification,16
+separate_expanded_15_raw,BYD,9.0,changed cohort/specification,16
+separate_expanded_15_raw,ABB,7.0,changed cohort/specification,16
+separate_expanded_15_adjusted,TOYOTA MOTOR,5.0,changed cohort/specification,16
+separate_expanded_15_adjusted,STATE GRID,9.0,changed cohort/specification,16
+separate_expanded_15_adjusted,HYUNDAI MOTOR,3.0,changed cohort/specification,16
+separate_expanded_15_adjusted,KIA,4.0,changed cohort/specification,16
+separate_expanded_15_adjusted,MERCEDES BENZ,15.0,changed cohort/specification,16
+separate_expanded_15_adjusted,AULTON NEW ENERGY,1.0,changed cohort/specification,16
+separate_expanded_15_adjusted,BAYERISCHE MOTOREN WERKE,13.0,changed cohort/specification,16
+separate_expanded_15_adjusted,FORD GLOBAL TECH,2.0,changed cohort/specification,16
+separate_expanded_15_adjusted,GEELY,12.0,changed cohort/specification,16
+separate_expanded_15_adjusted,VOLKSWAGEN,10.0,changed cohort/specification,16
+separate_expanded_15_adjusted,GUANGDONG POWER GRID,16.0,changed cohort/specification,16
+separate_expanded_15_adjusted,HONDA MOTOR,7.0,changed cohort/specification,16
+separate_expanded_15_adjusted,SIEMENS,11.0,changed cohort/specification,16
+separate_expanded_15_adjusted,ROBERT BOSCH,14.0,changed cohort/specification,16
+separate_expanded_15_adjusted,BYD,8.0,changed cohort/specification,16
+separate_expanded_15_adjusted,ABB,6.0,changed cohort/specification,16
+separate_expanded_20_raw,TOYOTA MOTOR,1.0,changed cohort/specification,16
+separate_expanded_20_raw,STATE GRID,8.0,changed cohort/specification,16
+separate_expanded_20_raw,HYUNDAI MOTOR,3.0,changed cohort/specification,16
+separate_expanded_20_raw,KIA,4.0,changed cohort/specification,16
+separate_expanded_20_raw,MERCEDES BENZ,15.0,changed cohort/specification,16
+separate_expanded_20_raw,AULTON NEW ENERGY,6.0,changed cohort/specification,16
+separate_expanded_20_raw,BAYERISCHE MOTOREN WERKE,11.0,changed cohort/specification,16
+separate_expanded_20_raw,FORD GLOBAL TECH,2.0,changed cohort/specification,16
+separate_expanded_20_raw,GEELY,12.0,changed cohort/specification,16
+separate_expanded_20_raw,VOLKSWAGEN,13.0,changed cohort/specification,16
+separate_expanded_20_raw,GUANGDONG POWER GRID,16.0,changed cohort/specification,16
+separate_expanded_20_raw,HONDA MOTOR,5.0,changed cohort/specification,16
+separate_expanded_20_raw,SIEMENS,10.0,changed cohort/specification,16
+separate_expanded_20_raw,ROBERT BOSCH,14.0,changed cohort/specification,16
+separate_expanded_20_raw,BYD,9.0,changed cohort/specification,16
+separate_expanded_20_raw,ABB,7.0,changed cohort/specification,16
+separate_expanded_20_adjusted,TOYOTA MOTOR,5.0,changed cohort/specification,16
+separate_expanded_20_adjusted,STATE GRID,9.0,changed cohort/specification,16
+separate_expanded_20_adjusted,HYUNDAI MOTOR,3.0,changed cohort/specification,16
+separate_expanded_20_adjusted,KIA,4.0,changed cohort/specification,16
+separate_expanded_20_adjusted,MERCEDES BENZ,15.0,changed cohort/specification,16
+separate_expanded_20_adjusted,AULTON NEW ENERGY,1.0,changed cohort/specification,16
+separate_expanded_20_adjusted,BAYERISCHE MOTOREN WERKE,13.0,changed cohort/specification,16
+separate_expanded_20_adjusted,FORD GLOBAL TECH,2.0,changed cohort/specification,16
+separate_expanded_20_adjusted,GEELY,12.0,changed cohort/specification,16
+separate_expanded_20_adjusted,VOLKSWAGEN,10.0,changed cohort/specification,16
+separate_expanded_20_adjusted,GUANGDONG POWER GRID,16.0,changed cohort/specification,16
+separate_expanded_20_adjusted,HONDA MOTOR,7.0,changed cohort/specification,16
+separate_expanded_20_adjusted,SIEMENS,11.0,changed cohort/specification,16
+separate_expanded_20_adjusted,ROBERT BOSCH,14.0,changed cohort/specification,16
+separate_expanded_20_adjusted,BYD,8.0,changed cohort/specification,16
+separate_expanded_20_adjusted,ABB,6.0,changed cohort/specification,16
+group_original_5_raw,TOYOTA MOTOR,2.0,changed cohort/specification,13
+group_original_5_raw,STATE GRID,7.0,changed cohort/specification,13
+group_original_5_raw,HYUNDAI MOTOR,3.0,changed cohort/specification,13
+group_original_5_raw,MERCEDES BENZ,12.0,changed cohort/specification,13
+group_original_5_raw,AULTON NEW ENERGY,5.0,changed cohort/specification,13
+group_original_5_raw,BAYERISCHE MOTOREN WERKE,11.0,changed cohort/specification,13
+group_original_5_raw,FORD GLOBAL TECH,1.0,changed cohort/specification,13
+group_original_5_raw,GEELY,10.0,changed cohort/specification,13
+group_original_5_raw,VOLKSWAGEN,9.0,changed cohort/specification,13
+group_original_5_raw,GUANGDONG POWER GRID,13.0,changed cohort/specification,13
+group_original_5_raw,HUAWEI TECH,4.0,changed cohort/specification,13
+group_original_5_raw,MAHLE INT,8.0,changed cohort/specification,13
+group_original_5_raw,CHINA FAW,6.0,changed cohort/specification,13
+group_original_5_adjusted,TOYOTA MOTOR,5.0,changed cohort/specification,13
+group_original_5_adjusted,STATE GRID,7.0,changed cohort/specification,13
+group_original_5_adjusted,HYUNDAI MOTOR,3.0,changed cohort/specification,13
+group_original_5_adjusted,MERCEDES BENZ,12.0,changed cohort/specification,13
+group_original_5_adjusted,AULTON NEW ENERGY,2.0,changed cohort/specification,13
+group_original_5_adjusted,BAYERISCHE MOTOREN WERKE,10.0,changed cohort/specification,13
+group_original_5_adjusted,FORD GLOBAL TECH,1.0,changed cohort/specification,13
+group_original_5_adjusted,GEELY,11.0,changed cohort/specification,13
+group_original_5_adjusted,VOLKSWAGEN,9.0,changed cohort/specification,13
+group_original_5_adjusted,GUANGDONG POWER GRID,13.0,changed cohort/specification,13
+group_original_5_adjusted,HUAWEI TECH,4.0,changed cohort/specification,13
+group_original_5_adjusted,MAHLE INT,8.0,changed cohort/specification,13
+group_original_5_adjusted,CHINA FAW,6.0,changed cohort/specification,13
+group_original_10_raw,TOYOTA MOTOR,2.0,changed cohort/specification,12
+group_original_10_raw,STATE GRID,6.0,changed cohort/specification,12
+group_original_10_raw,HYUNDAI MOTOR,3.0,changed cohort/specification,12
+group_original_10_raw,MERCEDES BENZ,11.0,changed cohort/specification,12
+group_original_10_raw,AULTON NEW ENERGY,5.0,changed cohort/specification,12
+group_original_10_raw,BAYERISCHE MOTOREN WERKE,10.0,changed cohort/specification,12
+group_original_10_raw,FORD GLOBAL TECH,1.0,changed cohort/specification,12
+group_original_10_raw,GEELY,9.0,changed cohort/specification,12
+group_original_10_raw,VOLKSWAGEN,8.0,changed cohort/specification,12
+group_original_10_raw,GUANGDONG POWER GRID,12.0,changed cohort/specification,12
+group_original_10_raw,HUAWEI TECH,4.0,changed cohort/specification,12
+group_original_10_raw,MAHLE INT,7.0,changed cohort/specification,12
+group_original_10_adjusted,TOYOTA MOTOR,5.0,changed cohort/specification,12
+group_original_10_adjusted,STATE GRID,6.0,changed cohort/specification,12
+group_original_10_adjusted,HYUNDAI MOTOR,4.0,changed cohort/specification,12
+group_original_10_adjusted,MERCEDES BENZ,11.0,changed cohort/specification,12
+group_original_10_adjusted,AULTON NEW ENERGY,2.0,changed cohort/specification,12
+group_original_10_adjusted,BAYERISCHE MOTOREN WERKE,10.0,changed cohort/specification,12
+group_original_10_adjusted,FORD GLOBAL TECH,1.0,changed cohort/specification,12
+group_original_10_adjusted,GEELY,9.0,changed cohort/specification,12
+group_original_10_adjusted,VOLKSWAGEN,8.0,changed cohort/specification,12
+group_original_10_adjusted,GUANGDONG POWER GRID,12.0,changed cohort/specification,12
+group_original_10_adjusted,HUAWEI TECH,3.0,changed cohort/specification,12
+group_original_10_adjusted,MAHLE INT,7.0,changed cohort/specification,12
+group_original_15_raw,TOYOTA MOTOR,2.0,changed cohort/specification,10
+group_original_15_raw,STATE GRID,5.0,changed cohort/specification,10
+group_original_15_raw,HYUNDAI MOTOR,3.0,changed cohort/specification,10
+group_original_15_raw,MERCEDES BENZ,9.0,changed cohort/specification,10
+group_original_15_raw,AULTON NEW ENERGY,4.0,changed cohort/specification,10
+group_original_15_raw,BAYERISCHE MOTOREN WERKE,8.0,changed cohort/specification,10
+group_original_15_raw,FORD GLOBAL TECH,1.0,changed cohort/specification,10
+group_original_15_raw,GEELY,7.0,changed cohort/specification,10
+group_original_15_raw,VOLKSWAGEN,6.0,changed cohort/specification,10
+group_original_15_raw,GUANGDONG POWER GRID,10.0,changed cohort/specification,10
+group_original_15_adjusted,TOYOTA MOTOR,4.0,changed cohort/specification,10
+group_original_15_adjusted,STATE GRID,5.0,changed cohort/specification,10
+group_original_15_adjusted,HYUNDAI MOTOR,3.0,changed cohort/specification,10
+group_original_15_adjusted,MERCEDES BENZ,9.0,changed cohort/specification,10
+group_original_15_adjusted,AULTON NEW ENERGY,1.0,changed cohort/specification,10
+group_original_15_adjusted,BAYERISCHE MOTOREN WERKE,8.0,changed cohort/specification,10
+group_original_15_adjusted,FORD GLOBAL TECH,2.0,changed cohort/specification,10
+group_original_15_adjusted,GEELY,7.0,changed cohort/specification,10
+group_original_15_adjusted,VOLKSWAGEN,6.0,changed cohort/specification,10
+group_original_15_adjusted,GUANGDONG POWER GRID,10.0,changed cohort/specification,10
+group_original_20_raw,TOYOTA MOTOR,2.0,changed cohort/specification,10
+group_original_20_raw,STATE GRID,5.0,changed cohort/specification,10
+group_original_20_raw,HYUNDAI MOTOR,3.0,changed cohort/specification,10
+group_original_20_raw,MERCEDES BENZ,9.0,changed cohort/specification,10
+group_original_20_raw,AULTON NEW ENERGY,4.0,changed cohort/specification,10
+group_original_20_raw,BAYERISCHE MOTOREN WERKE,8.0,changed cohort/specification,10
+group_original_20_raw,FORD GLOBAL TECH,1.0,changed cohort/specification,10
+group_original_20_raw,GEELY,7.0,changed cohort/specification,10
+group_original_20_raw,VOLKSWAGEN,6.0,changed cohort/specification,10
+group_original_20_raw,GUANGDONG POWER GRID,10.0,changed cohort/specification,10
+group_original_20_adjusted,TOYOTA MOTOR,4.0,changed cohort/specification,10
+group_original_20_adjusted,STATE GRID,5.0,changed cohort/specification,10
+group_original_20_adjusted,HYUNDAI MOTOR,3.0,changed cohort/specification,10
+group_original_20_adjusted,MERCEDES BENZ,9.0,changed cohort/specification,10
+group_original_20_adjusted,AULTON NEW ENERGY,1.0,changed cohort/specification,10
+group_original_20_adjusted,BAYERISCHE MOTOREN WERKE,8.0,changed cohort/specification,10
+group_original_20_adjusted,FORD GLOBAL TECH,2.0,changed cohort/specification,10
+group_original_20_adjusted,GEELY,7.0,changed cohort/specification,10
+group_original_20_adjusted,VOLKSWAGEN,6.0,changed cohort/specification,10
+group_original_20_adjusted,GUANGDONG POWER GRID,10.0,changed cohort/specification,10
+group_expanded_5_raw,TOYOTA MOTOR,1.0,changed cohort/specification,18
+group_expanded_5_raw,STATE GRID,10.0,changed cohort/specification,18
+group_expanded_5_raw,HYUNDAI MOTOR,3.0,changed cohort/specification,18
+group_expanded_5_raw,MERCEDES BENZ,17.0,changed cohort/specification,18
+group_expanded_5_raw,AULTON NEW ENERGY,6.0,changed cohort/specification,18
+group_expanded_5_raw,BAYERISCHE MOTOREN WERKE,13.0,changed cohort/specification,18
+group_expanded_5_raw,FORD GLOBAL TECH,2.0,changed cohort/specification,18
+group_expanded_5_raw,GEELY,14.0,changed cohort/specification,18
+group_expanded_5_raw,VOLKSWAGEN,15.0,changed cohort/specification,18
+group_expanded_5_raw,GUANGDONG POWER GRID,18.0,changed cohort/specification,18
+group_expanded_5_raw,HUAWEI TECH,4.0,changed cohort/specification,18
+group_expanded_5_raw,MAHLE INT,9.0,changed cohort/specification,18
+group_expanded_5_raw,CHINA FAW,7.0,changed cohort/specification,18
+group_expanded_5_raw,HONDA MOTOR,5.0,changed cohort/specification,18
+group_expanded_5_raw,SIEMENS,12.0,changed cohort/specification,18
+group_expanded_5_raw,ROBERT BOSCH,16.0,changed cohort/specification,18
+group_expanded_5_raw,BYD,11.0,changed cohort/specification,18
+group_expanded_5_raw,ABB,8.0,changed cohort/specification,18
+group_expanded_5_adjusted,TOYOTA MOTOR,4.0,changed cohort/specification,18
+group_expanded_5_adjusted,STATE GRID,9.0,changed cohort/specification,18
+group_expanded_5_adjusted,HYUNDAI MOTOR,2.0,changed cohort/specification,18
+group_expanded_5_adjusted,MERCEDES BENZ,17.0,changed cohort/specification,18
+group_expanded_5_adjusted,AULTON NEW ENERGY,3.0,changed cohort/specification,18
+group_expanded_5_adjusted,BAYERISCHE MOTOREN WERKE,14.0,changed cohort/specification,18
+group_expanded_5_adjusted,FORD GLOBAL TECH,1.0,changed cohort/specification,18
+group_expanded_5_adjusted,GEELY,15.0,changed cohort/specification,18
+group_expanded_5_adjusted,VOLKSWAGEN,12.0,changed cohort/specification,18
+group_expanded_5_adjusted,GUANGDONG POWER GRID,18.0,changed cohort/specification,18
+group_expanded_5_adjusted,HUAWEI TECH,5.0,changed cohort/specification,18
+group_expanded_5_adjusted,MAHLE INT,10.0,changed cohort/specification,18
+group_expanded_5_adjusted,CHINA FAW,6.0,changed cohort/specification,18
+group_expanded_5_adjusted,HONDA MOTOR,8.0,changed cohort/specification,18
+group_expanded_5_adjusted,SIEMENS,13.0,changed cohort/specification,18
+group_expanded_5_adjusted,ROBERT BOSCH,16.0,changed cohort/specification,18
+group_expanded_5_adjusted,BYD,11.0,changed cohort/specification,18
+group_expanded_5_adjusted,ABB,7.0,changed cohort/specification,18
+group_expanded_10_raw,TOYOTA MOTOR,1.0,changed cohort/specification,17
+group_expanded_10_raw,STATE GRID,9.0,changed cohort/specification,17
+group_expanded_10_raw,HYUNDAI MOTOR,3.0,changed cohort/specification,17
+group_expanded_10_raw,MERCEDES BENZ,16.0,changed cohort/specification,17
+group_expanded_10_raw,AULTON NEW ENERGY,6.0,changed cohort/specification,17
+group_expanded_10_raw,BAYERISCHE MOTOREN WERKE,12.0,changed cohort/specification,17
+group_expanded_10_raw,FORD GLOBAL TECH,2.0,changed cohort/specification,17
+group_expanded_10_raw,GEELY,13.0,changed cohort/specification,17
+group_expanded_10_raw,VOLKSWAGEN,14.0,changed cohort/specification,17
+group_expanded_10_raw,GUANGDONG POWER GRID,17.0,changed cohort/specification,17
+group_expanded_10_raw,HUAWEI TECH,4.0,changed cohort/specification,17
+group_expanded_10_raw,MAHLE INT,8.0,changed cohort/specification,17
+group_expanded_10_raw,HONDA MOTOR,5.0,changed cohort/specification,17
+group_expanded_10_raw,SIEMENS,11.0,changed cohort/specification,17
+group_expanded_10_raw,ROBERT BOSCH,15.0,changed cohort/specification,17
+group_expanded_10_raw,BYD,10.0,changed cohort/specification,17
+group_expanded_10_raw,ABB,7.0,changed cohort/specification,17
+group_expanded_10_adjusted,TOYOTA MOTOR,4.0,changed cohort/specification,17
+group_expanded_10_adjusted,STATE GRID,8.0,changed cohort/specification,17
+group_expanded_10_adjusted,HYUNDAI MOTOR,3.0,changed cohort/specification,17
+group_expanded_10_adjusted,MERCEDES BENZ,16.0,changed cohort/specification,17
+group_expanded_10_adjusted,AULTON NEW ENERGY,2.0,changed cohort/specification,17
+group_expanded_10_adjusted,BAYERISCHE MOTOREN WERKE,13.0,changed cohort/specification,17
+group_expanded_10_adjusted,FORD GLOBAL TECH,1.0,changed cohort/specification,17
+group_expanded_10_adjusted,GEELY,14.0,changed cohort/specification,17
+group_expanded_10_adjusted,VOLKSWAGEN,11.0,changed cohort/specification,17
+group_expanded_10_adjusted,GUANGDONG POWER GRID,17.0,changed cohort/specification,17
+group_expanded_10_adjusted,HUAWEI TECH,5.0,changed cohort/specification,17
+group_expanded_10_adjusted,MAHLE INT,9.0,changed cohort/specification,17
+group_expanded_10_adjusted,HONDA MOTOR,7.0,changed cohort/specification,17
+group_expanded_10_adjusted,SIEMENS,12.0,changed cohort/specification,17
+group_expanded_10_adjusted,ROBERT BOSCH,15.0,changed cohort/specification,17
+group_expanded_10_adjusted,BYD,10.0,changed cohort/specification,17
+group_expanded_10_adjusted,ABB,6.0,changed cohort/specification,17
+group_expanded_15_raw,TOYOTA MOTOR,1.0,changed cohort/specification,15
+group_expanded_15_raw,STATE GRID,7.0,changed cohort/specification,15
+group_expanded_15_raw,HYUNDAI MOTOR,2.0,changed cohort/specification,15
+group_expanded_15_raw,MERCEDES BENZ,14.0,changed cohort/specification,15
+group_expanded_15_raw,AULTON NEW ENERGY,5.0,changed cohort/specification,15
+group_expanded_15_raw,BAYERISCHE MOTOREN WERKE,10.0,changed cohort/specification,15
+group_expanded_15_raw,FORD GLOBAL TECH,3.0,changed cohort/specification,15
+group_expanded_15_raw,GEELY,11.0,changed cohort/specification,15
+group_expanded_15_raw,VOLKSWAGEN,12.0,changed cohort/specification,15
+group_expanded_15_raw,GUANGDONG POWER GRID,15.0,changed cohort/specification,15
+group_expanded_15_raw,HONDA MOTOR,4.0,changed cohort/specification,15
+group_expanded_15_raw,SIEMENS,9.0,changed cohort/specification,15
+group_expanded_15_raw,ROBERT BOSCH,13.0,changed cohort/specification,15
+group_expanded_15_raw,BYD,8.0,changed cohort/specification,15
+group_expanded_15_raw,ABB,6.0,changed cohort/specification,15
+group_expanded_15_adjusted,TOYOTA MOTOR,4.0,changed cohort/specification,15
+group_expanded_15_adjusted,STATE GRID,8.0,changed cohort/specification,15
+group_expanded_15_adjusted,HYUNDAI MOTOR,3.0,changed cohort/specification,15
+group_expanded_15_adjusted,MERCEDES BENZ,14.0,changed cohort/specification,15
+group_expanded_15_adjusted,AULTON NEW ENERGY,1.0,changed cohort/specification,15
+group_expanded_15_adjusted,BAYERISCHE MOTOREN WERKE,11.0,changed cohort/specification,15
+group_expanded_15_adjusted,FORD GLOBAL TECH,2.0,changed cohort/specification,15
+group_expanded_15_adjusted,GEELY,12.0,changed cohort/specification,15
+group_expanded_15_adjusted,VOLKSWAGEN,9.0,changed cohort/specification,15
+group_expanded_15_adjusted,GUANGDONG POWER GRID,15.0,changed cohort/specification,15
+group_expanded_15_adjusted,HONDA MOTOR,6.0,changed cohort/specification,15
+group_expanded_15_adjusted,SIEMENS,10.0,changed cohort/specification,15
+group_expanded_15_adjusted,ROBERT BOSCH,13.0,changed cohort/specification,15
+group_expanded_15_adjusted,BYD,7.0,changed cohort/specification,15
+group_expanded_15_adjusted,ABB,5.0,changed cohort/specification,15
+group_expanded_20_raw,TOYOTA MOTOR,1.0,changed cohort/specification,15
+group_expanded_20_raw,STATE GRID,7.0,changed cohort/specification,15
+group_expanded_20_raw,HYUNDAI MOTOR,2.0,changed cohort/specification,15
+group_expanded_20_raw,MERCEDES BENZ,14.0,changed cohort/specification,15
+group_expanded_20_raw,AULTON NEW ENERGY,5.0,changed cohort/specification,15
+group_expanded_20_raw,BAYERISCHE MOTOREN WERKE,10.0,changed cohort/specification,15
+group_expanded_20_raw,FORD GLOBAL TECH,3.0,changed cohort/specification,15
+group_expanded_20_raw,GEELY,11.0,changed cohort/specification,15
+group_expanded_20_raw,VOLKSWAGEN,12.0,changed cohort/specification,15
+group_expanded_20_raw,GUANGDONG POWER GRID,15.0,changed cohort/specification,15
+group_expanded_20_raw,HONDA MOTOR,4.0,changed cohort/specification,15
+group_expanded_20_raw,SIEMENS,9.0,changed cohort/specification,15
+group_expanded_20_raw,ROBERT BOSCH,13.0,changed cohort/specification,15
+group_expanded_20_raw,BYD,8.0,changed cohort/specification,15
+group_expanded_20_raw,ABB,6.0,changed cohort/specification,15
+group_expanded_20_adjusted,TOYOTA MOTOR,4.0,changed cohort/specification,15
+group_expanded_20_adjusted,STATE GRID,8.0,changed cohort/specification,15
+group_expanded_20_adjusted,HYUNDAI MOTOR,3.0,changed cohort/specification,15
+group_expanded_20_adjusted,MERCEDES BENZ,14.0,changed cohort/specification,15
+group_expanded_20_adjusted,AULTON NEW ENERGY,1.0,changed cohort/specification,15
+group_expanded_20_adjusted,BAYERISCHE MOTOREN WERKE,11.0,changed cohort/specification,15
+group_expanded_20_adjusted,FORD GLOBAL TECH,2.0,changed cohort/specification,15
+group_expanded_20_adjusted,GEELY,12.0,changed cohort/specification,15
+group_expanded_20_adjusted,VOLKSWAGEN,9.0,changed cohort/specification,15
+group_expanded_20_adjusted,GUANGDONG POWER GRID,15.0,changed cohort/specification,15
+group_expanded_20_adjusted,HONDA MOTOR,6.0,changed cohort/specification,15
+group_expanded_20_adjusted,SIEMENS,10.0,changed cohort/specification,15
+group_expanded_20_adjusted,ROBERT BOSCH,13.0,changed cohort/specification,15
+group_expanded_20_adjusted,BYD,7.0,changed cohort/specification,15
+group_expanded_20_adjusted,ABB,5.0,changed cohort/specification,15
+window_2010_2017,TOYOTA MOTOR,4.0,changed cohort/specification,15
+window_2010_2017,STATE GRID,8.0,changed cohort/specification,15
+window_2010_2017,HYUNDAI MOTOR,3.0,changed cohort/specification,15
+window_2010_2017,MERCEDES BENZ,15.0,changed cohort/specification,15
+window_2010_2017,AULTON NEW ENERGY,2.0,changed cohort/specification,15
+window_2010_2017,BAYERISCHE MOTOREN WERKE,11.0,changed cohort/specification,15
+window_2010_2017,FORD GLOBAL TECH,1.0,changed cohort/specification,15
+window_2010_2017,GEELY,12.0,changed cohort/specification,15
+window_2010_2017,VOLKSWAGEN,9.0,changed cohort/specification,15
+window_2010_2017,GUANGDONG POWER GRID,14.0,changed cohort/specification,15
+window_2010_2017,HONDA MOTOR,5.0,changed cohort/specification,15
+window_2010_2017,SIEMENS,10.0,changed cohort/specification,15
+window_2010_2017,ROBERT BOSCH,13.0,changed cohort/specification,15
+window_2010_2017,BYD,6.0,changed cohort/specification,15
+window_2010_2017,ABB,7.0,changed cohort/specification,15
+window_2013_2019,TOYOTA MOTOR,4.0,changed cohort/specification,15
+window_2013_2019,STATE GRID,8.0,changed cohort/specification,15
+window_2013_2019,HYUNDAI MOTOR,3.0,changed cohort/specification,15
+window_2013_2019,MERCEDES BENZ,13.0,changed cohort/specification,15
+window_2013_2019,BAYERISCHE MOTOREN WERKE,12.0,changed cohort/specification,15
+window_2013_2019,FORD GLOBAL TECH,1.0,changed cohort/specification,15
+window_2013_2019,GEELY,10.0,changed cohort/specification,15
+window_2013_2019,VOLKSWAGEN,9.0,changed cohort/specification,15
+window_2013_2019,GUANGDONG POWER GRID,15.0,changed cohort/specification,15
+window_2013_2019,HUAWEI TECH,2.0,changed cohort/specification,15
+window_2013_2019,CHINA FAW,6.0,changed cohort/specification,15
+window_2013_2019,HONDA MOTOR,5.0,changed cohort/specification,15
+window_2013_2019,SIEMENS,11.0,changed cohort/specification,15
+window_2013_2019,ROBERT BOSCH,14.0,changed cohort/specification,15
+window_2013_2019,BYD,7.0,changed cohort/specification,15
+window_2010_2019,TOYOTA MOTOR,4.0,changed cohort/specification,15
+window_2010_2019,STATE GRID,7.0,changed cohort/specification,15
+window_2010_2019,HYUNDAI MOTOR,3.0,changed cohort/specification,15
+window_2010_2019,MERCEDES BENZ,13.0,changed cohort/specification,15
+window_2010_2019,BAYERISCHE MOTOREN WERKE,12.0,changed cohort/specification,15
+window_2010_2019,FORD GLOBAL TECH,1.0,changed cohort/specification,15
+window_2010_2019,GEELY,10.0,changed cohort/specification,15
+window_2010_2019,VOLKSWAGEN,9.0,changed cohort/specification,15
+window_2010_2019,GUANGDONG POWER GRID,15.0,changed cohort/specification,15
+window_2010_2019,HUAWEI TECH,2.0,changed cohort/specification,15
+window_2010_2019,CHINA FAW,6.0,changed cohort/specification,15
+window_2010_2019,HONDA MOTOR,5.0,changed cohort/specification,15
+window_2010_2019,SIEMENS,11.0,changed cohort/specification,15
+window_2010_2019,ROBERT BOSCH,14.0,changed cohort/specification,15
+window_2010_2019,BYD,8.0,changed cohort/specification,15
+fractional_volume,FORD GLOBAL TECH,1.0,fixed primary,17
+fractional_volume,AULTON NEW ENERGY,3.0,fixed primary,17
+fractional_volume,HYUNDAI MOTOR,2.0,fixed primary,17
+fractional_volume,TOYOTA MOTOR,4.0,fixed primary,17
+fractional_volume,HUAWEI TECH,5.0,fixed primary,17
+fractional_volume,ABB,7.0,fixed primary,17
+fractional_volume,HONDA MOTOR,6.0,fixed primary,17
+fractional_volume,STATE GRID,9.0,fixed primary,17
+fractional_volume,MAHLE INT,10.0,fixed primary,17
+fractional_volume,BYD,8.0,fixed primary,17
+fractional_volume,VOLKSWAGEN,11.0,fixed primary,17
+fractional_volume,SIEMENS,12.0,fixed primary,17
+fractional_volume,BAYERISCHE MOTOREN WERKE,14.0,fixed primary,17
+fractional_volume,GEELY,13.0,fixed primary,17
+fractional_volume,ROBERT BOSCH,16.0,fixed primary,17
+fractional_volume,MERCEDES BENZ,15.0,fixed primary,17
+fractional_volume,GUANGDONG POWER GRID,17.0,fixed primary,17
+plus_blocking,FORD GLOBAL TECH,2.0,fixed primary,17
+plus_blocking,AULTON NEW ENERGY,3.0,fixed primary,17
+plus_blocking,HYUNDAI MOTOR,6.0,fixed primary,17
+plus_blocking,TOYOTA MOTOR,5.0,fixed primary,17
+plus_blocking,HUAWEI TECH,1.0,fixed primary,17
+plus_blocking,ABB,4.0,fixed primary,17
+plus_blocking,HONDA MOTOR,8.0,fixed primary,17
+plus_blocking,STATE GRID,10.0,fixed primary,17
+plus_blocking,MAHLE INT,7.0,fixed primary,17
+plus_blocking,BYD,9.0,fixed primary,17
+plus_blocking,VOLKSWAGEN,12.0,fixed primary,17
+plus_blocking,SIEMENS,14.0,fixed primary,17
+plus_blocking,BAYERISCHE MOTOREN WERKE,13.0,fixed primary,17
+plus_blocking,GEELY,11.0,fixed primary,17
+plus_blocking,ROBERT BOSCH,15.0,fixed primary,17
+plus_blocking,MERCEDES BENZ,16.0,fixed primary,17
+plus_blocking,GUANGDONG POWER GRID,17.0,fixed primary,17

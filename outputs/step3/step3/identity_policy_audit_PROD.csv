@@ -1,0 +1,3 @@
+case,member_counts,sum_of_member_families,union,shared_families,duplicate_excess,decision
+Volkswagen/Audi/Porsche,VOLKSWAGEN: 82; AUDI: 128; DR ING H C F PORSCHE: 155,365,357,8,8,retain Step 2 identities; no group merge
+Toyota Motor / Toyota Industries,TOYOTA MOTOR: 230; TOYOTA IND: 37,267,264,3,3,retain Step 2 identities; no group merge

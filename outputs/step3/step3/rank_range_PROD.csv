@@ -1,0 +1,52 @@
+applicant,cohort_type,min,max,count
+ABB,changed cohort/specification,5.0,9.0,17
+ABB,common subset,5.0,5.0,1
+ABB,fixed primary,4.0,12.0,26
+AULTON NEW ENERGY,changed cohort/specification,1.0,8.0,33
+AULTON NEW ENERGY,common subset,4.0,4.0,1
+AULTON NEW ENERGY,fixed primary,2.0,7.0,26
+BAYERISCHE MOTOREN WERKE,changed cohort/specification,8.0,15.0,35
+BAYERISCHE MOTOREN WERKE,common subset,9.0,9.0,1
+BAYERISCHE MOTOREN WERKE,fixed primary,10.0,14.0,26
+BYD,changed cohort/specification,6.0,12.0,19
+BYD,fixed primary,5.0,12.0,26
+CHINA FAW,changed cohort/specification,6.0,7.0,10
+FORD GLOBAL TECH,changed cohort/specification,1.0,3.0,35
+FORD GLOBAL TECH,common subset,1.0,1.0,1
+FORD GLOBAL TECH,fixed primary,1.0,7.0,26
+GEELY,changed cohort/specification,7.0,16.0,35
+GEELY,common subset,5.0,5.0,1
+GEELY,fixed primary,11.0,17.0,26
+GUANGDONG POWER GRID,changed cohort/specification,10.0,19.0,35
+GUANGDONG POWER GRID,common subset,6.0,6.0,1
+GUANGDONG POWER GRID,fixed primary,15.0,17.0,26
+HONDA MOTOR,changed cohort/specification,4.0,9.0,19
+HONDA MOTOR,common subset,2.0,2.0,1
+HONDA MOTOR,fixed primary,5.0,8.0,26
+HUAWEI TECH,changed cohort/specification,2.0,6.0,18
+HUAWEI TECH,common subset,1.0,3.0,2
+HUAWEI TECH,fixed primary,1.0,11.0,26
+HYUNDAI MOTOR,changed cohort/specification,2.0,6.0,35
+HYUNDAI MOTOR,common subset,2.0,2.0,1
+HYUNDAI MOTOR,fixed primary,1.0,6.0,26
+KIA,changed cohort/specification,3.0,5.0,16
+MAHLE INT,changed cohort/specification,7.0,11.0,16
+MAHLE INT,common subset,6.0,6.0,1
+MAHLE INT,fixed primary,6.0,14.0,26
+MERCEDES BENZ,changed cohort/specification,9.0,18.0,35
+MERCEDES BENZ,common subset,11.0,11.0,1
+MERCEDES BENZ,fixed primary,14.0,17.0,26
+ROBERT BOSCH,changed cohort/specification,13.0,17.0,19
+ROBERT BOSCH,common subset,10.0,10.0,1
+ROBERT BOSCH,fixed primary,13.0,16.0,26
+SIEMENS,changed cohort/specification,9.0,14.0,19
+SIEMENS,common subset,4.0,8.0,2
+SIEMENS,fixed primary,8.0,14.0,26
+STATE GRID,changed cohort/specification,5.0,11.0,35
+STATE GRID,common subset,3.0,3.0,1
+STATE GRID,fixed primary,1.0,13.0,26
+TOYOTA MOTOR,changed cohort/specification,1.0,6.0,35
+TOYOTA MOTOR,fixed primary,1.0,6.0,26
+VOLKSWAGEN,changed cohort/specification,6.0,16.0,35
+VOLKSWAGEN,common subset,7.0,7.0,1
+VOLKSWAGEN,fixed primary,9.0,15.0,26
