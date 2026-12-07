@@ -1,0 +1,6 @@
+{
+  "source": "step3_round2_run.zip / outputs/step3/present_score_PROD.csv",
+  "source_archive_sha256": "c36607518beb5a06e0359a8a20668ed6e8c685604590a9a9defee9c24080180d",
+  "reference_csv_sha256": "af6d76c3f3fc23d137fde391baa0b6f7d78be1fe0bac9ef8f3f818aa9469d6da",
+  "purpose": "Regression guard: documentation and dead-code cleanup must preserve the already validated live score."
+}

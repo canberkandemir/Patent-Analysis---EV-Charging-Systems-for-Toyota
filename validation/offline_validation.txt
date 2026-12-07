@@ -1,0 +1,71 @@
+OFFLINE REPLAY ONLY — recorded live Round 2 data; no new TIP queries.
+PASS | Replay is explicitly identified as offline, not live
+PASS | Locked Step 0 SHA-256
+PASS | Six required Step 2 SHA-256 checksums
+PASS | Supporting audit accounts for all 26 exports
+PASS | Publication anchor matches Step 2 and the common display label is Autumn 2026
+PASS | Sector has 59,336 unique valid family ids
+PASS | Step 2 family links use the same ids and priority years
+PASS | Only approved canonical Kia-to-Hyundai mapping
+PASS | All 24 registry ids are unique canonical Step 2 ids
+PASS | Expected five client brands are retained but unscored
+PASS | Deduplicated Step 4 group-family mapping exactly matches independent join
+PASS | Hyundai union is 303 historical / 700 all-year families
+PASS | Complete Step 4 family metadata matches Step 0
+PASS | Uncapped publication field exists and historical cutoff is consistent
+PASS | Recent publication and extended CPC cohort flags match configured years
+PASS | Extracted family ids and priority years match extraction window
+PASS | Family-level publication years agree with handover
+PASS | Incomplete 3/5/7-year citation windows stay missing
+PASS | Extended recent-CPC missing flag is explicit
+PASS | Incomplete historical-window reasons match the uncapped publication year
+PASS | Family extraction matches recorded reference on retained columns
+PASS | Family counts and whole-sector volume independently recompute
+PASS | Normalized Influence and coverage independently recompute
+PASS | Raw/adjusted Success, mature applications and coverage independently recompute
+PASS | Globalization and coverage independently recompute
+PASS | Eligibility including role and missing data independently recomputes
+PASS | Expected main cohort has 17 scored entities and includes client
+PASS | Unscored entities have missing scores/ranks, not zero
+PASS | Scaled RRF scores independently recompute
+PASS | Published RRF ranks match scores and tie convention
+PASS | Ratio-to-mean alternative independently recomputes
+PASS | Published volume indicator ranks match independent counts
+PASS | Published influence indicator ranks match independent counts
+PASS | Published success indicator ranks match independent counts
+PASS | Published globalization indicator ranks match independent counts
+PASS | Registry and Magic Quadrant carry the single primary score
+PASS | Handover excludes client and client brands from candidate set
+PASS | Canonical labels and blue/grey default colors consistent
+PASS | Recent family counts use complete default cohort and canonical links
+PASS | All 32 factorial specifications exist
+PASS | Factorial Spearman uses published full-cohort ranks
+PASS | Selected factorial row matches published main ranking
+PASS | Citation ownership counts and lower-bound shares reconcile
+PASS | Confirmed external <= non-self upper <= total normalized Influence
+PASS | Weight, leave-one-out, mean, external and blocking scenarios exported
+PASS | Rank sensitivity ranges recompute
+PASS | Bootstrap has no duplicate firm/replicate and fixed cohort
+PASS | Bootstrap intervals, ranks and top-three rates independently recompute
+PASS | Official Mercedes event descriptions are matched
+PASS | Exactly eleven required PNG charts, all 3600 × 2025
+PASS | All eleven chart source labels match Step 2
+PASS | No obsolete dual-score output directories or versioned files
+PASS | All 24 entities retain the round-2 eligibility, family counts and primary indicator values
+PASS | All round-2 primary scores and ranks are preserved
+PASS | Client remains 4th of 17, score 81.43
+PASS | step3_technical_appendix.md reflects current results and provenance
+PASS | step3_presentation_content.md reflects current results and provenance
+PASS | step3_interpretation.md reflects current results and provenance
+PASS | Paired success explanation matches the CSV in the appendix and ranking slide
+PASS | Kickoff indicator references and weighting references are present
+PASS | present_score: numerical and categorical regression against recorded live Round 2
+PASS | scenario_summary: numerical and categorical regression against recorded live Round 2
+PASS | scenario_scores: numerical and categorical regression against recorded live Round 2
+PASS | self_citation_sensitivity: numerical and categorical regression against recorded live Round 2
+PASS | rank_scenarios: numerical and categorical regression against recorded live Round 2
+PASS | rank_range: numerical and categorical regression against recorded live Round 2
+PASS | bootstrap_replicates: numerical and categorical regression against recorded live Round 2
+PASS | bootstrap_rank_stability: numerical and categorical regression against recorded live Round 2
+PASS | step5_present_score: numerical and categorical regression against recorded live Round 2
+69/69 checks passed.
