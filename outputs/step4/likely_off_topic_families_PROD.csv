@@ -1,0 +1,1247 @@
+unit_id,year,office_group,sector_similarity,appln_title
+4144561,1990,OTHER,0.41229397,AIR CHARGERS AND AIRTURBO CHARGERS
+12066961,1990,JP,0.4282961,HYDRAULIC CIRCUIT FOR VEHICLE
+13493408,1991,JP,0.4764238,
+14368233,1992,JP,0.4811649,SERVICE STATION OF AUTOMOBILE
+14693795,1992,JP,0.40708947,
+14727456,1992,JP,0.409264,
+25521639,1992,US,0.1533353,Adjustable size and variable pressure regulated medical binder used by a patient after her or his body surgery
+13790813,1993,JP,0.1605864,Discharge path for a battery compartment of an electric vehicle
+14684530,1993,JP,0.48060843,Electric vehicle charging connector assembly
+18128811,1993,JP,0.39077172,FORKLIFT TRUCK WITH HARMFUL ANIMAL EXPELLING DEVICE
+9469239,1994,OTHER,0.51243144,Electric vehicle energy recovery using form-remembering material
+15380333,1994,JP,0.5169884,HOUSEHOLD SIMPLIFIED PHOTOVOLTAIC POWERSYSTEM
+16719530,1994,JP,0.5018653,VEHICLE MAIN BODY STRUCTURE IN BATTERY TYPE REACH FORKLIFT TRUCK
+17472192,1994,JP,0.50707316,"COMMON TERMINAL FOR LARGE AND SMALL CURRENT, FEMALE TERMINAL FOR LARGE CURRENT, RECEPTION CONNECTOR FOR LARGE AND SMALL CURRENT, AND CHARGING CONNECTOR"
+15339927,1995,JP,0.4981716,FRONT CAR BODY STRUCTURE OF ELECTRIC VEHICLE
+16054892,1995,JP,0.5390397,CONTROLLER OF AIR CONDITIONER IN ELECTRIC AUTOMOBILE
+16312751,1995,JP,0.47110963,HYBRID ELECTRIC VEHICLE
+16683989,1995,JP,0.5506431,HYBRID POWERED ELECTRIC VEHICLE
+17668108,1995,JP,0.54074705,RADIATOR FOR ELECTRIC AUTOMOBILE
+11374909,1996,OTHER,0.39399415,Electric locomotion means
+16435017,1996,JP,0.3323271,COPPER BASE ALLOY AND ITS PRODUCTION
+24727504,1996,US,0.42190817,Inductive coupler assembly having its primary winding formed in a printed wiring board
+24757851,1996,US,0.53645474,High frequency power and communications cable
+14807480,1997,JP,0.52960104,CONNECTOR FOR CHARGING ELECTRIC VEHICLE
+14807556,1997,JP,0.54042554,FAILURE DIAGNOSIS IN ELECTRIC VEHICLE CHARGING SYSTEM AND ELECTRIC VEHICLE CHARGING CONNECTOR
+25287136,1997,US,0.5506678,Solar energy powered electric vehicle
+27159864,1997,OTHER,0.51626676,IMPROVEMENTS TO MOBILE ROBOTS AND THEIR CONTROL SYSTEM
+8232566,1998,EP,0.5156192,Forklift truck with batteries and integrated charging device
+11955871,1999,JP,0.28133756,"Wear resistant copper or copper base alloy, method of preparing the same and electrical part using the same"
+12480995,1999,JP,0.5513289,BATTERY CONTROL APPARATUS
+18335538,1999,JP,0.45144153,COVER FOR BATTERY FOR FORKLIFT
+29555102,1999,OTHER,0.52499205,SOLAR ENERGY POWERED ELECTRIC VEHICLE
+18723235,2000,JP,0.52560484,ELECTRIC VEHICLE
+25392579,2000,US,0.34101945,PARTICLES FOR INHALATION HAVING RAPID RELEASE PROPERTIES
+32695748,2001,OTHER,0.5457554,"Cabinet for storing electric cars for sports in smaller space, comprises structure with support of horizontal axis, which is attached by two lugs, and tilting platform is provided with pair of stoppers"
+27780972,2002,JP,0.54379576,SOLAR CELL POWER UNIT
+29761382,2002,DE,0.34327015,Internal combustion engine used as a two- and four-stroke engine comprises valves which are all inlet valves in the form of coupled spring valves controlled only by pressure difference
+33546836,2003,DE,0.46369135,"Exhaust gas turbocharger for an internal combustion engine, has a blower and variable turbine geometry with a guide grid and guide vanes of a turbine"
+34387943,2003,OTHER,0.44512495,AERONEUTRALIZER
+34842414,2004,OTHER,0.48951674,METHOD OF GENERATING ON-BOARD HYDROGEN AND SUPPLY OF SAME
+35026208,2004,JP,0.4848278,IN-VEHICLE POWER SUPPLY DEVICE EQUIPPED WITH SOUND SOURCE
+35438201,2004,JP,0.50996816,IMAGE FORMING APPARATUS
+36163412,2004,JP,0.352344,IMAGE FORMING APPARATUS
+36800447,2005,JP,0.4598561,EXHAUST GAS CLEANING DEVICE IN HYBRID VEHICLE
+36958595,2005,JP,0.4157072,EXHAUST EMISSION PURIFICATION DEVICE IN HYBRID VEHICLE
+37429260,2005,EP,0.52788436,Hybrid vehicle with a low voltage solar panel charging a high voltage battery using a series charger to separately charge individual cells of the series connected battery
+37712110,2006,OTHER,0.49856502,Battery life monitor
+38672392,2006,JP,0.49476108,AIR CONDITIONER CONTROL DEVICE
+38969366,2006,OTHER,0.3091613,SYSTEM FOR DIMENSIONAL AND FORM DEVIATION CHECKING WITH INDUCTIVE CHARGE DEVICE
+39137855,2006,KR,0.52829736,COMMUNICATION SYSTEM OF AUTOMATIC GUIDED VEHICLE CONTROLLER
+39841139,2007,JP,0.4780414,CONTROLLER OF INTERNAL COMBUSTION ENGINE
+40047908,2007,JP,0.38091248,IMAGE FORMING APPARATUS
+40506656,2007,US,0.40221864,Thermoelectric vehicle engine air cooler
+40389103,2008,CN,0.5323695,Front-rear-wheel driving solar hybrid power automobile in metro area
+41135331,2008,JP,0.5275125,"Navigation system, hybrid vehicle with same, and method for searching for path for hybrid vehicle"
+41305765,2008,JP,0.4430998,PARKING LOCK MECHANISM FOR REDUCTION GEAR
+41380784,2008,JP,0.43447372,SYSTEM AND METHOD FOR DIAGNOSING FAULT OF DEVICE ON ELECTRIC VEHICLE
+42565895,2008,JP,0.4717869,FUEL CONSUMPTION MEASUREMENT SYSTEM FOR VEHICLE
+40976723,2009,CN,0.48749757,Fan speed measurement method
+42272423,2009,CN,0.4286304,METHOD OF POWER MANAGEMENT FOR PLUG-IN HYBRID AND ELECTRIC VEHICLE
+42523467,2009,CN,0.511247,Solar energy sun-following device structure
+42655112,2009,CN,0.46170983,Multi-jack socket with the function of supplying power in valley periods
+42758951,2009,KR,0.38420975,AN EFFICIENT AND SUSTAINABLE ENERGY SUPPLY AND TRANSPORTATION SYSTEM FOR THE DESIGN OF 'CARBON ZERO CITY'
+42991476,2009,US,0.5355645,Distributed Ultracapacitor Monitoring System Based on iCAN Protocol
+43008373,2009,KR,0.52755123,Precharger of hybrid electric vehicle
+43039448,2009,JP,0.4358007,CATALYST WARMING-UP DEVICE
+43425611,2009,JP,0.54467416,CHARGING STATION FOR ELECTRIC VEHICLE
+43542242,2009,JP,0.52829355,"NAVIGATION SYSTEM, FACILITY RETRIEVAL METHOD, AND FACILITY RETRIEVAL PROGRAM"
+43547244,2009,CN,0.5382976,Environment-friendly wind power converter
+43901954,2009,DE,0.54994625,"Plug-in connector i.e. three-phase plug-in connector, for use as part of charging cable to charge battery of electric vehicle, has protective element acted upon during insertion of plug-in section into receptacle to release outer surface"
+44111643,2009,JP,0.45406124,PALLET FOR MULTISTORY PARKING DEVICE
+42593795,2010,CN,0.47559732,High impact force resistance gas-bag armor
+42655199,2010,CN,0.53659713,FULL VOLTAGE RANGE LLC RESONANT CONVERTER AND CONTROL METHOD THEREOF
+42772241,2010,CN,0.44787738,Preparation method of lithium titanate composite negative electrode materials used by lithium ion batteries
+43012569,2010,OTHER,0.5447953,ENERGY MEASUREMENT DEVICE FOR ELECTRIC TRACTION VEHICLES
+43482527,2010,CN,0.2692455,"Internally carved, internally painted and internally embedded crystal embossing shell for motor vehicle"
+43824599,2010,OTHER,0.48239064,"BUS STOP SHELTER COMPRISING MEANS FOR RECHARGING ELECTRIC VEHICLES, INTERNET SERVICES AND DYNAMIC ADVERTISING."
+44366261,2010,KR,0.36598676,LIFT MOVABLE LOADING PLATE FOR FORK LIFT TRUCK
+44458188,2010,JP,0.47183096,HOME DISTRIBUTION PANEL
+44459842,2010,JP,0.52034074,MOUNTED-TYPE WIND PRESSURE POWER GENERATION SYSTEM
+44738103,2010,OTHER,0.5059029,DEVICE FOR INITIATION OF IMPACT-WAVE PIPE AND ELECTRIC DETONATORS WITH REMOTE ACTUATING ELEMENT
+44799040,2010,CN,0.44681528,PILOT SIGNAL GENERATION CIRCUIT
+44940311,2010,JP,0.43794513,ERROR CORRECTION METHOD OF CURRENT SENSOR
+45321421,2010,JP,0.2637788,BOLT FOR DECREASING CO2
+45399701,2010,US,0.4927916,COMMUNICATION USING PILOT WIRE
+45605433,2010,CN,0.5063277,GROUND FAULT INTERRUPT AUTOMATIC TEST METHOD FOR ELECTRIC VEHICLE
+45608537,2010,KR,0.55338395,Cooling heating and air conditioning circuit for an electric vehicle
+45835607,2010,KR,0.48497856,SELF-POWER SUPPLY SYSTEM FOR ROAD USING CAR
+45845423,2010,JP,0.53516746,NEW HYBRID ENERGY STATION
+45893082,2010,OTHER,0.49041504,SWING ARM DEVICE FOR ELECTRIC TWO- OR THREE-WHEELED VEHICLE
+46129354,2010,KR,0.5254372,Cooling heating and air conditioning circuit for an electric vehicle
+46170052,2010,JP,0.5265473,EV VEHICLE DISPATCH AND OPERATION MANAGEMENT SYSTEM
+46269032,2010,KR,0.30491394,BEEHIVE TRANSPORTATION AND LIFT LOAD SYSTEM
+46392644,2010,JP,0.5321241,SADDLE RIDING TYPE ELECTRIC VEHICLE
+46500450,2010,JP,0.46987224,TRAFFIC SIGN POLE
+46609321,2010,KR,0.44012362,Picture quality assessment system of multimedia video
+46707336,2010,KR,0.47176948,SYSTEM AND METHOD TO PARTICIPATE IN POWER TRADE MARKET USING V2G RESOURCES
+46801695,2010,OTHER,0.27377895,"Street information column. (Machine-translation by Google Translate, not legally binding)"
+49262356,2010,US,0.5028472,Energy-efficient dwellings
+45426128,2011,CN,0.46622375,Closed parking lot
+45448142,2011,CN,0.49994418,Wind pipe type wind-driven electric vehicle
+45821178,2011,CN,0.53868437,Multifunctional self-wind-generating and self-charging wind-energy electric vehicle without using gasoline
+46293623,2011,CN,0.52159,High power anti-polarization electric vehicle charger
+46801291,2011,JP,0.5083289,INFORMATION TERMINAL FOR ELECTRIC AUTOMOBILE AND CRUISE CONTROL DEVICE
+46833092,2011,OTHER,0.4318789,"Automatic guidance system for parking electric vehicle in parking lot at charging station, has telecommunication unit transmitting trajectory related information required for identification of charging station to vehicle"
+46841009,2011,JP,0.5436418,APARTMENT HOUSE INTERCOM SYSTEM
+47112851,2011,KR,0.5048347,The Automatic Power Switching Simulator in Dead Section Using Thyristor Switching Device of Electronic Railway
+47176832,2011,JP,0.3348179,CONNECTOR
+47232565,2011,CN,0.38784617,Green energy resource generator of valve sailboard
+47271370,2011,JP,0.49598628,COLUMN FOR SUPPORTING OBJECT TO BE SUPPORTED AND SHED FOR CHARGING STAND USING THE COLUMN
+47784213,2011,JP,0.4608367,FEMALE CONNECTION TERMINAL OF ELECTRIC VEHICLE CHARGING CONNECTOR AND MANUFACTURING METHOD OF THE SAME
+47909677,2011,US,0.4455602,Vehicle port door with wirelessly actuated unlatching assembly
+48014638,2011,OTHER,0.5127411,LAMINOUS MULTI-POLYMERIC HIGH AMPERAGE OVER-MOLDED CONNECTOR ASSEMBLY FOR PLUG-IN HYBRID ELECTRIC VEHICLE CHARGING
+48085978,2011,US,0.48757446,Communication on a pilot wire
+48674577,2011,CN,0.41092896,Front cabin steel-frame structure of electric vehicle and front cabin
+48705508,2011,JP,0.53403926,ELECTRIC VEHICLE
+50275290,2011,US,0.4851367,"Modular instrumentation system for electric vehicle data acquisition, analysis and display, and component control"
+46901161,2012,CN,0.5482434,Coordination control system and method for electric vehicle service network based on Multi-Agent system
+46943957,2012,CN,0.44515705,Piggyback automatic guided vehicle (AGV) moving transfer robot
+47024641,2012,CN,0.5104716,Pulse bag filler dust storage cylinder
+47474722,2012,CN,0.5271075,Kitchen food waste centralized treatment system
+47475166,2012,CN,0.4129386,Layout structure and assembly method for bogie flexible production line
+47569991,2012,CN,0.46930724,Flexible freight bag
+47764802,2012,CN,0.5241153,Power grid comprehensive visualization method based on multi-service system information fusion
+48923800,2012,CN,0.4598714,Mechanical stereo garage with EV (electric vehicle) auto-charging facility
+49048606,2012,JP,0.5466172,NAVIGATION DEVICE
+49050359,2012,JP,0.4537318,HYBRID VEHICLE
+49154562,2012,DE,0.53172684,DEVICE FOR RECEIVING A CONTAINER FOR A CHARGING SOCKET IN A MOTOR VEHICLE
+49324483,2012,US,0.5196138,Departure time scheduling control system for an electric vehicle
+49463365,2012,CN,0.40393382,Charging and conversion electric pin for wind power generation
+49675652,2012,JP,0.48354566,ROAD SIGN POLE
+49675653,2012,JP,0.49093285,ROAD SIGN POLE
+50034842,2012,JP,0.2850482,POLYBUTYLENE TEREPHTHALATE RESIN COMPOSITION
+50263211,2012,KR,0.53038603,FIXING STRUCTURE OF EXHAUST GAS AFTER TREATMENT DEVICE
+50550045,2012,OTHER,0.5144863,Intelligent chip lock
+50791469,2012,JP,0.5357438,DIFFERENT TRANSPORTATION SYSTEM COOPERATIVE CHARGING MANAGEMENT SYSTEM
+50821232,2012,DE,0.43825278,"Industrial truck for use in explosion-proof design with internal combustion engine, which is provided with exhaust gas turbocharger that is partially closed from liquid-cooled covering having surface contact at flow-through of exhaust gases"
+50928342,2012,DE,0.4687149,"Clamping ring for branching bush for connection of charging station for electric vehicle with power cable, has clamping screws screwed into threaded bores for clamping ends of cores of branch cable into contact segments"
+51403371,2012,JP,0.45022088,HOT WATER STORAGE TYPE WATER HEATER SYSTEM
+51406498,2012,JP,0.5183045,PARKING LOT MANAGEMENT AND ELECTRIC VEHICLE CHARGING MANAGEMENT SYSTEM
+48199332,2013,CN,0.5542081,Intensive type storage system
+48366415,2013,OTHER,0.44023028,MODULAR FLOATING PIER WITH INTEGRATED GENERATOR OF ENERGY FROM RENEWABLE SOURCES
+48723109,2013,CN,0.37067744,Heat radiation structure of electronic devices in sealed shell
+49365369,2013,CN,0.3975521,Desk lamp
+49865015,2013,CN,0.54101074,Method for predicting available capacity of EV power battery cluster
+49931900,2013,CN,0.5014919,Offline data compression and cache system for vehicle-mounted terminals of electric vehicle and work method of system
+50074773,2013,CN,0.3988543,Carbon fiber healthcare underpants with electric heating physiotherapy function
+50123319,2013,CN,0.5253179,Electrical vehicle and V2G available capacity evaluating method for echelon-used cell cluster
+50250210,2013,CN,0.4901827,Automatic weighing feeder
+50252464,2013,CN,0.41037592,Harmonic-wave compensation system based on V2G
+51036051,2013,CN,0.4779293,Mobile cooling cross beam
+51211960,2013,OTHER,0.5225678,"Removable and transportable structure for recharging point, compatible with hybrid and electric vehicles on a rotating platform (Machine-translation by Google Translate, not legally binding)"
+51412334,2013,JP,0.49302918,MOLDED ARTICLE
+51416222,2013,JP,0.52085024,SURPLUS ENERGY UTILIZATION DEVICE OF SUPERCHARGER
+51416223,2013,JP,0.4912616,SURPLUS ENERGY UTILIZATION DEVICE OF SUPERCHARGER
+51424577,2013,JP,0.46030867,SECURITY POLICY SETTING DEVICE AND SECURITY POLICY DYNAMIC SETTING METHOD
+51666222,2013,CN,0.5082871,Highway for long-distance traveling of electric car
+51666223,2013,CN,0.46394688,Highway for long-distance traveling of electric car
+51666224,2013,CN,0.50020605,Highway for long-distance traveling of electric car
+51666226,2013,CN,0.49560553,Highway for long-distance traveling of electric car
+51666230,2013,CN,0.52919066,Highway for long-distance traveling of electric car
+51666231,2013,CN,0.5016468,Highway for long-distance traveling of electric car
+51666232,2013,CN,0.52299666,Highway for long-distance traveling of electric car
+51941667,2013,JP,0.46348208,CABLE
+52184998,2013,CN,0.5519427,Environment-friendly electric bus
+52392693,2013,CN,0.3857332,Hybrid electric vehicle
+52499679,2013,CN,0.5362594,Solar energy shed
+52552134,2013,CN,0.5395406,Novel solar vehicle shed
+53193528,2013,JP,0.5466025,SEPARABLE CONTAINER
+53246101,2013,CN,0.4187053,Novel continuous refrigerating system for refrigeration and freezing display cabinet
+53415486,2013,CN,0.4470541,High temperature liquid fuel cell system
+51183877,2014,CN,0.4424224,Novel skid-mounted anti-explosion refueling device
+51911626,2014,CN,0.5429568,Three-phase PWM rectifier control method
+52501307,2014,CN,0.5460639,Energy-saving power adapter ageing testing device
+52524055,2014,CN,0.5516418,"Conductive road sign paint and conductive, magnetic and driving type electromagnetic tire"
+52529915,2014,CN,0.42139167,Active distribution network optimal configuration structure and configuration method thereof
+53415622,2014,CN,0.50429904,INTERFACE ADAPTER AND ELECTRICAL CONNECTION DEVICE HAVING SAME
+53500884,2014,KR,0.532483,APPARATUS AND METHOD FOR PREVENTING THERMAL SHOCK OF HYBRID VEHICLE
+53640085,2014,CN,0.51396453,Full-functional electric heating gloves
+53682757,2014,JP,0.5482631,ELECTRIC VEHICLE
+53785301,2014,OTHER,0.50226563,"System of use of electric energy regenerated by a train or available in a catenary, by an electric vehicle, and associated procedure (Machine-translation by Google Translate, not legally binding)"
+53793635,2014,KR,0.51515746,A CATHODE ACTIVE MATERIAL SECONDARY PARTICLE AND LITHIUM SECONDARY BATTERY INCLUDING THE SAME
+53793637,2014,KR,0.46408647,2 A cathode active material secondary particle and lithium secondary battery including the same
+53836991,2014,OTHER,0.30350712,GREEN WALL EXERCISE POWER GENERATION STATION
+53883831,2014,DE,0.5374872,Openable movable cover
+54014010,2014,US,0.38040668,Vehicle parking management
+54332395,2014,JP,0.47932506,HYBRID VEHICLE
+54344652,2014,OTHER,0.3423174,"Marquee-solar tracker of a shaft with pillars in y (Machine-translation by Google Translate, not legally binding)"
+54354560,2014,US,0.5496714,Wirelessly charging hair clipper
+55190271,2014,CN,0.4764378,Movable heat radiating crossbeam
+57124805,2014,KR,0.49649683,ROAD SOLAR ROOF
+53143469,2015,CN,0.53913516,Battery module self-help replacing station
+53244938,2015,CN,0.53161633,Seesaw type energy-saving heavy body dynamic power generation device
+53310171,2015,CN,0.41460687,Overlapped spiral lane diversion and parking comprehensive system
+53317298,2015,CN,0.5095602,U-shaped wireless power transmission coupled structure and design method thereof
+53339269,2015,CN,0.49733776,Engine cabin support assembly of blade electric vehicle
+53581303,2015,CN,0.5332858,Puncture type drainage and dosage dual-purpose device of medical department
+53725427,2015,CN,0.5003389,Combined examination and diagnosis device for ultrasound department
+53941100,2015,CN,0.49912006,Amniotic fluid detecting and sampling device for gynaecology and obstetrics
+54023636,2015,CN,0.5328399,CNG gas storage system for forklift
+54269175,2015,CN,0.5183313,Bentonite production equipment achieving classified filtration
+54445079,2015,CN,0.5149541,Elastomer cable material for oil-resistant cold-resistant high-temperature-resistant electric automobile charge piles and preparation method thereof
+54451871,2015,CN,0.45648012,AGV laser tape hybrid navigation system
+54502001,2015,CN,0.44732976,Multifunctional intelligent urban illumination and public information system
+54565252,2015,CN,0.44278494,Folding type liquid packaging box
+54576964,2015,CN,0.3965034,Satellite positioning navigation-based intelligent parking system using Internet
+55042500,2015,CN,0.55438745,Cloud energy management system applied to electric vehicle
+55248668,2015,CN,0.5354867,Intelligent bus LED station board
+55322603,2015,CN,0.5027656,Automobile door and automobile window lead device
+55602535,2015,CN,0.43245888,Multifunctional solar energy garage
+55720446,2015,CN,0.50771606,Charging pile harmonic wave detection algorithm based on windowing interpolation FFT and wavelet packet
+55801228,2015,KR,0.46125418,A MULTIFUNCTIONAL STREET LIGHTS AND THE CONTROL METHOD
+55818920,2015,CN,0.5208119,Universal power supply circuit road surface
+56297895,2015,CN,0.5011337,Front cabin modularized integrated arrangement structure for blade electric vehicle
+56615412,2015,CN,0.4667157,AGV car carrier
+56923516,2015,US,0.54672545,Vehicle information panel interface
+56940455,2015,US,0.5475416,SPATIAL MODELING AND OTHER DATA ANALYTICS ENABLED ENERGY PLATFORM
+57150410,2015,CN,0.5330323,Full-bridge phase-shifted soft switching inverter power supply
+57421829,2015,DE,0.21308523,TEST TERMINAL FOR SHORT-CIRCUITING TWO CONTACT ELEMENTS OF A PLUG-TYPE CONNECTOR PART
+57443310,2015,OTHER,0.45087808,Times the electrical energy and times the force multifunctional all in one of multi stator of outrunner type brushless motor and system devices
+57763646,2015,JP,0.44750386,NAVIGATION DEVICE AND NAVIGATION METHOD
+58055506,2015,OTHER,0.47473428,3 electric vehicle wireless charging directional antennas
+58555174,2015,CN,0.54218686,Plastic extruding method for wire and cable sheath and volumetric plastic extruding machine
+59015133,2015,JP,0.37137687,HYBRID VEHICLE
+59035414,2015,KR,0.54987806,SCHEDULER FOR ELECTRICITY TRADE BASED ON GENETIC ALGORITHM
+55597532,2016,CN,0.4714079,Scissors using infrared rays to position
+55886518,2016,CN,0.50519544,Electric vehicle optimal scheduling method in photoelectric microgrid with high permeability
+56159291,2016,CN,0.5114737,Active distribution network measurement optimization and configuration method containing node injection power uncertainty
+56285653,2016,CN,0.462051,Advertising media box
+56306253,2016,CN,0.4718195,Undergarment having tracking positioning function
+56391448,2016,CN,0.49847966,Multifunctional communication light pole
+56526981,2016,CN,0.5532435,Mobile phone APP vehicle information obtaining system and load balancing method and vehicle renting method
+56589110,2016,CN,0.5502738,Electric vehicle base provided with front damping devices
+56630939,2016,CN,0.5242208,Valley electricity price regulating and control method for guiding private electric vehicle clustered time-difference responses
+56637669,2016,CN,0.5314242,Electric vehicle parc prediction method based on multivariate linear regression method and proportional substitution method
+56682171,2016,OTHER,0.45124155,RECHARGEABLE ELECTROCHEMICAL DEVICE FOR PRODUCING ELECTRIC ENERGY
+56729637,2016,CN,0.40971503,Rotary cutting device for road slope trimming
+56752474,2016,CN,0.43208537,Double-layer parking garage with positions above channel capable of serving as parking lots and application of double-layer parking garage with positions above channel capable of serving as parking lots
+56758283,2016,CN,0.44190806,Contactor connected with capacitive element
+56878131,2016,OTHER,0.41859245,Distributed energy hub powered by reneweable ammonia
+57088554,2016,CN,0.55183744,Intelligent rubbish bin
+57114122,2016,CN,0.5387864,Waterproof stereoscopic garage capable of charging electric cars
+57283221,2016,CN,0.5324501,Movable type solar waste storehouse
+57290272,2016,CN,0.49483073,Intelligent robot control system based on bus steering engine control
+57420525,2016,CN,0.42938906,Control method for automatic forklift robots to carry cargo cases
+57470467,2016,CN,0.4319777,Smart internet town traffic tourism management system
+57526241,2016,CN,0.49931356,Lighting device with intelligent display function and application thereof
+57548512,2016,CN,0.45861882,Electric supercharging non-backflow Atkinson cycle gasoline engine system
+57610906,2016,CN,0.49655527,Simulation experiment bench for pure electric automobile
+57817392,2016,CN,0.36981508,Double-transformer serial and parallel structure full-bridge LLC (logical link control) resonant converter
+57823693,2016,CN,0.47357896,"Method for life extension, repair, electric energy recovery of lead-acid batteries"
+57839716,2016,CN,0.51636,Optical storage microgrid operation optimization method considering multiple objectives
+57858526,2016,CN,0.5086979,Region power market transaction control method and system
+57898790,2016,CN,0.3716634,Flame-retardant TPE (thermoplastic elastomer) cable material with electromagnetic shielding function and preparation method
+57899955,2016,CN,0.30246654,Halogen-free flame-retardant TPE cable material with heat resistance and oil resistance and preparation method of cable material
+58001114,2016,CN,0.35990494,Oil-resistant halogen-free flame retardant TPE (Thermo Plastics Elastomer) cable material and preparation method thereof
+58005119,2016,CN,0.5350622,Chassis structure for pure electric vehicle
+58066026,2016,CN,0.48773676,Virtual power plant day-ahead real-time bidding model
+58080570,2016,CN,0.4130304,Feeding and discharging method for flexibly adjusting butt joint height
+58086622,2016,CN,0.34812742,Flame-retardant TPE cable material having heat-conductive performance and preparation method thereof
+58174255,2016,CN,0.48972923,Direct illuminating type turn signal lamp capable of displaying battery capacity and lamp control device
+58174797,2016,CN,0.53766507,LED position lamp with function of indicating battery capacity and lamp controlling device thereof
+58219451,2016,CN,0.5091567,Environment-friendly electric torch
+58331799,2016,CN,0.5052328,"OLED position lamp capable of displaying battery level, and lamp control device thereof"
+58331875,2016,CN,0.40727952,Reflection type steering signal lamp having function of displaying electric quantity of battery and lamp control device of reflection type steering signal lamp
+58333560,2016,CN,0.46840957,Method for transforming liquefied gas automobile
+58334229,2016,CN,0.5267026,Modular AGV (automatic guided vehicle) intelligent navigation vehicle control system
+58339990,2016,CN,0.46401608,"Spherical or sphere-like lithium battery cathode material, battery and manufacturing method and application"
+58364968,2016,CN,0.41111895,Hydrogen health-preservation cup
+58598691,2016,CN,0.49026215,Solar street lamp system
+58812419,2016,CN,0.4933557,Expressway rescue system with forewarning analysis function for electric vehicles and method of the same
+58835072,2016,CN,0.5362567,New energy vehicle leasing cloud management method
+58838848,2016,CN,0.5223183,Lock cylinder of electromagnetic lock catch
+58875682,2016,CN,0.42159384,Outdoor multifunctional water cup
+58882312,2016,CN,0.5010167,New energy logistics vehicle transport capacity platform cloud data processing system and method
+58910828,2016,CN,0.5313947,Novel microgrid topological structure used for large-scale electric vehicle
+58913960,2016,CN,0.50652134,Community one-card management system
+58922042,2016,CN,0.48811656,Novel solar road
+59109836,2016,CN,0.5216867,Supercharged engine cooling system for vehicle
+59619537,2016,CN,0.5500815,Flashlight with super capacitor as battery
+59648787,2016,CN,0.5379484,Rope fireproof control device
+59998483,2016,US,0.45125753,Multiphase coupled and integrated inductors with printed circuit board (PBC) windings for power factor correction (PFC) converters
+60201506,2016,DE,0.4874104,"METHOD AND DEVICES FOR PROVIDING AT LEAST ONE SERVICE, IN PARTICULAR IN THE AUTOMOTIVE FIELD"
+60244058,2016,CN,0.5158722,Soft-switching bidirectional phase-shifting converter with extended load range
+60660436,2016,JP,0.5157325,WARM-UP DEVICE OF FUEL CELL FOR VEHICLE
+61109653,2016,CN,0.37053657,Public solar sunshading board
+61904344,2016,US,0.55357873,BATTERY-DRIVEN INFLATER WITH AN AIR HOSE AND WITH AN ACTUATION SWITCH BUTTON AT THE DOWNSTREAM END OF THE HOSE
+62169015,2016,CN,0.5067842,Protection swimsuit or life vest intelligent control device
+62451772,2016,KR,0.546847,METHOD AND APPARATUS FOR PROVIDING CONTENT
+62701827,2016,CN,0.54661405,Public bike storing and fetching device based on solar cell
+65811687,2016,US,0.4776801,Autonomous ground vehicles deployed from facilities
+66636481,2016,US,0.43673488,Autonomous ground vehicles providing ordered items in pickup areas
+58585896,2017,CN,0.48318017,"Multi-resonant-circuit-parallel-connection-based magnetic coupling resonant power transmitting terminal, receiving terminal and system"
+58859163,2017,CN,0.5183867,"Bridgeless power factor correction (PFC) circuit, vehicle-mounted charger and electric automobile"
+58861145,2017,CN,0.4936006,Separated type miniature autonomous carrying goods fork capable of working cooperatively
+58908859,2017,CN,0.5016702,Transferring tank provided with multiple functional plug pins and used for automatic weighing and distributing line
+58943778,2017,CN,0.534849,Speed regulating system for cooling fans of pure electric bus and control method of speed regulating system
+59115477,2017,CN,0.3951455,Bean sprout simulation solar street lamp
+59160700,2017,CN,0.5213703,Random fuzzy power flow analysis method considering access of electric vehicle to power distribution network
+59165736,2017,CN,0.5491142,Environment-friendly TPE material for new energy electric vehicle charging pile cable and preparation method of environment-friendly TPE material
+59333901,2017,CN,0.405666,Accurate positioning and parking method of trackless navigation AGV
+59567295,2017,CN,0.5484399,Automated guided vehicle (AGV)-based vehicle inspection system
+59615935,2017,CN,0.4509007,Solar road pavement structure
+59724972,2017,CN,0.47284663,Spatial saturation load forecasting method under new situation
+59775583,2017,CN,0.5400012,Energy-saving LED intelligent street lamp
+59823417,2017,CN,0.47737032,Multi-functional lamp post
+59910879,2017,CN,0.5442171,Novel energy recovery type shock absorber for automobile
+60012334,2017,CN,0.52955544,Energy-saving building
+60016868,2017,CN,0.46354207,Intake silencer system for air compressor pump and extended-range electric vehicle adopting intake silencer system
+60179276,2017,CN,0.39472044,LED (Light Emitting Diode) street lamp capable of easily dissipating heat and lamp pole of LED street lamp and capable of supplying power
+60195434,2017,CN,0.5196877,Electric car payment information authentication and encryption system and method based on biological characteristic fusion
+60244424,2017,OTHER,0.50834465,SOLAR CAR PORT
+60344574,2017,CN,0.51137185,Intelligent burglar alarm
+60427439,2017,CN,0.47164822,Foot pad for new energy vehicle
+60428120,2017,CN,0.45142707,Active power distribution network three-phase interval state estimation method containing node injection power uncertainty
+60432412,2017,CN,0.51453227,Solar energy Led street lamp automatically adjusting brightness according to residual electric quantity
+60493070,2017,CN,0.5262357,AGV-based control method and apparatus and computer readable storage medium
+60496655,2017,CN,0.5256381,Vehicle-mounted mobile vehicle repair station
+60549919,2017,CN,0.474908,Wear-resistant and anti-corrosion paint for surface of electric automobile charging pile and preparation method thereof
+60646436,2017,CN,0.48411065,Method for predicating and planning load of active distribution network
+60681552,2017,CN,0.3346196,Anti-blocking multi-core protective socket
+60986318,2017,CN,0.5210196,Fabricated body building station with charging facility
+61007110,2017,OTHER,0.4768829,An apparatus and method for determining vehicle performance factors
+61039086,2017,CN,0.41589588,Easy-to-carry chemical raw material barrel
+61048403,2017,CN,0.45703426,Active power distribution network robust reconstruction method considering node injection power uncertainty
+61067295,2017,CN,0.3405062,Production process of gypsum powder
+61090519,2017,CN,0.5489775,"AGV scheduling device, AGV scheduling system and path planning method"
+61141504,2017,CN,0.36249793,Four-layer butt-welded aluminum-plastic composite SP tube and preparation method thereof
+61209233,2017,CN,0.55016977,Dispatching and route-planning method for multiple AGVs used for material transportation in factory
+61280201,2017,CN,0.5460199,Linear modeling method of electrification optimized configuration of bus lines
+61581346,2017,OTHER,0.2708701,RANGE EXTENDER CONTROL
+61655275,2017,CN,0.5514989,Ultra-long-endurance electric vehicle
+61772358,2017,CN,0.43599036,Three-phase two-bridge arm three-level mixed rectifier
+61773009,2017,CN,0.5046493,Intelligent shelter
+61774618,2017,CN,0.475533,PVC/NBR cold-resistant oil-resistant flame retardant thermoplastic elastomer material for new energy automobile charging pile cable and preparation method thereof
+61800725,2017,OTHER,0.51846564,LOCAL ELECTRICAL POWER STATION
+61805843,2017,CN,0.4268522,"Intelligent universal vehicle-mounted tire pressure monitoring sensing pedestal, application method thereof, and system"
+61845617,2017,CN,0.30301148,Calcium-zinc soft alloy and preparation method of wire coated by calcium-zinc soft alloy
+61894670,2017,CN,0.45215464,Magnetic levitation rotating disc and forklift tire carrier combined device in multi-ring annular translation garage
+61937154,2017,CN,0.43589744,Comprehensive treatment system for industrial zinc-containing waste
+61940382,2017,CN,0.50928444,Fresh food storage box for energy supply by using semiconductor refrigeration and eddy pipe refrigeration
+61945771,2017,CN,0.5362538,Solar hybrid micro-electric vehicle with string MPPT
+61959092,2017,CN,0.52727234,Movable prized powerless LNG liquid adding device
+62033730,2017,CN,0.5179373,Parking lot anti-theft system for multiple people to simultaneously get into parking lot and get out of parking lot
+62073425,2017,CN,0.5142993,Cutter conveying system
+62207233,2017,CN,0.29410988,Super-low-temperature-resistant weather-resistant low-smoke halogen-free flame-retarding PC material and preparation method thereof
+62207327,2017,CN,0.3638562,Anti-deformation structure and anti-deformation method of rotary arm for automobile cover plate
+62464296,2017,CN,0.53475523,Intelligent parking lot management system
+62466851,2017,CN,0.53398526,Alternating-current charge socket seal ring for electric vehicle charging gun
+62514858,2017,CN,0.5008365,Device driven to prevent tray from falling
+63488427,2017,CN,0.20860317,Highly weather-resistant permanent antistatic flame-retardant polypropylene material as well as preparation method and application thereof
+63934601,2017,CN,0.46855247,Multi-phase rectifier device capable of single-phase power supply
+64053956,2017,CN,0.48088044,Multifunctional city street lamp
+64271489,2017,DE,0.4417748,DETECTION OF A PROTECTIVE CONDUCTOR FAILURE BY MEANS OF AN ACTIVE SHIELD
+64272602,2017,US,0.52351123,Deployable land-based solar energy collection system
+64325753,2017,CN,0.5251966,"Autonomous mobile robot, pile searching method thereof, control device and autonomous mobile system"
+64355253,2017,JP,0.48376834,CABLE RUN SHUT-OFF DEVICE AND CABLE RUN SHUT-OFF DEVICE STORAGE BOX
+64451120,2017,CN,0.49264544,Intra-field transport AGV
+64501121,2017,CN,0.4867132,Intelligent comprehensive garage
+64795846,2017,CN,0.5223419,Processing method for abnormal vehicle returning of public rental vehicle system and password management method
+65356811,2017,JP,0.4761303,VEHICLE FRONT PART STRUCTURE
+65412701,2017,CN,0.54992336,Bill-sharing and sorting system
+65495871,2017,US,0.5486313,Hybrid vehicle with turbo lag reduction apparatus
+65525669,2017,JP,0.517877,CONTROL SYSTEM AND CONTROL METHOD
+65723801,2017,WO,0.48910514,ATMOSPHERIC ENERGY CONVERTER
+65919331,2017,CN,0.4644276,public car rental system rescue path selection method and an abnormal car returning processing method
+66170556,2017,US,0.4005009,Wake from off state power system
+66170687,2017,JP,0.5201919,"CAR DISPATCH SYSTEM, CAR DISPATCH APPARATUS TO BE USED THEREFOR, AND CAR DISPATCH METHOD"
+66672480,2017,KR,0.5310233,Energy harvesting technology that converts abandoned noise into energy source
+66675005,2017,KR,0.45089293,METHOD FOR CONTROLLING MILD HYBRID ELECTRIC VEHICLE
+67111265,2017,CN,0.14032575,Flame-retardant polyether type polyurethane elastomer with high tear strength
+74882430,2017,OTHER,0.39135647,"Multiservice wireless network for smart city applications based on existing infrastructures (Machine-translation by Google Translate, not legally binding)"
+62203453,2018,OTHER,0.2308264,Telecoms unit
+62588592,2018,CN,0.42019317,DC microgrid networking system suitable for large-power wind power absorption
+62591298,2018,CN,0.49460903,Buried horizontal compressed garbage library
+62699624,2018,CN,0.5509589,Service capability evaluation method and system for supplementary energy resource area
+62850108,2018,CN,0.34412467,Construction forklift for mating unmanned aerial vehicle on construction site
+63098969,2018,CN,0.5525124,Random voltage sag pre-estimation method by considering output correlation of new energy
+63196788,2018,CN,0.41444337,Ceramic packaging high-voltage direct-current contactor with auxiliary contacts
+63342196,2018,CN,0.4663477,Novel intelligent three-dimensional garage AGV carrying trolley
+63429622,2018,CN,0.51144105,GSSA-based buck-type power converter dynamic model analysis method
+63490171,2018,EP,0.5006422,METHOD AND DEVICE FOR DETERMINING A CONFIGURATION FOR DEPLOYMENT OF A PUBLIC TRANSPORTATION SYSTEM
+63619988,2018,CN,0.528768,Automatic collecting and ingot pressing system for aluminum scraps
+63774026,2018,CN,0.5204197,Intelligent three-dimensional garage based on wireless communication
+63845705,2018,CN,0.47128168,Vibration discharger for forklift production
+63871423,2018,CN,0.53134763,Alarm method and system for preventing parking space of new energy parking space operator from being occupied
+64210660,2018,CN,0.39911878,Multifunctional fermenting tank and use method thereof
+64303368,2018,CN,0.48424113,Vehicle cabinet placed in open air
+64419391,2018,CN,0.51235133,Extended range hybrid vehicle
+64467665,2018,CN,0.54186773,Intelligent navigation equipment for electric vehicles
+64475475,2018,CN,0.53541017,Line-hiding electric vehicle heating gloves
+64489134,2018,CN,0.433506,Multifunctional fire fighting equipment based on street lamp
+64548219,2018,CN,0.474171,Intelligent socket
+64633943,2018,CN,0.49638337,Message push method
+64648299,2018,CN,0.5275363,Brake Energy Recovery System of Electric Vehicle
+64649291,2018,CN,0.5283567,an emergency supplementary energy robot for an electric vehicle and a work flow thereof
+64756957,2018,CN,0.38811785,Reliability evaluation method for islanding operation of microgrid and terminal equipment
+64818508,2018,CN,0.5202223,"Capacity prediction method, system and device for service resources in service system"
+64846076,2018,CN,0.45608303,Tear-resistant electric vehicle charger casing
+64851385,2018,CN,0.5363393,A regional integrated energy system planning method considering the coordination of a natural gas network and an electric vehicle
+64945157,2018,CN,0.3954938,Modeling and Simulation Method Based on Power Grid-Information-Transportation Triple Network Fusion
+64947120,2018,CN,0.5495881,Detection device for electronic lock and detection method thereof
+65067374,2018,CN,0.3955745,A permanent magnet mounting structure of a DC contactor
+65265579,2018,CN,0.44081834,Domestic street lamp
+65401191,2018,CN,0.43774235,Navigation method and device applied to cold-chain transportation and terminal
+65467282,2018,CN,0.45327434,Synchronous measured data-based active distribution network dynamic characteristic assessment method
+65470514,2018,CN,0.39659876,Cable material as well as preparation method and application thereof
+65534825,2018,CN,0.41258034,High-efficiency and environment-friendly lime-fly ash stirring station feeding system
+65664105,2018,CN,0.5345427,A precise early warning system of power grid GIS based on mobile sensor
+65710098,2018,CN,0.2681975,Halogen-free flame-retarding modified elastomer material as well as preparation method and application thereof
+65760809,2018,KR,0.54214895,Non-contact type outer built-in electric wire reel
+65800101,2018,KR,0.53102845,Multi-function smart type streetlamp
+65964485,2018,CN,0.51008546,Full-duplex fly ash bag hanging machine for bidirectional discharging
+66144597,2018,CN,0.48639795,Electric car peak load shaving capacity estimation method based on energy balance
+66358556,2018,CN,0.38075265,V2G network cross-domain authentication method based on alliance block chain and information data processing terminal
+66360032,2018,CN,0.42168143,Ship steel scrap recycling cutting system
+66450594,2018,CN,0.54166186,A probability method for quantitative evaluation of electric vehicle acceptance capability of a power distribution network
+66496752,2018,CN,0.5486465,A regional energy internet optimal configuration method and system
+66578668,2018,OTHER,0.45758075,TEST BENCH FOR FILTERS OF DOWNHOLE PUMPING UNITS
+66817126,2018,DE,0.5097697,BULK MATERIAL CONTAINER
+67006337,2018,CN,0.5345775,Microgrid scheduling method
+67068890,2018,US,0.5433429,DC INVERTER HAVING REDUCED SWITCHING LOSS FOR PARALLELED PHASE LEG SWITCHES
+67442467,2018,CN,0.53329337,Ground continuity detecting circuit
+68173474,2018,CN,0.46657866,Smart street lamp based on Internet of Things
+68276349,2018,DE,0.49499947,"Verfahren zur Unterdrückung eines akustischen Signals während eines elektrischen Ladevorgangs eines Fahrzeugs, sowie ein System"
+68319481,2018,CN,0.5420221,Vacuum recoil power generation device for automobile
+68466792,2018,WO,0.5442285,"METHOD AND APPARATUS FOR TIME SERIES ARTIFICIAL NEURAL NETWORK ELECTRIC VEHICLE POWER DEMAND PREDICTION, USING SPATIO-TEMPORAL FUSION OF POWER DEMAND DATA AND HETEROGENEOUS DATA"
+68499470,2018,DE,0.40921885,Konfigurierbare Wechselstrom-Ladevorrichtung
+68543776,2018,CN,0.46380413,Using method of ultra-large stirring facility
+68659207,2018,CN,0.32313895,Halogen-free flame-retardant thermoplastic elastomer sheath material and preparation method thereof
+69186442,2018,US,0.5158701,Systems and methods for enforcing plugin vehicle parking regulations
+69524865,2018,OTHER,0.4918904,COMPOSITE DC-DC CONVERTER
+69670735,2018,KR,0.48467532,Modular Smart Street Lights
+69783629,2018,KR,0.42496613,MAGNETIC BLOCK PREPARATION METHOD THEREOF AND ANTENNA DEVICE COMPRISING SAME
+69805257,2018,KR,0.44780797,MAGNETIC SUBSTANCE AND MANUFACTURING METHOD THEREOF
+69855851,2018,CN,0.4752096,Collaborative optimization method and system for capacity configuration and economic dispatch of multi-microgrid system
+69964312,2018,CN,0.4314083,LED street lamp with bicycle and electric vehicle anti-theft structure
+69975399,2018,CN,0.52398205,Digital display temperature control electric vehicle heating glove
+70308200,2018,CN,0.53279227,Front cabin assembly of electric vehicle
+70485703,2018,CN,0.33773178,Landscape lamp
+70515943,2018,CN,0.43714842,Fuse contact
+70776862,2018,KR,0.5016468,ENGINE SYSTEM AND METHOD OF CONTROLLING THE SAME
+70906870,2018,JP,0.4997551,PALLET FOR MULTISTORY PARKING DEVICE
+70910835,2018,KR,0.35486132,V2G Terminal device and Method for setting size of congestion window for controlling congestion in V2G network
+74855930,2018,OTHER,0.52444553,WIND TURBINE GENERATOR FOR CHARGING ELECTRIC VEHICLES
+76160730,2018,CN,0.42046955,Hollow combined surrounding column type unmanned vending machine
+65918812,2019,CN,0.5322391,Discharging device for tunnel kiln
+65965291,2019,CN,0.5218492,Lithium titanate battery-based ultralow-temperature area array LED emergency navigation light
+66367157,2019,CN,0.372805,Efficient automatic robot laser cutting production line and operation method thereof
+66404740,2019,CN,0.37166393,Support for mobile terminal
+66407180,2019,CN,0.5066015,Safety core of new energy vehicle cable
+66407198,2019,CN,0.5244241,Safety component for cable of new energy automobile
+66454775,2019,CN,0.512052,AUTONOMOUS MOBILE ROBOT SYSTEM
+66966352,2019,CN,0.41536257,Counterweight AGV fork lift truck
+67079375,2019,CN,0.4856282,Noise reduction Bluetooth earphone facilitating charge
+67236739,2019,CN,0.49786657,Flame-retardant sheath for sanitation electric vehicle charger plug and preparation method of sheath
+67386285,2019,OTHER,0.5510676,"Precast block for housing and routing electrical power cables, electric vehicle charging station using the block and a manufacturing method"
+67445852,2019,CN,0.5498439,Cross beam type small vehicle-mounted electric auxiliary vehicle
+67488311,2019,CN,0.51887405,Intelligent cyclic environment measuring system and method
+67577256,2019,CN,0.4828753,Composite shielding layer for wireless energy transmission magnetic coupler
+67715049,2019,CN,0.4848072,Intelligent shared lamp pole based on Internet of Things
+67812384,2019,CN,0.4039122,Automatic assembly device for forklift tilt oil cylinder piston sealing element
+67813088,2019,CN,0.48839414,"Unmanned warehouse capable of automatically assembling, storing and transferring tire assembly and loading"
+67820127,2019,CN,0.5063035,Expressway electric vehicle emergency rescue station site selection constant volume method and system
+67890308,2019,CN,0.51538193,Communication networking system for electric vehicle stereo garage and stereo garage
+68002579,2019,CN,0.42886767,Double layer type automatic feeding machine for flexible face screens
+68032880,2019,CN,0.4940341,Recycling and reusing device and technology for industrial solid wastes in rotary kiln
+68176200,2019,CN,0.34656757,Coma consciousness promoting therapeutic apparatus through ear pneumogastric nerve electrical stimulation
+68417315,2019,CN,0.4766967,Intelligent doffing control system and method for lower computer of textile robot
+68551916,2019,CN,0.50101596,AGV support-free intelligent green brick storage system and operation method thereof
+68633079,2019,CN,0.46660632,Lightweight anonymous authentication system and method for vehicles in V2G network based on multiple servers
+68856627,2019,CN,0.5362338,Electric cart suitable for conveying hydraulic supports
+68865424,2019,CN,0.5280135,Halogen-free flame retardant cable material for charging cables of new energy vehicles and preparation method
+68895172,2019,CN,0.5300267,Forklift material bin
+68974351,2019,CN,0.52331734,Scenic spot service-oriented miniature shared electric vehicle system and operation method thereof
+68975959,2019,CN,0.4565816,Equipment for detecting angle change quantity of dip angle of forklift truck and application method of equipment
+69028500,2019,CN,0.4001446,Parking space sharing method
+69038175,2019,CN,0.32610196,Method for preparing silicon carbide single crystals based on controllable growth centers
+69105800,2019,DE,0.4459449,"METHOD FOR ROUTE PLANNING IN A NAVIGATION SYSTEM OF A VEHICLE, NAVIGATION SYSTEM FOR A VEHICLE AND VEHICLE HAVING SAID NAVIGATION SYSTEM"
+69211354,2019,CN,0.5136733,Control method for intelligent urban lamp pole and intelligent lamp pole
+69223199,2019,CN,0.50453997,Gun grabbing assembly
+69267752,2019,CN,0.54718745,Two-dimensional code device
+69285517,2019,CN,0.5264113,Intelligent heat treatment production line
+69334921,2019,CN,0.41005814,Message reporting method for forward security and privacy preservation in V2G environment
+69338679,2019,CN,0.30025166,Wind shield quilt for pedal electric vehicle
+69388139,2019,CN,0.38572854,Certificateless anonymous authentication method for forward security in V2G environment
+69442811,2019,CN,0.50561124,Unmanned intelligent archive management system
+69501030,2019,CN,0.5516455,Pure electric truss type logistics car chassis and control system
+69502521,2019,CN,0.5236923,Safety dust remover for new energy vehicle
+69604325,2019,CN,0.48817924,Electric bus network reliability evaluation method based on network bearing capacity
+69749051,2019,CN,0.28592357,"Environment-friendly, flame-retardant, insulating and free-sulfur-free ethylene propylene diene monomer and application thereof"
+69752321,2019,CN,0.4168239,High-performance flame-retardant silica gel for new energy automobile charging piles
+69805565,2019,KR,0.4957467,V2G SYSTEM AND METHOD FOR GAMIFICATION V2G SERVICE THAT LINKS BETWEEN ELECTRIC VEHICLE RENTAL SERVICE AND TOUR COURSE
+69823278,2019,CN,0.45285943,Fingerprint identification key chain
+69910758,2019,CN,0.46100557,RECHARGEABLE TELESCOPIC SIGHT SUPPORT AND TELESCOPIC SIGHT WITH SAME
+69980296,2019,CN,0.51415575,Regional intelligent substation scheduling system and method based on edge Internet of Things
+69981001,2019,CN,0.22443691,"Flame-retardant TPE sheath material, and preparation method and application thereof"
+69984173,2019,CN,0.37526068,Distribution parameter absorbing and penetrating integrated metamaterial structure
+70114161,2019,CN,0.5136355,Anti-offset resonance coil for wireless power transmissione
+70120152,2019,CN,0.5189898,Intelligent wristband
+70204003,2019,CN,0.50425816,Multifunctional wireless relay protection debugging auxiliary instrument
+70298789,2019,CN,0.51167154,Plug-in hybrid electric vehicle blocking supercharger heat-removal cylinder head cover heat-insulation cover
+70299895,2019,CN,0.5379425,Radar scanning induction device
+70502019,2019,CN,0.5009497,"Route planning method and device, electronic equipment and storage medium"
+70865936,2019,CN,0.50074834,Exclusive operation service system based on new energy automobile
+71209128,2019,CN,0.5001287,Laser AGV scheduling control system and control method thereof
+71430310,2019,CN,0.49742806,MMC-based multi-port AC/DC converter and control method thereof
+71678235,2019,CN,0.40100414,Screen separation type external sound card
+72337679,2019,WO,0.5030215,SELF POWER GENERATING TIRE AND WHEEL ASSEMBLY
+72423997,2019,JP,0.47116023,HYBRID VEHICLE AND SUPERCHARGER COOLING METHOD
+72643744,2019,JP,0.4999064,CONTROLLER FOR ELECTRIC VEHICLE
+72844271,2019,CN,0.55037284,Tip wind energy vehicle
+73429234,2019,KR,0.5259904,MAGNETIC PAD PREPRATION METHOD THEREOF AND WIRELESS CHARGING DEVICE COMPRISING SAME
+74419142,2019,CN,0.38581008,Novel lightning protection street lamp applied to urban roads
+74495148,2019,DE,0.43737167,Kabelhaspel für ein Fahrzeugladekabel
+74689068,2019,KR,0.51064134,HYBRID PARKING LOT AND METHOD FOR CHARGING IN HYBRID PARKING LOT
+76372987,2019,KR,0.44484422,LLC LLC resonant converter
+69187566,2020,CN,0.47810292,METHOD AND SYSTEM FOR IMPROVED CURRENT SENSOR
+69810670,2020,EP,0.519418,METHOD FOR MONITORING ISOLATION OF AN UNGROUNDED DC BUS
+70399303,2020,CN,0.48343068,Intelligent lifting column steering AGV robot
+70784492,2020,CN,0.46971178,Preparation process of 125 DEG C flame-retardant insulating material for new energy automobile wire
+70864426,2020,CN,0.48290372,Powder coating production control system
+71167810,2020,CN,0.45942283,One-key type double-signal sending device
+71182824,2020,CN,0.41495228,Wireless pedal device for shooting general specimen
+71220022,2020,CN,0.53101146,Traffic network layer energy optimal distribution strategy determination method and system
+71434820,2020,CN,0.5459201,"Path planning method, path planning device and electronic device"
+71555202,2020,CN,0.50647485,Automatic guided vehicle-based automobile front end module assembling line
+71872567,2020,CN,0.48275608,Scene simulation method and system of comprehensive energy system
+71903752,2020,CN,0.49385405,Storage battery life prediction method based on optimized multilayer residual BP deep network
+72122320,2020,CN,0.52757096,Lifting type powder coating automatic production line
+72122487,2020,CN,0.4944442,Rubber sheath material for cable applied to new energy automobile charging pile and preparation method of rubber sheath material
+72272698,2020,CN,0.5304589,Risk assessment method for flexible transformer area
+72482261,2020,CN,0.47944874,"Multi-station-in-one configuration method, system and device"
+72542587,2020,CN,0.49038976,Six-switch five-level rectifier and control method thereof
+72568650,2020,CN,0.4915893,Electric carbonization furnace
+72655271,2020,CN,0.3910449,Horizontal moving door fire box used for stereo garage
+72676990,2020,CN,0.5343727,Comprehensive integrated optimization design method for pure electric bus network
+72724043,2020,CN,0.52317756,Vehicle network fusionscheduling method and device based on virtual power plant
+72914012,2020,CN,0.4570319,Blockchain assisted V2G security authentication and private data aggregation method
+73018328,2020,KR,0.5489974,Attached solar panel and roof wall structure having the same
+73155329,2020,CN,0.37373453,Vehicle-mounted task cooperative migration method for Internet of Vehicles resource fusion
+73191547,2020,CN,0.51403975,METHOD FOR RECOVERING HYDROGEN FUEL CELL OF NEW ENERGY VEHICLE
+73225896,2020,CN,0.5544072,Method for detecting service life of lithium ion battery for electric vehicle
+73230231,2020,CN,0.41350627,Street lamp with protective umbrella body
+73278046,2020,CN,0.45249087,Gas stove based on temperature difference self-storage
+73311794,2020,CN,0.54906744,Intelligent park energy management system based on Internet of Things
+73387235,2020,CN,0.33022428,Flame-retardant water-resistant thermoplastic polyurethane elastomer cable material and preparation method thereof
+73470743,2020,CN,0.5072268,Series resonance direct-current converter and operation method
+73599261,2020,CN,0.54082596,Scissors fork type pantograph
+73608379,2020,CN,0.5379194,VCU control system for electric instructional car
+73800731,2020,CN,0.5042701,Anti-theft new energy vehicle parking space capable of preventing fuel vehicle from parking in
+73847081,2020,CN,0.46459803,Multi-layer unmanned warehouse cargo transportation system and transportation method
+73860288,2020,CN,0.4306198,Robot operation management method and system
+74005061,2020,CN,0.49641663,Road vehicle turning-round and parking device and method
+74033766,2020,CN,0.5517746,Bidirectional direct-current converter with wide voltage range and adaptive switching function
+74055079,2020,CN,0.4872322,Novel skid-mounted type gas station
+74095815,2020,DE,0.3977131,CONTACT ELEMENT ASSEMBLY FOR A PLUG CONNECTOR PART
+74124142,2020,CN,0.4597481,Environment-friendly flame-retardant cold-resistant wear-resistant cable and manufacturing method and application thereof
+74423387,2020,CN,0.4820471,Solar landscape lamp type intelligent irrigation controller
+74425373,2020,CN,0.5220119,Turbocharger start-stop test detection device and method
+74515529,2020,CN,0.35688657,Stethoscope which is convenient to carry and excellent in performance
+74915178,2020,CN,0.49977937,Notebook computer
+75015241,2020,CN,0.46094257,Method for inhibiting engine oil emulsification of hybrid electric vehicle
+75060905,2020,CN,0.5340229,New energy automobile water-cooled condenser
+75063745,2020,CN,0.5035758,Expressway emergency rescue platform
+75139762,2020,CN,0.5321674,Unmanned medicine delivery vehicle
+75180095,2020,CN,0.3721593,Full-automatic edge polishing device and method for semiconductor silicon wafer
+75200099,2020,CN,0.546673,Machining die of new energy automobile charging interface production equipment
+75359043,2020,CN,0.5526253,Hydrogen-air coordination control method of hydrogen fuel cell
+75419548,2020,JP,0.47459525,LIQUID COOLING DEVICE FOR POWER CORE WIRE WITH PIN TERMINAL
+75445824,2020,CN,0.44096786,Method for booking car rental through booking car rental mileage and car rental frequency
+75509907,2020,CN,0.49473548,Vertical lifting stereo garage with each parking plate provided with power and suitable for new energy vehicles and operation mode
+75546944,2020,CN,0.197483,Irradiation cross-linking super-flexible bending-resistant wear-resistant low-smoke halogen-free composition and application thereof
+75646524,2020,CN,0.27632266,Irradiation crosslinking flexible corrosion-resistant low-smoke halogen-free composition as well as preparation method and application thereof
+75646831,2020,CN,0.3340816,Logistics forklift suitable for working in rainy environment
+75693380,2020,CN,0.45059124,Omnidirectional latent traction type AGV
+76043922,2020,CN,0.54389054,Intelligent warehouse management control system based on AMR and AGV forklifts
+76372983,2020,KR,0.5463588,Hydrogen Flowrate Field Calibration System
+76864273,2020,CN,0.48159033,Arrangement structure of power supply unit in electric vehicle
+77127246,2020,KR,0.46260148,Multifunction smart street light
+77273228,2020,JP,0.49639562,ROUTE NAVIGATION DEVICE AND COMPUTER READABLE STORAGE MEDIUM
+77780116,2020,KR,0.5486497,DC Blockchain-based DC power trading system in public community
+78003062,2020,JP,0.5380955,METHOD AND APPARATUS FOR SUPPORTING TRAVEL OF ELECTRIC VEHICLE
+78408430,2020,DE,0.5479612,METHOD AND DEVICE FOR OPERATING A HYBRID VEHICLE
+78744822,2020,JP,0.54424655,Vehicle drive device
+78826380,2020,US,0.4230682,Estimating and controlling skin temperature using low temperature thermal conductivity charger
+79186241,2020,CN,0.465043,Integrated pressure reduction cylinder valve
+80117398,2020,KR,0.36549228,STEEL MATERIAL HAVING EXCELLENT HYDROGEN EMBRITTLEMENT RESISTANCE AND IMPACT TOUGHNESS AND METHOD FOR MANUFACTURING THEREOF
+80499984,2020,JP,0.54183626,SOLAR GENERATOR
+80867686,2020,CN,0.20215675,Heat-conducting halogen-free flame-retardant polyolefin composite material as well as preparation method and application thereof
+81193052,2020,CN,0.43995085,Liquid cooling plug connector of power supply core wire
+81194223,2020,CN,0.5268499,Needle type liquid cooling plug connector of power supply core wire
+81194308,2020,CN,0.4581523,Liquid cooling wiring piece of power supply core wire
+81379962,2020,KR,0.5171738,METHOD AND SYSTEM FOR CONTROLL VEHICLE
+81593443,2020,KR,0.3859978,FLAME RETARDANT COMPOSITION FOR HIGH HEAT RESISTANT CABLE AND COMPOSITES PREPARED THEREBY
+81943268,2020,US,0.4918205,Universal docking bracket
+82117826,2020,US,0.42585868,SYSTEM AND METHOD FOR DEPLOYING AND OPERATING A NUCLEAR REACTOR SYSTEM
+82129472,2020,CN,0.4006286,"Identity authentication method, device and system"
+74865406,2021,OTHER,0.5270252,Open-neutral electrical fault isolator
+74879022,2021,OTHER,0.46040392,Solar car port
+75689849,2021,OTHER,0.54983044,MOBILE ELECTRIC VEHICLE CHARGING STATION AND CARPORT
+75690803,2021,CN,0.24424767,Internal expansion type rapid gas tightness detection connector
+75701121,2021,CN,0.35653815,Multifunctional emergency parking apron suitable for expressway
+75762580,2021,CN,0.5472535,Electromagnetic emission module pose adjusting device and electric vehicle electromagnetic compatibility test bench
+75863222,2021,CN,0.5048567,Electromagnetic compatibility test bench for electric automobile
+75932292,2021,CN,0.40168464,Autonomous mobile robot convenient to fold and store
+75989214,2021,CN,0.5421502,AGV transportation system
+76227491,2021,CN,0.40756714,Laser navigation forklift type AGV vehicle-mounted system and method
+76228070,2021,CN,0.5341969,Communication handshake system and method
+76281012,2021,CN,0.37477294,Self-discharging folding turnover wooden ton box
+76340020,2021,CN,0.34399468,Adaptive fractional order PID load frequency control method based on two-dimensional cloud model
+76403060,2021,CN,0.51236314,AGV guiding system based on multi-module application and AGV trolley of application system
+76465792,2021,CN,0.44881904,Container car boxing workshop system
+76512711,2021,CN,0.5387701,Urban energy internet planning method adapting to electric energy substitution development strategy
+76515419,2021,CN,0.31534198,Multi-service two-factor authentication method and system suitable for V2G network
+76550739,2021,OTHER,0.4990005,Communication technique
+76617908,2021,CN,0.5326224,Magnetic part applied to new energy automobile
+76618757,2021,CN,0.5261122,Virtual power plant optimization scheduling method based on plug-in hybrid electric vehicle V2G technology
+76671025,2021,CN,0.45728266,Preparation method of negative electrode powder of fast-charging type lithium ion battery and application of negative electrode powder in lithium ion battery
+76677425,2021,CN,0.4801343,Constant-frequency double-degree-of-freedom real-time calculation single-stage single-phase rectifier control method
+76679252,2021,CN,0.5290815,Hydrogen fuel cell power system for forklift
+76722266,2021,CN,0.46920797,Multifunctional modularized intelligent lamp pole
+76810046,2021,CN,0.52996635,Preparation method of lithium ion battery electrolyte and secondary battery containing electrolyte
+76813631,2021,CN,0.4842825,Current source type high-frequency isolation matrix cascade converter and control method
+76976170,2021,CN,0.5326118,New energy electric vehicle driving intelligent cloud central control management platform based on artificial intelligence
+77088678,2021,CN,0.544285,Multi-gear rotating speed setting control system for electric grinder
+77137219,2021,CN,0.4654168,Extension socket circuit capable of automatically identifying and correcting zero line and live line and method
+77137755,2021,CN,0.47724673,Staged power recovery method for scattered area
+77183896,2021,CN,0.5525082,Method and system for optimizing vibration performance of printed circuit board and electronic equipment
+77184933,2021,CN,0.5283669,Method for realizing parking management by using intelligent parking space lock to judge license plate number
+77189340,2021,CN,0.4596903,Impact load prediction method considering improved spectral clustering and Bi-LSTM neural network
+77220925,2021,CN,0.49402434,Intelligent LED street lamp based on Internet of Things
+77231907,2021,CN,0.551008,New energy automobile parking space management system in smart park
+77235634,2021,CN,0.39742565,Mine rail transportation horizontal sump dredging structure and method
+77282062,2021,CN,0.4911126,Automatic welding workstation for new energy vehicle frame
+77413824,2021,CN,0.3220647,"Multi-target optimization method for multi-station fusion integrated energy system based on multiple uncertainty, storage medium and optimization system"
+77419756,2021,CN,0.31194025,Efficient blending modified polyether type TPU and application thereof
+77425660,2021,CN,0.45224294,High-accuracy smoke flame alarm and circuit
+77470958,2021,CN,0.5329014,A CPS-based energy integrated service junction station site selection method
+77712773,2021,CN,0.5231217,Flexible load adjustable capacity analysis method based on capacity credibility
+77814440,2021,CN,0.48233947,AGV positioning navigation system and method
+77996483,2021,CN,0.47174844,Welding positioning system based on three-axis robot
+78160998,2021,CN,0.49960452,Scenic spot shared electric vehicle management solution system
+78240717,2021,CN,0.5253959,Humidity-controllable substrate drying equipment
+78257671,2021,CN,0.5361004,Urban power grid cascading failure risk assessment method and system
+78387198,2021,CN,0.35893357,"Tar residue collecting, loading, transporting and unloading system and process"
+78419567,2021,CN,0.5038626,POWER DISTRIBUTION AND SALE COMPETITIVE SITUATION-BASED REGIONAL POWER DISTRIBUTION NETWORK GRIDDING LOAD INTERVAL PREDICTION METHOD
+78423324,2021,CN,0.42806178,Intelligent digestive tract pressure data acquisition system and method
+78481429,2021,CN,0.41695616,Machine-made sand production equipment and production process
+78489124,2021,CN,0.5335047,Automatic guided vehicle control and detection system
+78581348,2021,CN,0.53783345,Anti-deflection aluminum alloy cable for charging electric vehicle and preparation method of anti-deflection aluminum alloy cable
+78584326,2021,CN,0.5028692,Electric cylinder excavator robot
+78726322,2021,CN,0.54407436,All-electric axle energy-saving propelling system
+78733900,2021,CN,0.2854649,Improved method for multi-station fusion
+78740902,2021,CN,0.4074317,Rear apron board assembly and vehicle
+78919591,2021,CN,0.30195534,Low-temperature low-smoke halogen-free flame-retardant PC material composition and preparation method thereof
+78920571,2021,CN,0.40872794,Platform bridge type three-dimensional parking lot
+78921013,2021,CN,0.4509046,Multifunctional intelligent lamp pole and using method
+78974717,2021,CN,0.4418549,Plant photoelectric carbonization nanometer extraction machine
+78987281,2021,CN,0.40987074,Magnetic coupling structure based on ferrite core modular design
+78998735,2021,CN,0.21738783,Anti-aging halogen-free flame-retardant nylon composite material and preparation method thereof
+78998998,2021,CN,0.5188838,"Manufacturing workshop AGV dynamic scheduling method, system and device based on digital twinning and storage medium"
+79028710,2021,CN,0.43855992,Multifunctional intelligent lamp post based on 5G and use method thereof
+79278528,2021,CN,0.32232526,Affine robust model optimization scheduling method in multi-station fusion scene
+79463430,2021,CN,0.4774581,One-way discharging multifunctional ultrasonic punching machine
+79463436,2021,CN,0.48373753,Ultrasonic punching machine
+79923949,2021,CN,0.5131486,"Low-temperature cooling system and method for PHEV engine, and automobile"
+80001949,2021,OTHER,0.2573054,A bollard and a camera mount
+80037495,2021,CN,0.54004717,V2G scheduling two-stage stochastic programming method for maximizing operator income
+80234628,2021,CN,0.4249508,Stainless steel aluminum copper composite light dual-purpose pot with intelligent handle and preparation method
+80277921,2021,CN,0.5362248,Intelligent reusable take-out packaging box
+80302982,2021,CN,0.32659194,Material adhesion preventing feeding system for potassium calcium magnesium sulfate bagging
+80367833,2021,CN,0.3468154,Spliced tea set with heater
+80483802,2021,CN,0.15016574,Polypropylene resin composition as well as preparation method and application thereof
+80493139,2021,KR,0.5339878,Fire detection and alarm devices for switchgear
+80735407,2021,EP,0.5401505,BI-DIRECTIONAL POWER CONVERTER
+80742819,2021,CN,0.45447564,Application of electrical characteristics and harmonic source characteristics of nonlinear load
+80743292,2021,CN,0.45462996,Method for calculating openable capacity of power distribution network based on equipment coincidence rate
+80869295,2021,CN,0.53293926,Charging and discharging facility firewall type fire alarm and fire extinguishing system based on sensor
+81019372,2021,CN,0.50258684,Smart city multifunctional bearing device with self-adaptive adjusting mechanism
+81364463,2021,CN,0.51771796,Three-dimensional parking equipment suitable for electric vehicle parking
+81585577,2021,US,0.46167633,SYSTEMS AND METHODS FOR DETERMINING A POSITION OF AN INDIVIDUAL RELATIVE TO AN ELECTRIC VEHICLE CHARGING STATION USING CAMERAS
+82166940,2021,CN,0.54303455,Electric vehicle lithium battery residual life prediction method based on XGBoost-LSTM optimization model
+82420041,2021,KR,0.38586247,Shoes insole with forced air-circulation function
+82460037,2021,CN,0.45512855,Three-phase LLC resonant converter with ultra-wide voltage regulation range
+82786491,2021,KR,0.54902875,APPARATUS AND METHOD FOR EXHAUST GAS PURIFYING OF HYBRID ELECTRIC VEHICLE
+82826396,2021,KR,0.46155274,WIRELESS POWER TRANSMITTING APPARATUS FOR USING MOIRE LENS
+83362912,2021,US,0.50820446,GRAYSON RANGE EXTENDER (GRE) 2.0: Fluid Dynamic Kinetic Energy-based Frictionless Generator Type Range Extender and Recharger for Electric Vehicles and the Production of Electricity
+83693319,2021,US,0.43594605,PREDICTING CONTENT VIEWS FOR LOCATIONS AT WHICH NO ELECTRONIC CONTENT DISPLAY IS CURRENTLY INSTALLED
+83696664,2021,CN,0.3865298,Graphite-nitrogen doped carbon composite negative electrode material and preparation method thereof
+84324820,2021,US,0.5518273,"CONTROLLER, APPARATUS AND METHOD FOR DIRECT CONTROL OF DUAL ACTIVE BRIDGE CONVERTER"
+84542999,2021,US,0.43311542,Radial engine-generator with overhead camshaft
+84689894,2021,CN,0.39306206,BRAKE-BY-WIRE SYSTEM AND CONTROL METHOD
+84888847,2021,OTHER,0.50229156,"PROCESSING HUB FOR AN ENERGY CAPTURE AND UTILISATION SYSTEM, SYSTEM, AND APPARATUS THEREFOR"
+85152995,2021,OTHER,0.4179234,BIOLOGICAL DATA SENSOR
+85155007,2021,CN,0.41979253,"Hydraulic device, braking system and vehicle"
+85155010,2021,CN,0.40932044,"BRAKING SYSTEM, HYDRAULIC DEVICE AND VEHICLE"
+85756123,2021,CN,0.4575708,Hierarchical V2G scheduling optimization method considering vehicle grid-connected service duration difference
+85783052,2021,KR,0.553592,FIRE DETECTION AND EARLY RESPONSE SYSTEM USING RECHARGEABLE MOBILE ROBOT
+86331443,2021,JP,0.5420778,"PARKING LOT MANAGEMENT DEVICE, PARKING LOT MANAGEMENT METHOD, AND PARKING LOT CONTROL DEVICE USING THE SAME"
+86334268,2021,CN,0.51287585,Solar electric car
+86540206,2021,EP,0.5241905,ANTENNA AND ELECTRONIC DEVICE INCLUDING SAME
+86761393,2021,KR,0.5516945,APPARATUS ATTACHABLE TO A TELEGRAPH POLE FOR DISPLAYING INFORMATION
+88732109,2021,OTHER,0.43546164,Solar car port
+80450041,2022,CN,0.45053786,V2G network cross-domain transaction security method based on block chain
+80747492,2022,CN,0.5519601,"Automatic parking method and system, vehicle and storage medium"
+80747607,2022,CN,0.47654867,"Nickel-cobalt-manganese ternary precursor, positive electrode material and preparation method"
+81030807,2022,CN,0.4779397,Community Internet of Things system
+81200385,2022,CN,0.5453504,New energy vehicle driving road thermal value calculation system and method
+81262743,2022,CN,0.3564157,Brake drum production process
+81417176,2022,CN,0.4645934,Heat-resistant and scratch-resistant TPE (thermoplastic elastomer) composite material for electric vehicle charging pile and preparation method of TPE composite material
+81511958,2022,CN,0.44616917,Weak illumination compensation new energy license plate recognition system based on LabVIEW
+81512512,2022,CN,0.5050125,Virtual power plant operation optimization method and system considering demand response and electric vehicle
+81625925,2022,CN,0.5051672,New energy automobile silicon steel ultrathin material high-speed punch forming device and method
+82072291,2022,CN,0.38333446,Intelligent spinning system with full-automatic yarn feeding and tube replacing functions
+82276184,2022,CN,0.43614364,New energy automobile market maturity prediction method based on Bayesian regression algorithm
+82278382,2022,CN,0.534025,Multi-source data fusion-based intelligent terminal and method for power internet of things
+82309503,2022,OTHER,0.36831948,ARTIFICIALLY INTELLIGENT RENEWABLE ENERGY PLANNING USING GEOGRAPHIC INFORMATION SYSTEM (GIS) DATA
+82385453,2022,OTHER,0.2889064,EMI filter circuit for EV/HEV battery charger
+82407980,2022,CN,0.54505503,Method for evaluating maximum power supply load of unstable power generation urban agglomeration power grid
+82425380,2022,CN,0.24275607,Halogen-free flame-retardant water-mist-resistant polyurethane elastomer cable material and preparation method thereof
+82505387,2022,CN,0.50722426,Bulk cargo integrated electric vehicle path optimization method based on high-dimensional network
+82512949,2022,CN,0.19442983,"Iron-silicon alloy composition, iron-silicon magnetic powder core and preparation method and application of iron-silicon magnetic powder core"
+82520553,2022,CN,0.43227863,Combined intelligent street lamp
+82522112,2022,CN,0.36765876,Method for reducing alloy consumption in converter rear steel ladle
+82628430,2022,CN,0.41840896,Hybrid vehicle path optimization method and system based on genetic and whale hybrid algorithm
+82633969,2022,CN,0.41710037,Enterprise-level comprehensive operation management system based on micro-service architecture
+82637508,2022,CN,0.4106142,Stereoscopic secondary parking garage assembly
+82641870,2022,CN,0.5242188,Multi-region logistics fleet distribution management method for improving renewable energy consumption
+82719383,2022,CN,0.38903323,Winter cold-proof multifunctional rechargeable ear warming device
+82725047,2022,CN,0.44526613,AGV teaching demonstration system based on Raspberry Pi
+82815222,2022,CN,0.49129105,PHEV vehicle and fuel vehicle side wall common mode development mold tool structure
+82955334,2022,CN,0.48041385,AGV (Automatic Guided Vehicle) conveying scheduling system of forklift central control general assembly line and scheduling method of AGV conveying scheduling system
+83158510,2022,CN,0.53912765,Island micro-grid load frequency control method and system based on deep Q learning
+83159139,2022,CN,0.4969182,Construction method of urban traffic flow spatial distribution model
+83198159,2022,CN,0.3833624,Dye-sensitive solar cell based on composite structure photo-anode and manufacturing method and application of dye-sensitive solar cell
+83200989,2022,CN,0.5099016,Micro-grid frequency control method based on robust H-infinity control
+83288747,2022,CN,0.481647,Electric vehicle travel simulation method based on time-space characteristics
+83290294,2022,CN,0.4530776,Heavy feeding bin for carrying trays
+83333274,2022,CN,0.4251696,Hydrogen supply system for forklift
+83336370,2022,CN,0.52553093,Gear pump for glue injection of new energy battery module
+83494401,2022,CN,0.524013,Terminal assembly waterproof ring assembly process
+83494828,2022,CN,0.5507176,Bus departure timetable optimization method considering transfer of multiple bus lines in charging station
+83612599,2022,CN,0.53192943,Method for evaluating virtual life and actual life of battery of battery swap station
+83667493,2022,CN,0.4374075,Method and system for micro-grid planning of expressway service areas considering energy source self-consistency rate
+83819894,2022,CN,0.5406092,Electric-heat-water multi-energy coupling optimization scheduling method in virtual power plant
+83831047,2022,CN,0.5505763,Zone area comprehensive energy management system based on novel intelligent fusion terminal
+83930666,2022,CN,0.46254316,Lithium battery life prediction method based on improved multilayer residual neural network
+84119810,2022,CN,0.4226014,Dual-mode AGV medical transportation robot based on ROS
+84124191,2022,CN,0.5015074,"Integrated wallboard manufacturing system, manufacturing method and integrated wallboard"
+84126551,2022,CN,0.5215744,Method and device for predicting carbon emission of electric vehicle in full life cycle
+84196835,2022,CN,0.49617875,Multi-sensor data acquisition and fusion system based on NB-iot technology
+84201913,2022,CN,0.34970272,Sand core automatic transfer process line based on AGV forklift and control method of sand core automatic transfer process line
+84242684,2022,CN,0.52818924,HYSDEL-based bidirectional ICPT system hybrid logic dynamic modeling method
+84370114,2022,EP,0.25754732,Halogen-free flame retardant acrylic polymers
+84509956,2022,CN,0.5159391,Computer data security monitoring system and method based on block chain and big data
+84585528,2022,CN,0.5093744,Integrated energy system station site selection method considering maximum flow and information physical coupling
+84586952,2022,CN,0.37630463,KNN improved algorithm and device based on neighbor table
+84726800,2022,CN,0.5371809,Source load dynamic scheduling system and method based on energy routing network
+84857234,2022,CN,0.4220044,Hoisting chuck and hoisting assembly for feeding of single crystal furnace
+84905355,2022,CN,0.48513278,Combined type neck-hanging fan
+85037002,2022,OTHER,0.5437063,SLIDING FASTENER FOR BUS BARS OF A BATTERY SYSTEM OF AN ELECTRIC VEHICLE AND VEHICLE COMPRISING SUCH A FASTENER
+85050088,2022,CN,0.5264983,High-efficiency control device and method for resonant converter with damping circuit
+85060287,2022,CN,0.38498816,Glass cover built-in new energy microgrid teaching aid for primary and secondary school students
+85061794,2022,CN,0.53688085,Electric vehicle cluster optimization scheduling method based on human-assisted deep reinforcement learning
+85067467,2022,CN,0.53400755,V2G distribution robust optimization method considering multiple uncertainties of power grid
+85121066,2022,CN,0.52668184,Expressway battery swap station optimal configuration method considering carbon emission
+85199412,2022,DE,0.5077733,Opening and Closing Device for a Motor Vehicle
+85232363,2022,CN,0.5214294,Reachability calculation method considering time-varying power consumption
+85233270,2022,CN,0.41761756,Spectrum matching analysis method for building multi-element load correlation response
+85351655,2022,CN,0.53902555,Intelligent driving plan compiling method and system applied to public transport
+85392343,2022,CN,0.5301331,AGV trolley for anode plate transportation
+85426696,2022,CN,0.5011975,Wireless microphone
+85523991,2022,CN,0.30876148,"Lightweight fog-assisted V2G network anonymous identity authentication system, method and device"
+85529447,2022,CN,0.4070589,SiC power device-based Vienna rectifier topological structure design method
+85544170,2022,CN,0.5436394,Full-automatic material roll feeding system and method
+85662169,2022,CN,0.35043722,V2G network architecture for realizing certificateless privacy protection
+85969217,2022,CN,0.500725,Workshop intelligent warehouse logistics system
+85989707,2022,CN,0.4953078,Virtual power plant economic dispatching method considering motivation demand response under time-of-use electricity price
+86052994,2022,DE,0.46815056,WINDING UNIT FOR A CABLE
+86186182,2022,CN,0.5228174,Cardiac pacemaker anti-wireless interference simulation device and method
+86255021,2022,CN,0.46527427,Series arc fault detection method based on current time domain and frequency domain characteristics
+86372653,2022,CN,0.5183797,Air inlet pipe of intercooling system of new energy automobile
+86442927,2022,CN,0.39430547,Impact-resistant PVC cable material and preparation method thereof
+86475912,2022,CN,0.5265594,Safe hydrogen filling equipment for new energy automobile
+86481871,2022,CN,0.5534901,New energy microgrid multi-level vehicle network collaborative optimization method considering user enthusiasm
+86732142,2022,US,0.399051,Cylindrical stamping power terminal
+86769793,2022,US,0.54813766,POWER INTERFACE TO AN INVERTER SUBSYSTEM
+86886473,2022,CN,0.5483246,Anti-interference one-line communication receiving method and system based on Schmitt trigger
+87202427,2022,OTHER,0.51892316,LIQUID-COOLING DEVICE FOR POWER SUPPLY CORE WIRES WITH PLUG TERMINALS
+87305911,2022,WO,0.4287202,"PCB SHIELDING COVER, ON-BOARD CHARGER AND ELECTRIC VEHICLE"
+87320770,2022,CN,0.44902804,Cutting workstation and plate production line
+87427751,2022,KR,0.5321516,Fire extinguishing tank forming tube for electric vehicle fire suppression
+87680599,2022,CN,0.5414499,Safe and credible automobile energy supplement non-inductive payment technology
+88143779,2022,JP,0.40196818,TRANSPORTATION PLANNING SYSTEM
+88206795,2022,OTHER,0.5296791,PROTECTIVE COVER FOR ELECTRIC VEHICLE
+88414316,2022,DE,0.4254111,"Verfahren zum Bereitstellen einer Navigationsinformation zu einer Position einer Ladestation mit einem fahrzeuginternen Informationssystem eines Fahrzeugs, computerlesbares Medium, System, und Fahrzeug"
+88418653,2022,JP,0.4974345,MANAGEMENT SYSTEM AND MANAGEMENT PROGRAM
+88451701,2022,CN,0.46132943,Current control type flexible transformer with low winding turn ratio and high voltage transformation ratio and LLC resonant converter
+88453873,2022,CN,0.52710813,Forward moving type AGV (Automatic Guided Vehicle) stacker
+89076788,2022,KR,0.546267,DRAIN SYSTEM AND METHOD OF RESIDUAL WATER OF FUEL CELL VEHICLE
+89078115,2022,JP,0.5203142,VEHICLE
+89209322,2022,CN,0.5056181,Vehicle occupancy timeout configuration system for commercial parking lot
+89274289,2022,CN,0.49009985,"Stereo garage, vehicle carrying device and method, control device and storage medium"
+89385502,2022,KR,0.52122986,ENERGY EQUIPMENT MANAGEMENT APPARATUS FOR SMART CITY
+89999960,2022,US,0.43305892,Intelligent graph analysis for network management
+90100052,2022,WO,0.51746523,ELECTRIC-CYLINDER EXCAVATOR ROBOT
+90355117,2022,DE,0.50049496,Multi-part inverter for electric machine having plurality of winding systems
+91084944,2022,KR,0.54343,POWER SEMICONDUCTOR HEAT SINK FOR FAST CHARGING POWER SUPPLY
+91393685,2022,CN,0.47160986,PTC (Positive Temperature Coefficient) heating control method for frequency staggering and interleaving control
+91433475,2022,US,0.5076097,BLOCKCHAIN TRANSACTIVE ENERGY MANAGEMENT SYSTEM
+91485526,2022,OTHER,0.5464832,MECHANICAL AND ELECTRICAL ENERGY PRODUCTION SYSTEM WITH SELF-GENERATED ARTIFICIAL WIND
+91588324,2022,JP,0.5343122,"PARKING/CHARGING MANAGEMENT SYSTEM, VEHICLE INTEGRATED MANAGEMENT SYSTEM, AND PARKING/CHARGING MANAGEMENT METHOD"
+91606564,2022,CN,0.24046761,Resin composition and application thereof
+91715830,2022,JP,0.42632994,INFORMATION ANALYSIS APPARATUS AND INFORMATION ANALYSIS METHOD
+86072089,2023,CN,0.45634887,Dynamic elastic power supply recovery method and system for urban power system under typhoon disaster
+86129041,2023,CN,0.52608836,Asymmetric coupling type multi-frequency wireless power transmission wide-range voltage-sharing control method
+86169706,2023,CN,0.55211276,Heat-conducting insulating EV cable material as well as preparation method and application thereof
+86200817,2023,CN,0.4884291,Road isolation pier wind energy recovery power generation system and application thereof
+86298985,2023,CN,0.5393332,Building low-carbon scheduling method
+86316512,2023,OTHER,0.43970612,Elongate cable conduit
+86354622,2023,CN,0.53443277,Information recommendation method and system based on big data
+86359618,2023,CN,0.51269066,"Hybrid dual-active bridge DC-DC converter with blocking capacitor, control method and system"
+86359981,2023,CN,0.55121434,Method and device for early warning flow abnormity of cooling pipeline of fuel cell electric vehicle
+86360147,2023,CN,0.25477672,Bone soup production process
+86361639,2023,CN,0.53571165,EV aggregation capacity participation standby market reliability evaluation method
+86680828,2023,CN,0.51644194,Village-level town micro-grid zero-carbon system
+86835342,2023,CN,0.49528098,Comprehensive energy demand response optimization method under stepped carbon transaction mechanism
+86888310,2023,CN,0.5332319,Route information processing method and device and computer equipment
+86936361,2023,CN,0.53765285,"Navigation path determination method and device, vehicle terminal and storage medium"
+87057549,2023,CN,0.43450403,Efficient moment point type bipolar plate for forklift fuel cell
+87120946,2023,CN,0.53371626,High-conductivity steel for new energy automobile charging pile lead and production method
+87128592,2023,CN,0.5455978,Engine transfer AGV
+87134781,2023,CN,0.46423453,Dynamic equilibrium modeling simulation method for electric power traffic coupling network
+87291628,2023,OTHER,0.54926836,A rechargeable battery pack
+87317526,2023,CN,0.5194017,Parking space occupation detection method and device
+87363497,2023,CN,0.29026866,Mud cake conveying matching system
+87390366,2023,CN,0.23919356,Anti-cracking flame-retardant TPE (thermoplastic elastomer) sheath material and preparation method thereof
+87446074,2023,CN,0.41585878,Highway integrated energy microgrid planning method and system based on traffic flow prediction
+87473958,2023,EP,0.42607075,CONFIGURATION SYSTEM FOR GREEN ENERGY AGRICULTURAL PARK
+87488375,2023,CN,0.5410673,Cooling device for injection molded part of electric vehicle
+87496713,2023,CN,0.5177393,Adjustable feeding equipment capable of preventing side leakage
+87565799,2023,KR,0.53585243,COVER FOR EV CHARGER CONNECTOR WITH OPEN BOTTOM FOR EASY MATING WITH EV CHARGER CONNECTOR
+87682650,2023,CN,0.52373755,Tunnel high-temperature gushing water plugging new energy grouting vehicle with automatic batching function
+87825056,2023,CN,0.43603802,Intelligent express sorting system based on AGV and iBeacon technology
+88112636,2023,CN,0.40097588,Silicon wafer receiving device and silicon wafer sorting system
+88126083,2023,CN,0.5491597,Parking lot guiding method and system with identification function
+88142360,2023,CN,0.5321934,Vehicle helmet steering and braking intelligent linkage system based on vehicle helmet integrated electric vehicle
+88142832,2023,CN,0.49333078,Virtual power plant optimization scheduling method based on V2G technology and related products
+88161328,2023,CN,0.5505833,High-heat-conductivity EV cable material containing core-shell spherical heat-conducting filler and preparation method of high-heat-conductivity EV cable material
+88232847,2023,CN,0.5200825,Three-level hybrid isolation DC-DC converter
+88253837,2023,CN,0.54508257,Health state assessment method suitable for lithium battery for V2G electric vehicle
+88255309,2023,CN,0.44920644,Sandstone transportation-free sewage treatment system
+88266138,2023,CN,0.5262555,Medical distribution AGV control system based on ROS
+88293541,2023,KR,0.34302253,Composite panel for fireproof bulkhead and manufacturing method thereof
+88388051,2023,CN,0.47554147,Intelligent sorting system based on warehouse saturation and transportation link load balance
+88459452,2023,CN,0.49034885,Expressway multi-service-area energy operation optimization method considering traffic flexibility
+88481512,2023,CN,0.5510858,Electric vehicle dynamic carbon emission calculation method considering production and service life
+88599044,2023,OTHER,0.5376235,CABLE ORGANISER
+88628415,2023,CN,0.5053915,ROS-based intelligent carrying AGV path planning method and control system
+88628757,2023,CN,0.48784518,Multi-AGV conflict avoidance method based on residual electric quantity
+88628768,2023,CN,0.55027676,Power battery safety evaluation method and system based on multistage fuzzy comprehensive evaluation
+88632986,2023,CN,0.5199348,Tail exhaust control method and tail exhaust device of fuel cell power automobile and automobile
+88702533,2023,CN,0.5109834,Conveying device for thermal insulation decorative plates
+88779937,2023,CN,0.3108901,Anti-dazzle glass acid etching production line
+88851760,2023,CN,0.3381214,"Preparation method of high-strength, high-conductivity and high-toughness superfine aluminum-magnesium-silicon alloy wire"
+88860965,2023,CN,0.44231844,Differentiated building cluster and microgrid collaborative optimization scheduling method and device
+88933197,2023,CN,0.50472564,"User portrait obtaining method and device, computer equipment and storage medium"
+88942010,2023,CN,0.51095676,Digital park building carbon emission optimization design method
+88944241,2023,CN,0.55306697,Multi-agent game method in traffic electrification network
+89215393,2023,CN,0.39077568,Mutual assistance type circulating ecological town system
+89246126,2023,CN,0.21882232,High-fluidity special-shaped glass fiber reinforced PBT/PC (polybutylene terephthalate/polycarbonate) material as well as preparation method and application thereof
+89246194,2023,CN,0.44910043,System and method for expanding and integrating loading and unloading ports based on NTB (Network Temporary Bridge) equipment
+89249528,2023,CN,0.47324663,One-way relay adhesion detection circuit
+89254631,2023,CN,0.5422634,Incremental piecewise linearization-based energy internet electric vehicle uncertain scheduling method
+89255114,2023,CN,0.51229846,Sealing structure of redox flow battery stack
+89259970,2023,CN,0.49431777,One-way relay adhesion detection circuit
+89287773,2023,CN,0.49844626,"Ripple component analysis method, system and equipment based on signal decomposition and medium"
+89293602,2023,CN,0.39673734,Automatic processing system for hydraulic inclined cylinder barrel of forklift and processing method thereof
+89296959,2023,CN,0.4422497,V2G aggregator participation peak regulation demand response intraday optimization scheduling system considering EV strong randomness
+89308748,2023,OTHER,0.553875,ELECTRICAL CONTACT FOR FORMING ELECTRICAL CONNECTION WITH ELECTRICAL CONDUCTOR
+89361100,2023,CN,0.48084936,Electric energy metering method and system for high-frequency port of wireless electric energy transmission system
+89436897,2023,CN,0.48103303,Conveying equipment at front end of warehouse
+89492938,2023,CN,0.5453055,New energy vehicle state extraction method and system based on big data
+89496223,2023,CN,0.404582,Method for achieving safety protection of feeding port and discharging port by detecting forklift based on safety scanner
+89527309,2023,CN,0.4926638,"Target road determination method and device, equipment and storage medium"
+89531413,2023,CN,0.50558037,Scheduling-oriented load side generalized load flexibility prediction method
+89547346,2023,CN,0.53594697,Method for estimating voltage-power sensitivity of power distribution network containing high-proportion distributed power supply based on synchronous phasor measurement
+89592290,2023,CN,0.44056213,Comprehensive energy configuration method and system for expressway zero-carbon service area and storage medium
+89629077,2023,CN,0.48637915,BP-based accurate quantification method for excitation-response characteristics of electric bus
+89681108,2023,CN,0.53610677,Urban area attribute identification method and system and electronic equipment
+89752826,2023,CN,0.37125522,222-nanometer ultraviolet constant-temperature blood transfusion and infusion instrument
+89791601,2023,CN,0.48060757,Power-traffic network optimal scheduling method based on deep learning decoupling
+89863433,2023,CN,0.48649028,Multi-station fusion system day-ahead optimization method and system considering dynamic time-of-use electricity price
+89872980,2023,KR,0.50233644,The watertight device for shutter
+89911698,2023,CN,0.48728254,Working method of workshop automatic cleaning service AGV
+89915073,2023,CN,0.47097743,Community low-carbon potential calculation method and system
+89945114,2023,CN,0.52062464,Optical storage charging station double-layer optimization scheduling method based on improved NSGA2 algorithm
+89951551,2023,CN,0.43394843,Double-scissor-fork type jacking AGV (Automatic Guided Vehicle)
+90047503,2023,CN,0.54645514,Power distribution network multi-energy carbon emission reduction reliability index prediction method and device based on carbon price
+90086024,2023,CN,0.43128842,AGV infrared alignment device and method based on fuzzy control
+90136657,2023,CN,0.5210111,New energy station site selection method and device and server
+90147881,2023,CN,0.46719605,Smart energy station carbon neutralization optimization scheduling method based on multi-parameter wide-area measurement data
+90252180,2023,CN,0.47699738,Composite thermal battery shell containing thermal barrier coating and preparation method of composite thermal battery shell
+90253811,2023,CN,0.51439625,Method and device for evaluating life cycle of electric vehicle product based on carbon authentication
+90254378,2023,CN,0.4372932,Lean manufacturing production management system and management method based on single work station piece counting system
+90255474,2023,CN,0.48155308,Virtual power plant optimization operation method based on master-slave game in rural scene
+90258906,2023,CN,0.5297374,Method and system for estimating navigation travel energy consumption of electric vehicle and electric vehicle
+90277398,2023,CN,0.51104456,New energy automobile low-noise micro internal resistance measuring gun
+90382382,2023,CN,0.51875615,Verifiable cross-chain reputation calculation method and system and evaluation and charging method
+90388723,2023,CN,0.43895662,EVCS site selection planning method based on improved satin blue garden-dingbird algorithm
+90401191,2023,CN,0.5505515,"V2G leveling cost evaluation method, system, device and medium"
+90472771,2023,KR,0.4680704,Fire detection server detecting electric car fire and a control system having the same
+90516607,2023,CN,0.4541685,"AGV (Automatic Guided Vehicle) joint scheduling method, device, equipment and medium"
+90517916,2023,CN,0.48217133,MOBILE ROBOT HAVING ACTIVE OBSTACLE AVOIDANCE CAPABILITY
+90527831,2023,CN,0.54878384,Regional electric vehicle optimal scheduling method based on time-of-use electricity price
+90541232,2023,CN,0.54738724,Optical storage micro-grid optimization scheduling method considering electric vehicle response
+90587594,2023,CN,0.434214,Underground parking lot positioning navigation and alarm method based on AI and BIM
+90736419,2023,OTHER,0.42607075,CONFIGURATION SYSTEM FOR GREEN ENERGY AGRICULTURAL PARK
+90829184,2023,US,0.49411428,ANOMALY DETERMINATIONS USING DECOY DEVICES AND MACHINE LEARNING MODELS
+90844298,2023,KR,0.5428036,CCTV CHARGER USAGE INFORMATION GUIDE SYSTEM USING CCTV
+90850244,2023,CN,0.35386282,Electrolyte-resistant polypropylene composite material and preparation method thereof
+90852339,2023,CN,0.5447855,Virtual power plant scheduling and operation method considering new energy electric vehicle and photovoltaic power generation
+90860217,2023,CN,0.50320005,Virtual power plant regulation potential evaluation method and system considering steel load
+90924123,2023,OTHER,0.3914256,AUTOMATED SNAPSHOT TESTING PLATFORM
+91052819,2023,CN,0.47723436,MCR-BWPT system hybrid logic dynamic modeling method based on HYSDEL
+91466433,2023,KR,0.5507914,SELF-POWER GENERATION SYSTEM USING ETHANOL OR GREEN AMMONIA AS FUEL
+91965830,2023,US,0.4174419,Compact high-power DC-to-DC converters with out-of-phase converter units and multiple cooling types
+92076998,2023,OTHER,0.47333056,A configuration system for a green energy agricultural park
+92300980,2023,US,0.48307863,SYSTEM AND METHOD FOR FIRMWARE OR SOFTWARE UPDATES INCLUDING COST-BENEFIT ANALYSIS
+92379501,2023,KR,0.47588015,INDEPENDENT MICROGRID SYSTEM WITH OPERATING FUNCTION OF PROTECTION DEVICES FOR EACH SCENARIO
+92394932,2023,KR,0.5463033,IoT INTERNET OF THINGS AUTOMATIC FIRE EXTINGUISHER ATTACHED TO ELECTRICAL EQUIPMENT
+92594219,2023,JP,0.5195238,"INFORMATION PROCESSING DEVICE, INFORMATION PROCESSING METHOD, INFORMATION PROCESSING PROGRAM, AND INFORMATION PROCESSING SYSTEM"
+92636211,2023,US,0.5218774,STRAIN RELIEF WITH RETRACTOR ATTACHED TO CABLE
+92842414,2023,WO,0.37844145,WIRELESS POWER TRANSFER SYSTEM UTILIZING FREQUENCY MULTIPLIER INVERTER
+92844105,2023,OTHER,0.54863656,AERO - DYNAMO BLOCK SYSTEM (ADBS)
+92904177,2023,JP,0.49310166,"INFORMATION DISPLAY DEVICE, INFORMATION DISPLAY METHOD, AND RECORDING MEDIUM"
+92970594,2023,OTHER,0.37807488,Fuel tank openings and vehicle charging socket openings
+93061260,2023,JP,0.52766514,"CONNECTION STATUS MANAGEMENT SYSTEM, MANAGEMENT SERVER, READING DEVICE, COMPUTER PROGRAM, AND MANAGEMENT METHOD"
+93382129,2023,US,0.5356844,Method and system for vehicle-to-building thermal control system
+93590475,2023,WO,0.3524317,DISTRIBUTED ZERO-CARBON HYDROGEN NETWORK
+93715848,2023,CN,0.41645572,Green-energy agricultural park configuration system
+93795349,2023,CN,0.48591164,"RESERVATION MANAGEMENT METHOD, RESERVATION MANAGEMENT DEVICE, AND RECORDING MEDIUM"
+94260651,2023,US,0.50589424,PORTABLE SHELTER SYSTEMS AND METHODS
+94281078,2023,EP,0.49896172,SYSTEM AND METHOD FOR EFFICIENT UTILIZATION OF AMENITIES
+94371975,2023,US,0.41679245,Configuration System for Green Energy Agricultural Park
+94483472,2023,OTHER,0.42607075,CONFIGURATION SYSTEM FOR GREEN ENERGY AGRICULTURAL PARK
+94612299,2023,KR,0.5349079,Ground leveling device that improves the contact efficiency of the pantograph and contact bar
+94620495,2023,CN,0.5296347,Vehicle-mounted telescopic combined solar power generation device
+94769108,2023,OTHER,0.53857267,Controlling method for battery modules
+94773587,2023,US,0.4242105,RESILIENT ON-SITE MICROGRID SYSTEM
+94975934,2023,US,0.52868676,Dual piston based gensets for vehicle electrification
+95201286,2023,KR,0.5050707,제4아리아
+95213590,2023,JP,0.42766246,SYSTEM
+95252434,2023,KR,0.5333299,NEGATIVE ACTIVE MATERIAL FOR SECONDARY BATTERY NEGATIVE ELECTRODE FOR SECONDARY BATTERY AND MANUFACTURING METHOD OF NEGATIVE ELECTRODE FOR SECONDARY BATTERY
+95271154,2023,CN,0.44236028,OPTIMIZED DISPATCHING METHOD FOR VIRTUAL POWER PLANT
+95450727,2023,JP,0.42190123,CONNECTOR HOUSING DEVICE
+95478189,2023,KR,0.47142732,AVDS AVDS AVDS AVDS A METHOD OF CONTROLLING AVDSAUTOMATED VALET DRIVING SYSTEM MISSION PERFORMANCE OF A VEHICLE BY A SERVER OF A GLOBAL AVDS AND AN APPARATUS OF CONTROLLING AVDSAUTOMATED VALET DRIVING SYSTEM MISSION PERFORMANCE OF A VEHICLE BY A SERVER OF A GLOBAL AVDS
+95481627,2023,KR,0.4829617,Navigation updating method and system
+95672380,2023,CN,0.49069178,Variable speed reference-dead zone slow start method of NPC rectifier and terminal equipment
+95859367,2023,US,0.55221164,HIGH-VOLTAGE CONNECTOR HAVING A PRE-CHARGE RESISTOR
+95935324,2023,KR,0.5475141,LLC LLC Converter based on Topology Morphing using Diode Clamping Overcurrent Protection Circuit and Charger for Electric Vehicles
+95957758,2023,CN,0.43815568,Liquid cooling medium and application thereof
+96011648,2023,KR,0.5106629,Learning Model based Renewable Power Generation Location Determination System and Method
+96015789,2023,KR,0.48514482,ISO 15118 METHOD FOR IMPLEMENTING CUSTOMIZED SERVICES IN COMPLIANCE WITH ISO 15118
+96175103,2023,US,0.5204843,FACILITY LAYOUT
+96224365,2023,KR,0.4447669,A soundproof wall using double-sided solar panels that includes an automatic cleaning function for solar panels contaminated with road contaminants
+96228414,2023,KR,0.4544449,LLC Reconfigurable LLC Resonant Converter for bidirectional EV Chargers
+96390783,2023,KR,0.39394397,System for Operating Autonomous Mobile Robot Through Scheduling Optimization Based on Deep Learning
+98006232,2023,OTHER,0.20556737,NATÜREL İÇERİKLİ YÜKSEK PERFORMANSLI KIZARTMA YAĞI
+100314032,2023,US,0.44281632,Planetary Surface Rover And EV Wheel Drive
+90685720,2024,CN,0.5530516,Collaborative optimization scheduling method for electric buses based on column generation heuristic algorithm
+90689227,2024,CN,0.4562446,Vault monitoring management system
+90720421,2024,WO,0.5349026,METHOD AND SYSTEM FOR VEHICLE PRESENCE DETECTION
+90851454,2024,CN,0.4673406,Task allocation method and system for feeding and discharging composite robot and readable storage medium
+90891196,2024,CN,0.39813194,Heavy-load suspension arm capable of rolling and translating on upright steel rail and inverted steel rail based on steel wheel set
+90896990,2024,CN,0.5124247,POI information-based electric vehicle resident area generation method and system
+90953882,2024,CN,0.4379049,Multi-rod-in-one illuminating lamp
+90988991,2024,CN,0.47556427,Distribution network line fusion sensing method based on electronic sensor and intelligent gateway
+91048346,2024,CN,0.39015168,Vulnerability assessment method for urban power-traffic multi-layer coupling network model
+91101605,2024,CN,0.47609752,Asymmetric loose coupling structure for dynamic wireless power transmission
+91159500,2024,CN,0.5059979,Accelerated calculation method for solving traffic network equilibrium state considering high electric vehicle permeability
+91228743,2024,CN,0.49112135,Airport hybrid deicing fleet cooperative scheduling method
+91455656,2024,CN,0.5176505,Distribution area openable capacity improving method and device considering multi-energy aggregation flexibility boundary uncertainty
+91558162,2024,CN,0.45007575,Building user aggregation coordinated operation method and system based on panorama theory
+91636407,2024,CN,0.5541601,Power-traffic dynamic collaborative optimization scheduling method considering user bounded rationality
+91644969,2024,CN,0.54725724,Highway novel traffic energy facility planning method
+91688437,2024,CN,0.4303993,High-conductivity high-heat-dissipation copper-cobalt-nickel-silicon alloy strip foil and preparation method thereof
+91732735,2024,CN,0.45711467,Digital economic analysis method and device based on micro-isolation technology
+91759116,2024,OTHER,0.27265316,A universal foundation base
+91993926,2024,CN,0.5541141,Millimeter wave radar electric vehicle wireless charging foreign matter detection and identification device and method
+92000509,2024,CN,0.36538556,High-performance TPU composite material for cable and preparation method of high-performance TPU composite material
+92002102,2024,CN,0.53056854,Logistics planning method based on complete-set supply
+92003146,2024,CN,0.32203394,Fireproof cabin for new energy automobile
+92159086,2024,CN,0.51725626,Regional power distribution network optimal scheduling method of non-dominated genetic algorithm based on reference points
+92230583,2024,CN,0.44182688,Device and method for rapidly increasing pressure of die-casting injection system
+92247060,2024,CN,0.5475198,Distributed energy scheduling management system of virtual power plant
+92301763,2024,OTHER,0.5095912,E-machine system with rotor shaft
+92306404,2024,CN,0.55229735,Intelligent parking garage system for ground and operation method thereof
+92321670,2024,CN,0.54219043,Spare part warehousing system control method
+92381675,2024,CN,0.43358564,Automatic configurator suitable for vehicle network interaction prediction algorithm
+92446030,2024,CN,0.43762106,"Site selection method and device, equipment, storage medium and program product"
+92458767,2024,OTHER,0.29574364,Assignment of addresses for server devices by client device
+92463639,2024,CN,0.5397956,Stable V2G capability assessment method and device based on incentive willingness decision framework
+92464751,2024,CN,0.26160645,High-entropy plastic alloy material and application thereof
+92477536,2024,CN,0.48177698,Early alarm and prevention and control device
+92532101,2024,CN,0.36835843,Regional vehicle network interaction V2G project value analysis system
+92669028,2024,CN,0.51826257,Transfer V2G capability assessment method and device based on adaptive reallocation
+92699634,2024,CN,0.5412,Cloud-side collaborative multifunctional intelligent household energy management system
+92719155,2024,CN,0.53753185,"Connection confirmation end resistance value detection circuit, charger and electric vehicle"
+92772248,2024,CN,0.53483915,Method for predicting battery swap demand of battery swap station based on deep learning
+92810550,2024,CN,0.53070474,Virtual power plant aggregation declaration method and device under demand response condition
+92861283,2024,CN,0.54724437,"Electric vehicle real-time path optimal guidance scheduling method based on dynamic time-sharing road network, medium and equipment"
+92866350,2024,CN,0.5421227,No-load starting method and system of constant-current topology type wireless energy transfer system
+92918512,2024,CN,0.5114846,Power distribution network source-network load interaction carbon reduction method based on Hemma optimization algorithm
+93175591,2024,CN,0.47110888,Shared parking space distribution method considering composite demands
+93345535,2024,CN,0.5197949,Multi-floor multi-AGV intelligent scheduling and logistics management method and system
+93389965,2024,CN,0.42396978,Expressway service area chain microgrid collaborative optimization operation method considering source load uncertainty
+93486784,2024,CN,0.5323589,Ship route automatic planning method and electronic equipment
+93488639,2024,CN,0.53697836,Collaborative optimization configuration method for expressway self-consistent multi-microgrid system considering charging load of electric vehicle
+93524253,2024,CN,0.53901976,Dual-stage carbon-reduction and emission-reduction unmanned vehicle path planning method
+93536299,2024,CN,0.55038404,Power distribution network three-phase imbalance random carbon flow calculation method considering inversion control
+93715071,2024,CN,0.46307406,Solar lighting multifunctional outdoor chair
+93757322,2024,CN,0.50232357,Urban parking guidance publishing system
+93767966,2024,CN,0.5113715,Intelligent scheduling optimization system based on bus real-time data and control method thereof
+93768241,2024,CN,0.53487915,Metal ingot cutting production process
+93771424,2024,CN,0.5235405,Feeding system and method for prebaked anode calcination production
+94033937,2024,CN,0.5444727,V2G aggregator optimization scheduling method considering electric vehicle demand response
+94051834,2024,CN,0.52224696,"Intelligent traffic management and control method and management and control system based on Internet of Things, and storage medium"
+94059166,2024,CN,0.43376625,Flexible distribution transformer feasibility verification method based on simulation software
+94063783,2024,CN,0.5378893,Method and device for analyzing source network load storage of cross-energy fusion micro-grid
+94147997,2024,CN,0.55044216,Low-voltage internet-of-things switch based on cloud platform and edge computing
+94152101,2024,CN,0.33401164,High-heat-resistance flame-retardant PC/ABS composite material as well as preparation method and application thereof
+94164781,2024,CN,0.52872765,"Vehicle driving path planning method, device, equipment, medium and product"
+94233691,2024,CN,0.52850235,"Automobile part loading, unloading and conveying equipment for warehouse logistics"
+94262541,2024,CN,0.5295054,Urban power distribution network emergency response decision-making method based on multi-subject V2G response
+94314052,2024,CN,0.37179422,EPDM (Ethylene-Propylene-Diene Monomer) mold cleaning rubber for cleaning vulcanization mold as well as preparation method and preparation equipment thereof
+94428904,2024,CN,0.531113,Multi-time scale optimization method and device for multi-distributed resource virtual power plant
+94461556,2024,CN,0.38592488,"Mobile V2G robot positioning method and device based on fusion of laser radar and inertial measurement unit, and medium"
+94461867,2024,CN,0.449323,Decentralized cantilever gluing method
+94507278,2024,CN,0.42373693,"Virtual power plant operation optimization method and device based on multi-element load, equipment, medium and product"
+94519252,2024,CN,0.4655636,Temperature control method and system based on deep learning
+94528782,2024,CN,0.5076119,Arrangement method of linear AGV (Automatic Guided Vehicle) work assembly line
+94529946,2024,CN,0.49259132,PVC conductive film and calendering preparation method thereof
+94624498,2024,CN,0.5517086,Multi-combination method of BMS for improving national standard fast charging and reliable awakening
+94706709,2024,CN,0.4608733,Helmet capable of improving wearing safety and control method
+94706992,2024,CN,0.47892365,Prediction method for turn-on current of voltage type inverter
+94798213,2024,CN,0.4860131,Flexible production line for bogie axle suspension box assembly
+94800076,2024,CN,0.21392316,Silane crosslinking type halogen-free flame-retardant elastomer material as well as preparation method and application thereof
+94832454,2024,CN,0.5263724,Power distribution network low-carbon optimization method for electric car cluster clustering and stepped carbon transaction
+94836126,2024,CN,0.5517396,Vibration reduction supporting device and dislocation prevention structure for redox flow battery stack
+94995310,2024,CN,0.51945204,Large-scale electric vehicle load prediction method based on adaptive improved particle swarm
+94996065,2024,CN,0.4957031,Electric vehicle scale prediction method based on AI large model and multi-source information fusion
+94998497,2024,CN,0.49816757,"Method and system for improving anti-fragility capability of power distribution network in consideration of multi-resource coordination, electronic equipment and medium"
+95043638,2024,CN,0.473038,Multi-station machining device and method for electric forklift driving unit shell
+95082839,2024,CN,0.4636657,Intelligent artificial feed breeding system
+95133516,2024,CN,0.5354312,Tank body heating and vacuumizing system based on AGV transportation mode and using method
+95195638,2024,CN,0.55389464,Building energy consumption optimization method based on multiple agents
+95206620,2024,KR,0.45391065,Paint composition for powder coating and coating method using the same
+95233615,2024,CN,0.5248843,Timetable design and vehicle scheduling integration method for multi-line coordination of pure electric buses
+95235700,2024,CN,0.39854553,Display without external power supply and large live broadcast screen
+95277451,2024,CN,0.5014406,"Calibration method and device of real-time clock, equipment and medium"
+95295170,2024,CN,0.45374,AGV navigation method and AGV system
+95296570,2024,CN,0.48272774,Frequency fluctuation stabilizing method based on V2G technology
+95298511,2024,CN,0.5446563,Light-storage-charging multi-body optimization method based on distributed robust optimization
+95305741,2024,CN,0.5339637,Automobile fire Internet alarm method and system based on intelligent parking lock
+95423514,2024,CN,0.40916198,"DSO-CSO-EVCS asymmetric Nash negotiation auxiliary service scheduling method, system and device and medium"
+95432813,2024,CN,0.53983146,"Risk monitoring method and device, computer equipment, storage medium and program product"
+95438533,2024,CN,0.48840994,Demand side resource mutual aid potential evaluation method and system considering time-space coupling characteristics
+95463879,2024,CN,0.39242876,Carbon neutralization path planning method and system
+95467383,2024,CN,0.3060655,High-performance anti-aging PC/PBT alloy material and preparation method thereof
+95477119,2024,WO,0.55295813,"FEED SYSTEM HAVING A CABLE STORE AND RETURN BLOCK, IN PARTICULAR FOR A FEED SYSTEM"
+95585264,2024,CN,0.40089077,Multi-target path planning method for ship surface motion of multi-heterogeneous unmanned equipment
+95643734,2024,CN,0.54109836,Time-of-use electricity price calculation method and system considering uncertainty of load and renewable energy
+95707037,2024,KR,0.5209,Fire prevention system using thermal imaging camera or thermal imaging sensor
+95846052,2024,CN,0.45001784,Industrial mobile robot operation scheduling method for forklift cabin assembly production line
+95937246,2024,WO,0.40225887,FLAME RETARDANT POLYMER COMPOSITIONS AND CABLES INCLUDING THE SAME
+96162896,2024,CN,0.5517466,"Vehicle order processing method and device, equipment, medium and program product"
+96734875,2024,KR,0.54681563,VR Apparatus and method for performing simulation of repairing electric vehicle charger using virtual reality
+96810496,2024,DE,0.5100282,Verfahren und Steuergerät zur Funktionsüberprüfung eines Differenzstromsensors
+96919557,2024,JP,0.5029959,CAR PORT
+97292076,2024,CN,0.5181657,"Electric door lock negative logic front passive detection DCDC boost lock-out burglar alarm, associated electric appliance component and electric vehicle"
+97294213,2024,CN,0.47349623,Multi-production-unit feeding and discharging scheduling method and system for material rack type AGV (Automatic Guided Vehicle)
+97307097,2024,CN,0.46014714,"Composition for preparing three-phase foam extinguishing agent, three-phase foam extinguishing agent and application of three-phase foam extinguishing agent"
+97310872,2024,CN,0.47482765,"Composition for preparing foam extinguishing agent, foam extinguishing agent as well as preparation method and application of foam extinguishing agent"
+97312631,2024,CN,0.41692907,"Composition of heterogeneous liquid fire extinguishing agent, heterogeneous liquid fire extinguishing agent and preparation method and application of heterogeneous liquid fire extinguishing agent"
+97314722,2024,CN,0.48413458,"Fire extinguishing agent composition, fire extinguishing agent and fire extinguishing method"
+97321299,2024,CN,0.39767367,"Phosphorus-containing ferrocene compound, fire extinguishing agent and preparation method and application thereof"
+97325414,2024,CN,0.48222512,"Fire extinguishing agent composition, fire extinguishing agent and fire extinguishing method"
+97403090,2024,WO,0.36703196,"OPERATION MANAGEMENT SYSTEM, VEHICLE OPERATION SYSTEM, OPERATION MANAGEMENT METHOD, AND PROGRAM"
+97491090,2024,WO,0.507555,MULTI-PORT ISOLATED EV FAST CHARGING SYSTEM USING UNIVERSAL MINIMAL CONVERTERS
+97720931,2024,US,0.5298182,ADIABATIC QUANTUM ALGORITHM FOR ELECTRIC VEHICLE CHARGING STATION SELECTION
+97754248,2024,DE,0.548095,"DC VOLTAGE CONVERTER AND METHOD FOR OPERATING A DC VOLTAGE CONVERTER, AS WELL AS CHARGING CIRCUIT FOR AN ELECTRIC VEHICLE"
+97876140,2024,KR,0.4666472,V2G Method of operating a power trading market including a V2G system linked to renewable energy power generation sources and an energy management system program to which it is applied
+98034714,2024,WO,0.45477626,REMOTE ATTESTATION OF METERING DEVICES
+98092394,2024,CN,0.48403966,Invisible acousto-optic parking space lock
+98096007,2024,OTHER,0.54413086,ECCOGREEN WATER DISPENSER WHICH IS CAPABLE OF GROWING PLANTS VIA WASTEWATER RECOVERY
+98099022,2024,OTHER,0.21608034,Akıllı Bir Baston
+98219305,2024,OTHER,0.5345657,SYSTEMS AND METHODS FOR CONTROLLING BULK FIRMWARE UPDATES FOR ELECTRIC VEHICLE SUPPLY EQUIPMENTS (EVSES)
+98272277,2024,OTHER,0.4924387,EVSEL ATIK AYRIŞTIRMAYI SAĞLAYAN ÇOK FONKSİYONLU EVYE SİSTEMİ
+98370952,2024,US,0.5235912,Systems and Methods for Detecting and Mitigating Cyber Attacks on Converter-Based Energy Equipment and Associated Communication Networks
+98385943,2024,WO,0.49122977,"DISPLAY APPARATUS, LAWN MOWER, ELECTRODE SHEET, FIRST CHARGING PORTION, SECOND CHARGING PORTION, CHARGING ASSEMBLY, CHARGING SYSTEM, WHEEL RIM OF AUTONOMOUS MOBILE ROBOT, DRIVE WHEEL OF AUTONOMOUS MOBILE ROBOT, AND DRIVE MECHANISM OF AUTONOMOUS MOBILE ROBOT"
+98775495,2024,DE,0.47074574,"Funktionselement für Heiminfrastruktur, Verfahren zum Manövrieren eines Kraftfahrzeugs auf Privatgelände und System"
+98899782,2024,US,0.55319214,ELECTRICITY PEAK DEMAND FORECAST MEDIATED GRID MANAGEMENT PLATFORM
+98900232,2024,US,0.44908422,SHUNT RESISTOR AND POWER METER WITH INTEGRATED FEATURES THEREOF
+99180015,2024,CN,0.54706347,Electric vehicle optimal scheduling method considering V2G response in carbon market
+99397930,2024,US,0.38261017,SYSTEMS AND METHODS FOR GENERATING CONTENT SUMMARIES WITH MINIMAL HALLUCINATIONS
+99884491,2024,OTHER,0.101537585,"POWER BATTERY HEALTH PREDICTION AND EVALUATION SYSTEM FOR ELECTRIC VEHICLES, ENERGY STORAGE SYSTEM AND UNINTERRUPTIBLE POWER SUPPLIES AND CHARGER WITH THE SYSTEM"
+99970887,2024,WO,0.5338951,AUTONOMOUS WORKING SYSTEM
+100313718,2024,US,0.41432008,Harnessing full capacity of Green Energy to generate electricity On Demand and a safe nitrogen-hydrogen fuel for today's gasoline vehicles
+94809096,2025,CN,0.4845917,Lightweight security authentication method and system for online/offline V2G system
+95042880,2025,CN,0.5009137,"Multi-data prediction method and device for micro-grid, and medium"
+95090495,2025,CN,0.2994675,Decentralized honesty social system and implementation method
+95189305,2025,CN,0.23416968,Implantable nano ultrasonic cavitation treatment particle
+95235439,2025,CN,0.5090796,Turning machine integrating turning and conveying and turning method thereof
+95428732,2025,CN,0.5305061,TPE (thermoplastic elastomer) sheath material for charging cable and preparation method of TPE sheath material
+95442047,2025,CN,0.4189358,Preparation method and application of composite bipolar plate
+95468500,2025,CN,0.53523576,Multi-time-scale low-carbon operation optimization method and system for electro-hydrogen comprehensive energy system
+95470556,2025,CN,0.5332196,Temperature-control explosion-resistant flame-retardant fire extinguishing system
+95504325,2025,CN,0.46586382,High-power AC-DC converter
+95538567,2025,CN,0.52967423,Electric vehicle participation V2G potential calculation method based on user travel habits
+95601427,2025,CN,0.41091394,Composite structure energy storage cable with polyrotaxane modified polyethylene sheath and preparation method of composite structure energy storage cable
+95645219,2025,CN,0.5032699,CNC feeding and discharging composite robot system and precision compensation method thereof
+95665067,2025,CN,0.54594195,Slidable electric pile module supporting structure of flow battery
+95754413,2025,CN,0.51970017,"Intelligent site selection method, device and equipment based on big data and optimization algorithm"
+95802261,2025,CN,0.42443812,"Highway dynamic rate setting method and system considering carbon reduction benefit and new energy automobile excitation, medium and program product"
+95849251,2025,CN,0.48019826,Extended traffic network flow distribution model-based highway network planning method and system
+95876084,2025,CN,0.49765855,Simulation method and device for AGV logistics scheduling
+95889483,2025,CN,0.47531474,Transition device for whole stack of DTY finished filaments before loading
+95919103,2025,CN,0.5381352,Virtual power plant regulation and control method and system based on dynamic parameter identification and hierarchical collaboration
+95948514,2025,CN,0.5481945,Vehicle pile interaction safety online early warning method based on charging risk assessment
+95951274,2025,CN,0.546112,Electric vehicle path planning method based on evolutionary reinforcement learning in dual-network fusion scene
+95954149,2025,CN,0.5402411,Collaborative optimization method and system for cluster air conditioners and electric vehicles in courts
+95999566,2025,CN,0.5289532,"Vehicle travel energy consumption prediction method, device, equipment, medium and program product"
+96029576,2025,CN,0.44631794,Feeding and conveying device and method applied to forklift rim machining
+96115546,2025,CN,0.5371604,Power distribution network source website collaborative planning method and system considering V2G mode
+96115825,2025,CN,0.5208827,Internet of Things service management system based on regional digital economy
+96238763,2025,CN,0.5180286,Household low-carbon energy consumption optimization method and system considering green power consumption and V2H
+96267536,2025,CN,0.439601,Self-driving automobile sharing simulation method and device under V2G background
+96277340,2025,CN,0.54559207,New energy vehicle user experience evaluation method and device based on Internet of Vehicles data
+96283352,2025,CN,0.41395968,Three-phase single-stage SWISS rectifier control method for realizing phase compensation and reducing input current harmonics
+96350816,2025,CN,0.47000778,GaN-based series resonant single-stage topology circuit
+96361886,2025,CN,0.2906726,Smoke and fire detection method based on multi-scale dynamic receptive field convolution module enhancement
+96401528,2025,CN,0.28455067,High-conductivity copper-zirconium alloy and preparation method and application thereof
+96403108,2025,CN,0.5074769,"Virtual power plant joint scheduling method, device, equipment and medium"
+96448496,2025,CN,0.51663303,Composite electrolyte and preparation method thereof
+96453078,2025,CN,0.5355734,Distribution network load transaction early warning method and device
+96522523,2025,CN,0.5137963,CDC valve testing device
+96526652,2025,CN,0.44792247,High-temperature-resistant and low-temperature-resistant elastic cable material as well as preparation method and application thereof in cable
+96562537,2025,CN,0.54402107,Preparation method and application of graphite-based negative electrode of fast-charging lithium battery
+96604736,2025,CN,0.5195731,Electric vehicle and greenhouse planting energy management method considering tourism collaboration
+96641292,2025,CN,0.52839285,Electrolyte of high-capacity aqueous iron-europium flow battery and preparation method of electrolyte
+96643931,2025,CN,0.49156225,Vacuum pump with anti-blocking function
+96667344,2025,CN,0.44902706,Outer rotor reverse magnetic flux type motor and driving method
+96744630,2025,CN,0.51828384,Multi-objective optimization method for overall performance of fuel cell hybrid electric vehicle
+96786711,2025,CN,0.4055825,Multi-center hybrid fleet joint scheduling method based on improved genetic variable neighborhood algorithm
+96789779,2025,CN,0.507094,Mineral waste residue resource utilization device and use method thereof
+96822885,2025,CN,0.53754425,"Real-time V2G scheduling method, system and equipment based on power load rolling prediction"
+96885142,2025,CN,0.46853334,Current detection method and system based on double-ring TMR nested structure
+96929141,2025,CN,0.5542448,Electric vehicle travel path planning method considering scenic area energy exchange and supply capacity
+96959461,2025,CN,0.54041624,Robot gait training method and system based on reinforcement learning
+97008400,2025,CN,0.536697,Multi-source data fusion electric vehicle endurance dynamic optimization system and management method
+97048079,2025,CN,0.5521182,Nash negotiation-based energy management scheduling method for light storage and charging integrated energy station
+97077812,2025,CN,0.4874039,Large-current plug with motor unlocking structure
+97078340,2025,CN,0.48317802,Energy transaction data privacy protection method and system based on block chain homomorphic encryption
+97159809,2025,CN,0.42701572,Generalized steady-state analysis model construction method for IBDC topology and modulation strategy analysis
+97163059,2025,CN,0.5172472,Resource optimization method and device for virtual power plant
+97250409,2025,CN,0.52775985,Garage parking space fire-fighting water curtain spraying system and control method thereof
+97283863,2025,CN,0.46288472,Electric vehicle demand response potential quantification method based on user portrait and mileage anxiety
+97292927,2025,CN,0.4576128,"Composite modified heat-conducting filler, high-heat-conductivity liquid-cooling pipe for liquid-cooling over-charging cable and preparation method of high-heat-conductivity liquid-cooling pipe"
+97309743,2025,CN,0.5435779,"Sealed stacking structure of flow battery, flow battery stack and forming method"
+97326404,2025,CN,0.51789314,Optimal configuration method for hybrid energy storage capacity of highway micro-grid
+97424229,2025,CN,0.50181466,Cold chain Internet of Things terminal equipment and system
+97461701,2025,CN,0.5217738,Automatic production equipment for assembling and welding whole gyrotron
+97546191,2025,CN,0.45635784,Novel modulation algorithm for suppressing inversion current commutation distortion of bidirectional SWISS converter
+97582703,2025,CN,0.3035118,Supercharger matching method based on clustering analysis
+97587849,2025,CN,0.5268379,"Polyurethane flame-retardant material, preparation method thereof and new energy automobile charging port cover"
+97614568,2025,CN,0.49512434,Automatic inventory checking system for finished product warehouse
+97621180,2025,CN,0.4509405,Soft switching modulation method and system for minimum current stress in full power range
+97688114,2025,CN,0.54186434,V2G dynamic service rate generation method based on deep reinforcement learning
+97766026,2025,CN,0.5033474,High-temperature superconducting cable economical efficiency analysis method for urban power capacity increase
+97803691,2025,CN,0.5225893,Virtual power plant optimization scheduling method considering electric vehicle permeability and flexible load
+97805215,2025,CN,0.4433273,Heterogeneous and dynamic priority fused V2G-VPP resource aggregation method
+97810972,2025,CN,0.37221178,Production line and method for machining channel steel of outer door frame of forklift and production line
+97812602,2025,CN,0.45255002,Vehicle network collaborative carbon reduction strategy-oriented green environmental value weight design method
+97835781,2025,CN,0.4292025,"Edge calculation optimization method, system and equipment based on multi-station fusion and medium"
+97837783,2025,CN,0.46510494,Motorized crowdsourcing freight system modeling and optimizing method based on multi-agent model
+97839561,2025,CN,0.5391468,Three-network collaborative interpretable optimization scheduling method based on electricity-hydrogen coupling environment
+97854189,2025,CN,0.49105424,Novel graphite electrode automatic blanking method
+97887581,2025,CN,0.49364492,Path planning method for new energy logistics vehicles in zero-carbon park
+97935884,2025,CN,0.38552424,Intelligent glasses with curved-surface solar glasses legs and implementation method
+97943454,2025,CN,0.44420865,V2G service-oriented multi-granularity data on-demand sharing security aggregation method
+97957170,2025,CN,0.4690649,Stackelberg game-based multi-target benefit-considered optimal scheduling method
+98040906,2025,CN,0.5347438,Method for detecting lithium precipitation of lithium battery
+98081045,2025,CN,0.4689715,V2G emergency power supply system safety evaluation method based on fuzzy comprehensive evaluation method
+98105294,2025,CN,0.50558245,Power distribution network-traffic network planning method considering mobile soft switch access
+98107961,2025,CN,0.5465167,Virtual power plant multi-energy cooperative scheduling method and system based on reinforcement learning
+98115010,2025,CN,0.3778686,Magnetic shielding-heat conduction flexible composite film based on directional arrangement of flaky iron powder and preparation method of magnetic shielding-heat conduction flexible composite film
+98145999,2025,CN,0.5128574,New energy automobile high-speed motor shaft and machining center for machining motor shaft
+98156964,2025,CN,0.5223367,Multi-resource collaborative net load simulation method and system for aggregated park
+98185724,2025,CN,0.4532046,Preparation method of graphitized coke negative electrode material and graphitized coke negative electrode material
+98187646,2025,CN,0.480456,Automatic high-frequency quenching production line for new energy automobile shock absorber rivets
+98198307,2025,CN,0.2518645,High-thermal-conductivity pouring sealant based on modified nitrogen-doped graphene as well as preparation method and application of high-thermal-conductivity pouring sealant
+98230547,2025,CN,0.25178754,"Halogen-free flame-retardant high-temperature nylon composite material with high CTI (Comparative Tracking Index), damp-heat precipitation resistance and low smoke formation as well as preparation method and application thereof"
+98283595,2025,CN,0.4281239,Vehicle-pile-network interaction data fusion method based on fuzzy mathematical theory
+98290733,2025,CN,0.5288114,Medium-voltage direct-current bus direct-hanging type series multiplexing three-active-bridge converter device and method
+98346548,2025,CN,0.5075579,Power distribution network reliability evaluation method fusing wind-solar uncertainty modeling and V2G cooperation
+98353503,2025,CN,0.49590796,Forklift control system and method based on multiple sensors and SLAM navigation
+98403734,2025,CN,0.545375,Individual travel and charging demand inference method based on mobile phone signaling data
+98416242,2025,CN,0.4205746,Straw bundle crushing device
+98466728,2025,CN,0.54815614,Workshop digital logistics management system and method
+98466735,2025,CN,0.5314481,Power marketing service event risk hierarchical identification method and system based on knowledge graph semantic modeling
+98474136,2025,CN,0.5424359,Multi-electric vehicle path planning optimization method and system for dynamic traffic environment
+98479109,2025,CN,0.52194995,AGV intelligent scheduling method and system based on composite tasks and multiple types of sites
+98498108,2025,CN,0.54773015,Community public security gridding intelligent management and scheduling system
+98539715,2025,CN,0.5486018,Power distribution network power quality analysis method oriented to source-load composite disturbance
+98543970,2025,CN,0.5322163,Liquid silica gel injection mold structure of new energy automobile charging port
+98604377,2025,DE,0.5488021,CHARGING CONNECTION DEVICE FOR A MOTOR VEHICLE
+98612328,2025,CN,0.32228017,Preparation method and application of high-conductivity titanium sodium phosphate material based on addition of aqueous conductive slurry after reaction
+98659677,2025,CN,0.5357934,Different-vehicle-type electric vehicle path planning method and device based on multi-strategy fusion Jaya algorithm
+98662563,2025,CN,0.51844245,Dynamic magnetic coupling structure design method
+98675932,2025,CN,0.11511369,Ultraviolet-resistant light gray red phosphorus flame-retardant polyamide composite material as well as preparation method and application thereof
+98697362,2025,OTHER,0.39760497,Entegre algılama ve haberleşme için çift amaçlı dalga tasarımı
+98713832,2025,CN,0.42931968,Method and system for controlling three-phase-shift dual-active bridge converter
+98732952,2025,CN,0.26071075,High-shading and high-impact-resistance PC material meeting needle flame S2 and preparation method of high-shading and high-impact-resistance PC material
+98733444,2025,CN,0.5021138,Compressed aluminum conductor corrugated shielding bus for high-power-density electric automobile and manufacturing method of compressed aluminum conductor corrugated shielding bus
+98733449,2025,CN,0.518684,Electric vehicle space load prediction method considering road traffic condition
+98924217,2025,CN,0.5489936,V2G aggregator bidding decision-making method based on master-slave random game
+98937803,2025,WO,0.40729368,INTEGRATED SYSTEM AND METHOD FOR MULTI-MODAL DISTRESS VERIFICATION AND ALERT ERROR MITIGATION USING WEARABLE AND ROBOTIC DATA FUSION
+98950096,2025,CN,0.28287137,High-performance halogen-free flame-retardant thermoplastic polyurethane elastomer composition as well as preparation method and application thereof
+98984813,2025,CN,0.29414517,Aluminum alloy and preparation method thereof
+99028477,2025,CN,0.46183497,CLLLC resonant converter frequency multiplication control system and method
+99041649,2025,CN,0.500852,"Method and system for real-time information interaction between station area fusion terminal and edge device, and medium"
+99079659,2025,CN,0.16826892,Alcohol-resistant aging-resistant high-light black PMMA/ASA composite material as well as preparation method and application thereof
+99112560,2025,CN,0.53485864,Virtual power plant optimization scheduling method based on dynamic standby evaluation and electric vehicle cluster cooperation
+99119962,2025,CN,0.4639784,Quick seamless start control method and system for dual-active full-bridge DC-DC converter
+99151829,2025,CN,0.42315733,Six-degree-of-freedom dual-active full-bridge DC-DC converter modulation optimization method based on deep reinforcement learning and DAB converter system
+99184213,2025,CN,0.54883325,"Frequency response analysis method, system and device based on multi-type resource inertia response and medium"
+99232956,2025,CN,0.54971755,Chip die bonding wire detection equipment
+99237823,2025,CN,0.4615668,MC-WPT power regulation and control system based on secondary side phase-shifted full-bridge rectifier
+99272142,2025,CN,0.18821496,Niobium-molybdenum oxide nano-particles with two-phase coherent defects and preparation method and application of niobium-molybdenum oxide nano-particles
+99335081,2025,CN,0.4179245,Multi-source data fusion and intelligent processing method oriented to vehicle network interaction
+99413133,2025,CN,0.5028993,Multi-parameter fusion power distribution network local load hotspot elimination method and system
+99519532,2025,CN,0.53494495,Power-traffic network collaborative optimization operation method based on electricity-carbon coupling price
+99647344,2025,CN,0.5142667,"Monolithic integrated structure of transverse and longitudinal devices, manufacturing method and equivalent circuit"
+100080822,2025,OTHER,0.45022514,Robotik Gripper Kollara Sahip Küçük Eşya Toplayan Robot Süpürge

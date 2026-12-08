@@ -1,0 +1,133 @@
+T,score,outcome,firms,spearman
+2016,mean,(a) realised impact,44,0.5388301620859759
+2016,mean,(b) next filings' impact,38,0.0042674253200568986
+2016,mean,(c) patenting growth,44,0.05850220355143245
+2016,top3,(a) realised impact,44,0.4621511182088216
+2016,top3,(b) next filings' impact,38,-0.008974499503604055
+2016,top3,(c) patenting growth,44,0.1549469529706647
+2016,top_decile,(a) realised impact,44,0.48712089349266485
+2016,top_decile,(b) next filings' impact,38,0.0054806617227153714
+2016,top_decile,(c) patenting growth,44,0.05511131677263128
+2016,sum,(a) realised impact,44,0.39873150105708244
+2016,sum,(b) next filings' impact,38,-0.09246088193456614
+2016,sum,(c) patenting growth,44,0.2665022067806821
+2016,mean_office_neutral,(a) realised impact,44,0.4727272727272727
+2016,mean_office_neutral,(b) next filings' impact,38,0.14585840901630376
+2016,mean_office_neutral,(c) patenting growth,44,-0.006907489094024556
+2016,rule-based scorecard,(a) realised impact,44,0.40269213175569596
+2016,rule-based scorecard,(b) next filings' impact,38,-0.011708064339643288
+2016,rule-based scorecard,(c) patenting growth,44,0.11436526511049155
+2016,Baseline: literature model (mean),(a) realised impact,44,0.5942212825933756
+2016,Baseline: literature model (mean),(b) next filings' impact,38,0.21785753364700733
+2016,Baseline: literature model (mean),(c) patenting growth,44,0.2962467006345429
+2016,Baseline: patent count,(a) realised impact,44,0.1809512333770205
+2016,Baseline: patent count,(b) next filings' impact,38,-0.1421598905098444
+2016,Baseline: patent count,(c) patenting growth,44,0.14154352919075391
+2016,Baseline: family size,(a) realised impact,44,0.04680814756446119
+2016,Baseline: family size,(b) next filings' impact,38,-0.006480785687946807
+2016,Baseline: family size,(c) patenting growth,44,0.15107527924667374
+2016,Baseline: originality,(a) realised impact,42,0.20363017583664209
+2016,Baseline: originality,(b) next filings' impact,38,-0.3082394135025714
+2016,Baseline: originality,(c) patenting growth,42,0.03728168006179164
+2016,Baseline: past impact,(a) realised impact,34,0.4030865624110255
+2016,Baseline: past impact,(b) next filings' impact,33,0.26573076051664135
+2016,Baseline: past impact,(c) patenting growth,34,-0.09229123718584512
+2017,mean,(a) realised impact,66,0.13065442020665904
+2017,mean,(b) next filings' impact,58,0.4383093912455013
+2017,mean,(c) patenting growth,66,0.3348885762089039
+2017,top3,(a) realised impact,66,0.058450233813670614
+2017,top3,(b) next filings' impact,58,0.27371723896302447
+2017,top3,(c) patenting growth,66,0.3530995899563226
+2017,top_decile,(a) realised impact,66,0.020309532076986315
+2017,top_decile,(b) next filings' impact,58,0.27983676438556776
+2017,top_decile,(c) patenting growth,66,0.3509930751572352
+2017,sum,(a) realised impact,66,0.1558292453814842
+2017,sum,(b) next filings' impact,58,0.19954474145621215
+2017,sum,(c) patenting growth,66,0.2576274728209751
+2017,mean_office_neutral,(a) realised impact,66,0.07061893330550048
+2017,mean_office_neutral,(b) next filings' impact,58,0.5460334061336861
+2017,mean_office_neutral,(c) patenting growth,66,0.1103491468545235
+2017,rule-based scorecard,(a) realised impact,66,0.10554448050357015
+2017,rule-based scorecard,(b) next filings' impact,58,0.38484855155753334
+2017,rule-based scorecard,(c) patenting growth,66,0.286154267752437
+2017,Baseline: literature model (mean),(a) realised impact,66,0.25523431792088513
+2017,Baseline: literature model (mean),(b) next filings' impact,58,0.491956073702667
+2017,Baseline: literature model (mean),(c) patenting growth,66,0.4386409901073113
+2017,Baseline: patent count,(a) realised impact,66,0.07448727181430656
+2017,Baseline: patent count,(b) next filings' impact,58,-0.005877350224540752
+2017,Baseline: patent count,(c) patenting growth,66,0.12246371764309565
+2017,Baseline: family size,(a) realised impact,66,0.2923018763560324
+2017,Baseline: family size,(b) next filings' impact,58,0.13069319998369475
+2017,Baseline: family size,(c) patenting growth,66,0.1361158430530887
+2017,Baseline: originality,(a) realised impact,66,-0.07245665856420724
+2017,Baseline: originality,(b) next filings' impact,58,0.05155574696458586
+2017,Baseline: originality,(c) patenting growth,66,0.1274059539334358
+2017,Baseline: past impact,(a) realised impact,39,0.1111336032388664
+2017,Baseline: past impact,(b) next filings' impact,39,0.09615384615384617
+2017,Baseline: past impact,(c) patenting growth,39,-0.17996862212430245
+2018,mean,(a) realised impact,107,0.5208970613102215
+2018,mean,(b) next filings' impact,77,0.453155605611371
+2018,mean,(c) patenting growth,107,0.5405580296690459
+2018,top3,(a) realised impact,107,0.36351479765711325
+2018,top3,(b) next filings' impact,77,0.4917707381585081
+2018,top3,(c) patenting growth,107,0.5907816105156034
+2018,top_decile,(a) realised impact,107,0.4191033558530568
+2018,top_decile,(b) next filings' impact,77,0.5281908376449657
+2018,top_decile,(c) patenting growth,107,0.6271684067128377
+2018,sum,(a) realised impact,107,0.26518511624796964
+2018,sum,(b) next filings' impact,77,0.2494643167697548
+2018,sum,(c) patenting growth,107,0.3504838029699634
+2018,mean_office_neutral,(a) realised impact,107,0.5060309421020244
+2018,mean_office_neutral,(b) next filings' impact,77,0.4453996933547364
+2018,mean_office_neutral,(c) patenting growth,107,0.4970972346321214
+2018,rule-based scorecard,(a) realised impact,107,0.29871689353836495
+2018,rule-based scorecard,(b) next filings' impact,77,0.34409775418387395
+2018,rule-based scorecard,(c) patenting growth,107,0.37642014481164837
+2018,Baseline: literature model (mean),(a) realised impact,107,0.5581284853963853
+2018,Baseline: literature model (mean),(b) next filings' impact,77,0.48834641427410136
+2018,Baseline: literature model (mean),(c) patenting growth,107,0.5486221113544003
+2018,Baseline: patent count,(a) realised impact,107,-0.03593256468395253
+2018,Baseline: patent count,(b) next filings' impact,77,0.018947467195331448
+2018,Baseline: patent count,(c) patenting growth,107,-0.0024399245483276424
+2018,Baseline: family size,(a) realised impact,107,0.049309042913963916
+2018,Baseline: family size,(b) next filings' impact,77,0.19247538729110564
+2018,Baseline: family size,(c) patenting growth,107,0.22457374669079722
+2018,Baseline: originality,(a) realised impact,105,0.05393959656766137
+2018,Baseline: originality,(b) next filings' impact,76,0.14578662443246668
+2018,Baseline: originality,(c) patenting growth,105,0.15413290545708927
+2018,Baseline: past impact,(a) realised impact,60,0.25627701114975393
+2018,Baseline: past impact,(b) next filings' impact,57,0.026547812342198124
+2018,Baseline: past impact,(c) patenting growth,60,-0.154900028209578
+2019,mean,(a) realised impact,129,0.6497865881780753
+2019,mean,(b) next filings' impact,101,0.529659462198382
+2019,mean,(c) patenting growth,129,0.46164125138518675
+2019,top3,(a) realised impact,129,0.5520798975865573
+2019,top3,(b) next filings' impact,101,0.3627473820373933
+2019,top3,(c) patenting growth,129,0.45401787385806525
+2019,top_decile,(a) realised impact,129,0.5636041230128445
+2019,top_decile,(b) next filings' impact,101,0.42155745657125976
+2019,top_decile,(c) patenting growth,129,0.4162368374939331
+2019,sum,(a) realised impact,129,0.3866317828482303
+2019,sum,(b) next filings' impact,101,0.0721378691780383
+2019,sum,(c) patenting growth,129,0.3129613417564949
+2019,mean_office_neutral,(a) realised impact,129,0.6512233095463708
+2019,mean_office_neutral,(b) next filings' impact,101,0.5310397847395733
+2019,mean_office_neutral,(c) patenting growth,129,0.4515663746450332
+2019,rule-based scorecard,(a) realised impact,129,0.41931570473407626
+2019,rule-based scorecard,(b) next filings' impact,101,0.3598225960055677
+2019,rule-based scorecard,(c) patenting growth,129,0.2700735950383442
+2019,Baseline: literature model (mean),(a) realised impact,129,0.6350168688977776
+2019,Baseline: literature model (mean),(b) next filings' impact,101,0.4864501249279262
+2019,Baseline: literature model (mean),(c) patenting growth,129,0.43549241758180274
+2019,Baseline: patent count,(a) realised impact,129,0.0826440643338368
+2019,Baseline: patent count,(b) next filings' impact,101,-0.18628829625951235
+2019,Baseline: patent count,(c) patenting growth,129,0.08532812274983288
+2019,Baseline: family size,(a) realised impact,129,0.049698202921911946
+2019,Baseline: family size,(b) next filings' impact,101,0.08303166366722155
+2019,Baseline: family size,(c) patenting growth,129,0.00446174348290447
+2019,Baseline: originality,(a) realised impact,125,0.13879305312765935
+2019,Baseline: originality,(b) next filings' impact,101,0.16191707581290513
+2019,Baseline: originality,(c) patenting growth,125,0.12843470182074826
+2019,Baseline: past impact,(a) realised impact,80,0.25800818107938467
+2019,Baseline: past impact,(b) next filings' impact,75,0.1384656965388531
+2019,Baseline: past impact,(c) patenting growth,80,0.019140494514570925

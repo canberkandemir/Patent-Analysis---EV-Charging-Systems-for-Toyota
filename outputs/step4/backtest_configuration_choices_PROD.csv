@@ -1,0 +1,5 @@
+T,model,configuration,inner fit,inner validation
+2016,Logistic regression,+ text,503,2257
+2017,Logistic regression,+ text,1601,2180
+2018,Logistic regression,+ text,2760,2280
+2019,Logistic regression,+ text,3781,3024

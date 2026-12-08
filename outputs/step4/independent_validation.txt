@@ -1,0 +1,26 @@
+PASS  run_status is complete  ({'status': 'complete', 'environment': 'PROD', 'publication_anchor': '2026-09-09', 'final_configuration': 'Logistic regression · + text', 'firm_aggregation': 'mean'})
+PASS  Step 3 handover files match their manifest
+PASS  Step 4 recorded the same Step 3 manifest
+PASS  all Step 3 firms present, no others  (24 firms)
+PASS  candidate flag = not client or client brand
+PASS  Present Scores identical to Step 3
+PASS  Future Score averages 100 over the candidates  (100.000000)
+PASS  office-neutral Future Score averages 100
+PASS  fewer than 5 newest families -> no Future Score
+PASS  quadrant labels follow the candidate medians  (medians future 87.29, present 71.484)
+PASS  sensitivity table covers every candidate on the quadrant
+PASS  test AP of the final configuration = methodology
+PASS  test AP of the literature = methodology
+PASS  headline gain = final - literature  (+0.0346)
+PASS  robustness rows contain the headline gain
+PASS  leak check uses the same literature and final AP
+PASS  final configuration = the validation rule  (('Logistic regression', '+ text'))
+PASS  backtest averages recomputable
+PASS  firm aggregation = best average of our aggregations
+PASS  nested choice recomputable
+PASS  nested late-years scores recomputable
+PASS  a configuration was chosen at every frozen year
+PASS  Step 5 handover files match their manifest  (6 files)
+INFO  gain over the literature +0.0346, 95% interval [+0.0265, +0.0425]: above zero
+
+23/23 checks passed

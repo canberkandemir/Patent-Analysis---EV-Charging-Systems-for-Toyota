@@ -1,0 +1,12 @@
+score,mean Spearman 2018-2019
+mean,0.5259496663920471
+Baseline: literature model (mean),0.5253427370720656
+mean_office_neutral,0.5137262231699765
+top_decile,0.49597683621481625
+top3,0.4691520499688734
+rule-based scorecard,0.34474111471864594
+sum,0.27281070496174187
+Baseline: originality,0.13050065953642165
+Baseline: family size,0.10059163116131745
+Baseline: past impact,0.0905898612358638
+Baseline: patent count,-0.0062901885354652316
